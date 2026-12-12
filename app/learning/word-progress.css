@@ -1,0 +1,28 @@
+/* The embedded theme provides its scoped reset. Keep the shared portal shell on its own styles. */
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+
+.daily-app.vocab-surface [data-astryx-theme="neutral"] {
+  --color-accent: var(--green);
+  --color-text-primary: var(--ink);
+  --color-text-secondary: var(--pencil);
+  --color-background-body: var(--cream);
+  --color-background-surface: var(--sheet);
+  --color-background-muted: var(--rule);
+  --font-family-heading: var(--display);
+  --font-family-body: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+.daily-app .vocab-quest .astryx-progress-bar {
+  --radius-full: 1rem;
+  --spacing-1: 0;
+  --duration-medium: 160ms;
+  --ease-standard: ease-out;
+  position: relative;
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-app .vocab-quest .astryx-progress-bar {
+    --_astryx-reduced-motion: 1;
+  }
+}

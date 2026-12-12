@@ -1,3 +1,5 @@
+import { HStack } from "@astryxdesign/core/HStack";
+import { VisuallyHidden } from "@astryxdesign/core/VisuallyHidden";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { vocabBanks, vocabItems, vocabPracticeItems, vocabPartOfSpeechOptions, partOfSpeechLabel, vocabWordType, type VocabItem } from "./vocab-catalogue";
 import { filterVocabulary, vocabularySummary, wordDue, wordStatus, type WordFilters } from "./vocab-explorer-model";
@@ -12,19 +14,20 @@ import "./vocab-collection.css";
 export type VocabularyProps = { p: Progress; today: string; t: (en: string, it: string) => string; text: (pair: Pair) => string; save: (update: (p: Progress) => Progress) => void; go: (route: string) => void; pdfs?: Record<string, string>; pdfPageOffsets?: Record<string, number> };
 type Props = VocabularyProps & { onStart: (items: VocabItem[], review?: boolean, bank?: string) => void };
 type CollectionLayout = "list" | "grid";
+type ActiveFilter = { key: keyof WordFilters; label: string };
 const primaryWordIds = new Set(vocabItems.map(item => item.id));
 const alphabet = new Intl.Collator("it", { sensitivity: "base", numeric: true });
-const statusLabel = (status: string, t: VocabularyProps["t"]) => ({ new: t("New", "Nuova"), learning: t("Practising", "In allenamento"), recalled: t("Recalled", "Ricordata") })[status];
+const statusLabel = (status: string, t: VocabularyProps["t"]) => ({ new: t("New", "Nuova"), learning: t("Practising", "In pratica"), recalled: t("Recalled", "Ricordata") })[status];
 
-function CollectionIcon({ name }: { name: "search" | "book" | "sound" | "star" | "grid" | "list" | "arrow" | "close" }) {
+function CollectionIcon({ name }: { name: "search" | "sound" | "star" | "grid" | "list" | "arrow" | "close" | "filter" }) {
   const paths: Record<typeof name, ReactNode> = {
     search: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></>,
-    book: <><path d="M12 6c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Z" /><path d="M12 6v15M5 9h3M16 9h3M5 13h3M16 13h3" /></>,
     sound: <><path d="m11 4-6 5H2v6h3l6 5V4Z" /><path d="M16 8a6 6 0 0 1 0 8M19 4a11 11 0 0 1 0 16" /></>,
     star: <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9L7.5 14 3 9.6l6.2-.9L12 3Z" />,
     grid: <><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></>,
     list: <><path d="M9 5h12M9 12h12M9 19h12" /><circle cx="3.5" cy="5" r=".7" /><circle cx="3.5" cy="12" r=".7" /><circle cx="3.5" cy="19" r=".7" /></>,
     arrow: <path d="m9 5 7 7-7 7" />,
+    filter: <><path d="M3 7h5m5 0h8M3 17h10m5 0h3" /><circle cx="10.5" cy="7" r="2.5" /><circle cx="15.5" cy="17" r="2.5" /></>,
     close: <path d="m6 6 12 12M18 6 6 18" />,
   };
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
@@ -80,6 +83,8 @@ export function VocabularyExplorer(props: Props) {
   const [sort, setSort] = useState(params.get("sort") === "recent" ? "recent" : "alphabetical");
   const [layout, setLayout] = useState<CollectionLayout>(params.get("layout") === "grid" ? "grid" : "list");
   const [notice, setNotice] = useState("");
+  const [optionsOpen, setOptionsOpen] = useState(false);
+  const number = useMemo(() => new Intl.NumberFormat(p.language === "it" ? "it-IT" : "en-GB", { useGrouping: "always" }), [p.language]);
   useEffect(() => {
     if (!expanded) return;
     const frame = requestAnimationFrame(() => document.getElementById(`details-${expanded}`)?.closest("article")?.scrollIntoView({ block: "nearest" }));
@@ -102,7 +107,7 @@ export function VocabularyExplorer(props: Props) {
   const deepLinked = matching.find(item => item.id === expanded);
   if (deepLinked && !visible.includes(deepLinked)) visible.push(deepLinked);
   const challengeSize = Math.min(p.vocabPractice?.settings.size ?? 5, matching.length);
-  const filtered = Boolean(filters.query || [filters.bank, filters.level, filters.source, filters.status, filters.partOfSpeech, filters.collection].some(value => value && value !== "all"));
+
   const readAloud = (item: VocabItem) => {
     if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") { setNotice(t("Audio is unavailable. Try saying the Italian aloud.", "L’audio non è disponibile. Prova a pronunciare l’italiano.")); return; }
     const utterance = new SpeechSynthesisUtterance(item.word.term.it);
@@ -116,62 +121,101 @@ export function VocabularyExplorer(props: Props) {
   const statuses = [
     { id: "all", label: t("All words", "Tutte"), count: items.length },
     { id: "new", label: t("New", "Nuove"), count: totals.new },
-    { id: "learning", label: t("Practising", "In allenamento"), count: totals.learning },
+    { id: "learning", label: t("Practising", "In pratica"), count: totals.learning },
     { id: "recalled", label: t("Recalled", "Ricordate"), count: totals.recalled },
     { id: "due", label: t("Due now", "Da ripassare"), count: totals.due },
     { id: "saved", label: t("Saved", "Salvate"), count: totals.saved },
   ];
+  const collectionNames: Record<string, string> = {
+    everyday: t("Everyday themes", "Temi quotidiani"),
+    lesson: t("Lesson vocabulary", "Lessico delle lezioni"),
+    course: t("More from your course", "Altro dal tuo corso"),
+  };
+  const selectedBank = vocabBanks.find(bank => bank.id === filters.bank);
+  const selectedType = vocabPartOfSpeechOptions.find(option => option.id === filters.partOfSpeech);
+  const selectedSource = availableSources.find(source => source.id === filters.source);
+  const activeFilters: ActiveFilter[] = [];
+  if (selectedBank) activeFilters.push({ key: "bank", label: text(selectedBank.title) });
+  if (selectedType) activeFilters.push({ key: "partOfSpeech", label: text(selectedType.label) });
+  if (filters.collection && filters.collection !== "all") activeFilters.push({ key: "collection", label: collectionNames[filters.collection] });
+  if (filters.level !== "all") activeFilters.push({ key: "level", label: filters.level });
+  if (filters.source !== "all") activeFilters.push({ key: "source", label: selectedSource?.title ?? filters.source });
+  const filtered = Boolean(filters.query || filters.status !== "all" || activeFilters.length);
   return <section className="vocab-explorer word-collection" aria-labelledby="word-library-heading">
-    <header className="collection-heading collection-heading-compact">
-      <div><h2 id="word-library-heading" className="collection-sr">{reviewView ? t("Your words to review", "Le tue parole da ripassare") : t("Browse your words", "Esplora le tue parole")}</h2><p>{t("Find a word, save a favourite, or turn any selection into a challenge.", "Trova una parola, salva le preferite o trasforma una selezione in una sfida.")}</p></div>
-      <div className="collection-book" aria-hidden="true"><span>ciao!</span><CollectionIcon name="book" /><small>hello!</small></div>
-    </header>
-    <div className="collection-progress"><span><strong>{totals.recalled.toLocaleString()}</strong> {t("recalled", "ricordate")}<small> / {items.length.toLocaleString()}</small></span><div role="progressbar" aria-label={t("Words recalled without hints", "Parole ricordate senza indizi")} aria-valuemin={0} aria-valuemax={items.length || 1} aria-valuenow={totals.recalled}><span style={{ width: `${items.length ? totals.recalled / items.length * 100 : 0}%` }} /></div><small>{t("Your latest typed attempts", "I tuoi ultimi tentativi scritti")}</small></div>
-    {p.vocabPractice?.active && <div className="collection-paused"><span>{t("Your challenge is waiting right where you left it.", "La tua sfida ti aspetta dove l’hai lasciata.")}</span><button type="button" onClick={() => props.go("vocab-boost")}>{t("Resume challenge", "Riprendi la sfida")} →</button></div>}
-    <div className="collection-states" role="group" aria-label={t("Filter by practice status", "Filtra per stato della pratica")}>
-      {statuses.map(status => <button type="button" key={status.id} className={`collection-state collection-state-${status.id}`} aria-pressed={filters.status === status.id} onClick={() => update({ status: status.id })}><strong>{status.count.toLocaleString()}</strong><span>{status.label}</span></button>)}
-    </div>
-    <div className="collection-tools">
-      <div className="collection-search"><label htmlFor="word-search">{t("Search your words", "Cerca le tue parole")}</label><div><CollectionIcon name="search" /><input className="collection-input" id="word-search" type="search" value={filters.query} placeholder={t("Italian or English…", "Italiano o inglese…")} onChange={event => update({ query: event.target.value.slice(0, 100) })} />{filters.query && <button type="button" className="collection-clear" aria-label={t("Clear search", "Cancella la ricerca")} onClick={() => update({ query: "" })}><CollectionIcon name="close" /></button>}</div></div>
+    <h2 id="word-library-heading"><VisuallyHidden>{reviewView ? t("Your words to review", "Le tue parole da ripassare") : t("Browse your words", "Esplora le tue parole")}</VisuallyHidden></h2>
+    {p.vocabPractice?.active && <div className="collection-paused">
+      <span>{t("Challenge paused", "Sfida in pausa")}</span>
+      <button type="button" onClick={() => props.go("vocab-boost")}>{t("Resume challenge", "Riprendi la sfida")} →</button>
+    </div>}
+    <search className="collection-tools" aria-label={t("Word collection", "Raccolta di parole")}>
+      <div className="collection-search">
+        <label htmlFor="word-search"><VisuallyHidden>{t("Search your words", "Cerca le tue parole")}</VisuallyHidden></label>
+        <CollectionIcon name="search" />
+        <input className="collection-input" id="word-search" type="search" value={filters.query} placeholder={t("Italian or English", "Italiano o inglese")} onChange={event => update({ query: event.target.value.slice(0, 100) })} />
+        {filters.query && <button type="button" className="collection-clear" aria-label={t("Clear search", "Cancella la ricerca")} onClick={() => { update({ query: "" }); document.getElementById("word-search")?.focus(); }}><CollectionIcon name="close" /></button>}
+      </div>
+      <button type="button" className="collection-options-toggle" aria-expanded={optionsOpen} aria-controls="collection-options" onClick={() => setOptionsOpen(!optionsOpen)}>
+        <CollectionIcon name="filter" />{t("Filters", "Filtri")}
+      </button>
+    </search>
+    <fieldset className="collection-options" id="collection-options" hidden={!optionsOpen}>
+      <legend><VisuallyHidden>{t("Collection filters and display", "Filtri e visualizzazione della raccolta")}</VisuallyHidden></legend>
       <label className="collection-field">{t("Word type", "Tipo di parola")}<select className="collection-input" value={filters.partOfSpeech ?? "all"} onChange={event => update({ partOfSpeech: event.target.value })}><option value="all">{t("All types", "Tutti i tipi")}</option>{vocabPartOfSpeechOptions.map(option => <option key={option.id} value={option.id}>{text(option.label)}</option>)}</select></label>
       <label className="collection-field">{t("Topic", "Tema")}<select className="collection-input" value={filters.bank} onChange={event => update({ bank: event.target.value })}><option value="all">{t("Every topic", "Tutti i temi")}</option>{vocabBanks.map(bank => <option key={bank.id} value={bank.id}>{text(bank.title)}</option>)}</select></label>
-    </div>
-    <details className="collection-more-filters" open={filters.source !== "all" || filters.level !== "all" || filters.collection !== "all" || undefined}>
-      <summary>{t("More filters", "Altri filtri")}</summary>
-      <div><label className="collection-field">{t("Collection", "Raccolta")}<select className="collection-input" value={filters.collection ?? "all"} onChange={event => update({ collection: event.target.value })}><option value="all">{t("Every collection", "Tutte le raccolte")}</option><option value="everyday">{t("Everyday themes", "Temi quotidiani")}</option><option value="lesson">{t("Lesson vocabulary", "Lessico delle lezioni")}</option><option value="course">{t("More from your course", "Altro dal tuo corso")}</option></select></label>
+      <label className="collection-field">{t("Collection", "Raccolta")}<select className="collection-input" value={filters.collection ?? "all"} onChange={event => update({ collection: event.target.value })}><option value="all">{t("All", "Tutte")}</option>{Object.entries(collectionNames).map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
       <label className="collection-field">{t("Lesson level", "Livello delle lezioni")}<select className="collection-input" value={filters.level} onChange={event => update({ level: event.target.value })}><option value="all">{t("All levels", "Tutti i livelli")}</option><option value="A1">A1 · {t("Essentials", "Basi")}</option><option value="A2">A2 · {t("Build on it", "Un passo avanti")}</option></select></label>
-      <label className="collection-field">{t("Class material", "Materiale del corso")}<select className="collection-input" value={filters.source} onChange={event => update({ source: event.target.value })}><option value="all">{t("All materials", "Tutti i materiali")}</option>{availableSources.map(source => <option key={source.id} value={source.id}>{source.title}</option>)}</select></label></div>
-    </details>
-    <div className="collection-results">
-      <p role="status"><strong>{matching.length.toLocaleString()}</strong> {matching.length === 1 ? t("word to explore", "parola da esplorare") : t("words to explore", "parole da esplorare")}{filtered && <button type="button" onClick={reset}>{t("Reset filters", "Azzera i filtri")}</button>}</p>
-      <label className="collection-sort"><span className="collection-sr">{t("Sort words", "Ordina le parole")}</span><select aria-label={t("Sort words", "Ordina le parole")} value={sort} onChange={event => { setSort(event.target.value); setLimit(24); writeParams(filters, expanded, event.target.value); }}><option value="alphabetical">{t("Italian A–Z", "Italiano A–Z")}</option><option value="recent">{t("Recently practised", "Allenate di recente")}</option></select></label>
+      <label className="collection-field">{t("Class material", "Materiale del corso")}<select className="collection-input" value={filters.source} onChange={event => update({ source: event.target.value })}><option value="all">{t("All materials", "Tutti i materiali")}</option>{availableSources.map(source => <option key={source.id} value={source.id}>{source.title}</option>)}</select></label>
+      <label className="collection-field">{t("Sort words", "Ordina le parole")}<select className="collection-input" value={sort} onChange={event => { setSort(event.target.value); setLimit(24); writeParams(filters, expanded, event.target.value); }}><option value="alphabetical">{t("Italian A–Z", "Italiano A–Z")}</option><option value="recent">{t("Recently practised", "Allenate di recente")}</option></select></label>
       <div className="collection-layout" role="group" aria-label={t("Word display", "Visualizzazione delle parole")}>
-        {(["list", "grid"] as const).map(value => <button type="button" key={value} aria-pressed={layout === value} aria-label={value === "list" ? t("List view", "Elenco") : t("Card view", "Carte")} onClick={() => { setLayout(value); writeParams(filters, expanded, sort, value); }}><CollectionIcon name={value} /></button>)}
+        {(["list", "grid"] as const).map(value => <button type="button" key={value} aria-pressed={layout === value} aria-label={value === "list" ? t("List view", "Elenco") : t("Card view", "Carte")} onClick={() => { setLayout(value); writeParams(filters, expanded, sort, value); }}>
+          <CollectionIcon name={value} />{value === "list" ? t("List", "Elenco") : t("Cards", "Carte")}
+        </button>)}
       </div>
+    </fieldset>
+    <div className="collection-states" role="group" aria-label={t("Filter by practice status", "Filtra per stato della pratica")}>
+      {statuses.map(status => <button type="button" key={status.id} className={`collection-state collection-state-${status.id}`} aria-pressed={filters.status === status.id} onClick={() => update({ status: status.id })}>
+        <span>{status.label}</span><small>{number.format(status.count)}</small>
+      </button>)}
     </div>
-    <div className="collection-practice-bar"><button type="button" className="collection-cover" aria-pressed={cover} onClick={() => { setCover(!cover); setRevealed([]); writeParams(filters, expanded, sort, layout, !cover); }}>{cover ? t("✓ Italian covered", "✓ Italiano coperto") : t("Cover Italian", "Copri l’italiano")}</button><button type="button" className="collection-practise" disabled={!matching.length || Boolean(p.vocabPractice?.active)} onClick={() => onStart(matching, false, filters.bank)}>{challengeSize === 1 ? t("Challenge: 1 word", "Sfida: 1 parola") : t(`Challenge: ${challengeSize} words`, `Sfida: ${challengeSize} parole`)}<span aria-hidden="true">→</span></button></div>
+    {activeFilters.length > 0 && <div className="collection-active-filters" role="group" aria-label={t("Selected filters", "Filtri selezionati")}>
+      {activeFilters.map(({ key, label }) => <button type="button" key={key} aria-label={t(`Remove filter: ${label}`, `Rimuovi filtro: ${label}`)} onClick={() => update({ [key]: "all" })}>{label}<CollectionIcon name="close" /></button>)}
+    </div>}
+    <div className="collection-results">
+      <p className={filtered ? undefined : "collection-result-total"} role="status"><strong>{number.format(matching.length)}</strong> {matching.length === 1 ? t("word", "parola") : t("words", "parole")}{filtered && <button type="button" onClick={reset}>{t("Reset filters", "Azzera i filtri")}</button>}</p>
+      <HStack className="collection-practice-bar" gap={2} vAlign="center" wrap="wrap">
+        <button type="button" className="collection-cover" aria-pressed={cover} onClick={() => { setCover(!cover); setRevealed([]); writeParams(filters, expanded, sort, layout, !cover); }}>{cover ? t("Italian covered", "Italiano coperto") : t("Cover Italian", "Copri l’italiano")}</button>
+        <button type="button" className="collection-practise" disabled={!matching.length || Boolean(p.vocabPractice?.active)} onClick={() => onStart(matching, false, filters.bank)}>{challengeSize === 1 ? t("Challenge: 1 word", "Sfida: 1 parola") : t(`Challenge: ${challengeSize} words`, `Sfida: ${challengeSize} parole`)}<span aria-hidden="true">→</span></button>
+      </HStack>
+    </div>
     <p className="collection-notice" aria-live="polite">{notice}</p>
-    {filters.status === "recalled" && <p className="collection-evidence-note">{t("Recalled = your latest typed answer was right without a hint. A later review helps it last.", "Ricordata = l’ultima risposta scritta era corretta senza indizi. Un ripasso successivo aiuta a conservarla.")}</p>}
-    {!matching.length && <div className="collection-empty"><span aria-hidden="true"><CollectionIcon name="book" /></span><h3>{filters.status === "due" ? t("A little breathing room.", "Un piccolo momento di pausa.") : t("Let’s find another word.", "Troviamo un’altra parola.")}</h3><p>{filters.status === "due" ? t("Nothing is due in this selection. Explore something new while your words settle in.", "Nessun ripasso in questa selezione. Esplora qualcosa di nuovo mentre le parole si fissano.") : filters.status === "saved" ? t("Star any word to keep it here. Try all words to find a favourite.", "Metti una stella a una parola per conservarla qui. Cerca tra tutte per trovare le preferite.") : t("Try a shorter search or clear a filter. Your next favourite is in here somewhere.", "Prova una ricerca più breve o azzera un filtro. La tua prossima parola preferita è qui da qualche parte.")}</p><button type="button" className="collection-practise" onClick={reset}>{t("Explore all words", "Esplora tutte le parole")} →</button></div>}
+    {filters.status === "recalled" && <p className="collection-evidence-note">{t("You typed these correctly on your last attempt without a hint.", "Al tuo ultimo tentativo hai scritto queste parole correttamente, senza indizi.")}</p>}
+    {!matching.length && <div className="collection-empty">
+      <h3>{filters.status === "due" ? t("No words due for review", "Nessuna parola da ripassare") : t("No matching words", "Nessuna parola trovata")}</h3>
+      <p>{filters.status === "due" ? t("Your next scheduled words will appear here.", "Qui troverai le parole al prossimo ripasso.") : filters.status === "saved" ? t("Use the star beside a word to save it here.", "Usa la stella accanto a una parola per salvarla qui.") : t("Try a shorter search or remove a filter.", "Prova una ricerca più breve o rimuovi un filtro.")}</p>
+      <button type="button" className="collection-practise" onClick={reset}>{t("Explore all words", "Esplora tutte le parole")} →</button>
+    </div>}
     <div className={`collection-words collection-words-${layout} word-card-grid`}>{visible.map(item => {
       const record = p.vocabPractice?.records[item.id], status = wordStatus(record), saved = Boolean(p.academy?.words[wordKey(item.word.term)]?.starred);
       const open = expanded === item.id, hidden = cover && !revealed.includes(item.id);
       const bank = vocabBanks.find(bank => bank.id === item.bankId);
       return <article className={`collection-word word-card${open ? " word-card-open" : ""}`} key={item.id} data-word-id={item.id}>
         <div className="collection-entry">
-          <div className="collection-entry-word">{hidden ? <button type="button" className="collection-reveal" onClick={() => setRevealed([...revealed, item.id])}>{t("Try to recall…", "Prova a ricordare…")}<span>{t("Reveal", "Scopri")} ↻</span></button> : <h3 lang="it">{item.word.term.it}</h3>}<span className="collection-word-type">{text(partOfSpeechLabel(vocabWordType(item)))}</span></div>
+          <div className="collection-entry-word">{hidden ? <button type="button" className="collection-reveal" onClick={() => setRevealed([...revealed, item.id])}>{t("Try to recall…", "Prova a ricordare…")}<span>{t("Reveal", "Scopri")} ↻</span></button> : <h3 lang="it">{item.word.term.it}</h3>}<div className="collection-word-meta"><span className="collection-word-type">{text(partOfSpeechLabel(vocabWordType(item)))}</span><span className={`collection-status collection-status-${wordDue(record, today) ? "due" : status}`}>{wordDue(record, today) ? t("Due for review", "Da ripassare") : statusLabel(status, t)}</span></div></div>
           <p className="collection-entry-meaning" lang="en">{item.word.term.en}</p>
-          <div className="collection-word-actions"><button type="button" className="collection-icon-button collection-audio" disabled={hidden} aria-label={hidden ? t("Reveal Italian to listen", "Scopri l’italiano per ascoltare") : t(`Hear ${item.word.term.it}`, `Ascolta ${item.word.term.it}`)} onClick={() => readAloud(item)}><CollectionIcon name="sound" /></button><button type="button" className="collection-icon-button word-save" aria-pressed={saved} aria-label={hidden ? t(`${saved ? "Unsave" : "Save"} this word`, `${saved ? "Rimuovi" : "Salva"} questa parola`) : t(`${saved ? "Unsave" : "Save"} ${item.word.term.en}`, `${saved ? "Rimuovi" : "Salva"} ${item.word.term.it}`)} onClick={() => { save(state => saveWord(state, item.word.term, item.word.exampleKind === "translation" ? undefined : item.word.example)); setNotice(saved ? t("Removed from saved words.", "Rimossa dalle parole salvate.") : t("Saved! Find it under your starred words.", "Salvata! La trovi tra le parole con la stella.")); }}><CollectionIcon name="star" /></button></div>
-          <div className="collection-entry-footer"><span className={`collection-status collection-status-${wordDue(record, today) ? "due" : status}`}>{wordDue(record, today) ? t("Due for review", "Da ripassare") : statusLabel(status, t)}</span><button type="button" className="collection-open" aria-expanded={open} aria-controls={`details-${item.id}`} onClick={() => { setExpanded(open ? "" : item.id); writeParams(filters, open ? "" : item.id); }}>{open ? t("Close", "Chiudi") : t("View word", "Vedi parola")}<CollectionIcon name="arrow" /></button></div>
+          <HStack className="collection-word-actions" gap={0} vAlign="center"><button type="button" className="collection-icon-button collection-audio" disabled={hidden} aria-label={hidden ? t("Reveal Italian to listen", "Scopri l’italiano per ascoltare") : t(`Hear ${item.word.term.it}`, `Ascolta ${item.word.term.it}`)} onClick={() => readAloud(item)}><CollectionIcon name="sound" /></button><button type="button" className="collection-icon-button word-save" aria-pressed={saved} aria-label={hidden ? t(`${saved ? "Unsave" : "Save"} this word`, `${saved ? "Rimuovi" : "Salva"} questa parola`) : t(`${saved ? "Unsave" : "Save"} ${item.word.term.en}`, `${saved ? "Rimuovi" : "Salva"} ${item.word.term.it}`)} onClick={() => { save(state => saveWord(state, item.word.term, item.word.exampleKind === "translation" ? undefined : item.word.example)); setNotice(saved ? t("Removed from saved words.", "Rimossa dalle parole salvate.") : t("Saved to your words.", "Aggiunta alle parole salvate.")); }}><CollectionIcon name="star" /></button></HStack>
+          <div className="collection-entry-footer"><button type="button" className="collection-open" aria-expanded={open} aria-controls={`details-${item.id}`} onClick={() => { setExpanded(open ? "" : item.id); writeParams(filters, open ? "" : item.id); }}>{open ? t("Close", "Chiudi") : t("View word", "Vedi parola")}<CollectionIcon name="arrow" /></button></div>
         </div>
         {open && <div id={`details-${item.id}`} className="collection-details word-card-details">
-          {hidden ? <p>{t("Reveal the Italian to see the word details and example.", "Scopri l’italiano per vedere i dettagli e l’esempio.")}</p> : <div className="collection-detail-columns"><div className="collection-definition"><span>{item.word.exampleKind === "translation" ? t("Meaning", "Significato") : t("In a sentence", "In una frase")}</span><blockquote>{item.word.exampleKind !== "translation" && <p lang="it">{item.word.example.it}</p>}<p lang="en">{item.word.example.en}</p></blockquote><WordGrammar item={item} t={t} text={text} /></div><div className="collection-memory"><h4>{t("Your practice story", "La storia della tua pratica")}</h4>{record ? <><dl><div><dt>{t("First attempt", "Primo tentativo")}</dt><dd>{record.first.correct ? record.first.assisted ? t("With a hint", "Con un indizio") : t("Without hints", "Senza indizi") : t("Needed practice", "Da allenare")}</dd></div><div><dt>{t("Latest attempt", "Ultimo tentativo")}</dt><dd>{record.date} · {statusLabel(status, t)}</dd></div><div><dt>{t("Next review", "Prossimo ripasso")}</dt><dd>{record.due}</dd></div></dl>{record.last.answer !== "—" && <p>{t("You wrote", "Hai scritto")}: <span lang="it">{record.last.answer}</span></p>}</> : <p>{t("Your story starts with a typed answer. Take a small challenge when you’re ready.", "La tua storia inizia con una risposta scritta. Prova una piccola sfida quando vuoi.")}</p>}</div></div>}
+          {hidden ? <p>{t("Reveal the Italian to see the word details and example.", "Scopri l’italiano per vedere i dettagli e l’esempio.")}</p> : <div className="collection-detail-columns"><div className="collection-definition">{item.word.exampleKind !== "translation" && <>
+            <h4>{t("In a sentence", "In una frase")}</h4>
+            <blockquote><p lang="it">{item.word.example.it}</p><p lang="en">{item.word.example.en}</p></blockquote>
+          </>}<WordGrammar item={item} t={t} text={text} /></div><div className="collection-memory"><h4>{t("Practice history", "Cronologia degli esercizi")}</h4>{record ? <><dl><div><dt>{t("First attempt", "Primo tentativo")}</dt><dd>{record.first.correct ? record.first.assisted ? t("With a hint", "Con un indizio") : t("Without hints", "Senza indizi") : t("Needed practice", "Da allenare")}</dd></div><div><dt>{t("Latest attempt", "Ultimo tentativo")}</dt><dd>{record.date} · {statusLabel(status, t)}</dd></div><div><dt>{t("Next review", "Prossimo ripasso")}</dt><dd>{record.due}</dd></div></dl>{record.last.answer !== "—" && <p>{t("You wrote", "Hai scritto")}: <span lang="it">{record.last.answer}</span></p>}</> : <p>{t("Take a challenge to record your first answer.", "Prova una sfida per registrare la tua prima risposta.")}</p>}</div></div>}
           <div className="collection-detail-actions"><button type="button" className="collection-practise" disabled={Boolean(p.vocabPractice?.active)} onClick={() => onStart([item], true, item.bankId)}>{t("Challenge this word", "Sfida questa parola")} →</button>{!hidden && <button type="button" className="collection-device-voice" onClick={() => readAloud(item)}><CollectionIcon name="sound" />{t("Hear the Italian · device voice", "Ascolta l’italiano · voce del dispositivo")}</button>}</div>
           {(item.sourceRefs?.length || item.unitId || bank?.relatedMissionIds?.length || bank?.relatedGrammarIds?.length) ? <details className="collection-connections"><summary>{t("Lesson & grammar connections", "Collegamenti a lezioni e grammatica")}</summary><WordSources {...props} item={item} /></details> : <p className="collection-origin">{text(item.title)}</p>}
         </div>}
       </article>;
     })}</div>
-    {!!matching.length && <footer className="collection-pagination"><p>{matching.length === 1 ? t("Showing 1 word", "Mostrata 1 parola") : t(`Showing ${visible.length} of ${matching.length} words`, `Mostrate ${visible.length} parole su ${matching.length}`)}</p>{matching.length > limit && <button type="button" className="collection-load-more word-load-more" onClick={() => setLimit(limit + 24)}>{t("Show 24 more", "Mostra altre 24")} <span aria-hidden="true">↓</span></button>}</footer>}
-    {reviewView && <div className="collection-history"><h3>{t("Your recent challenges", "Le tue sfide recenti")}</h3>{p.vocabPractice?.history.length ? <ol>{p.vocabPractice.history.slice(-5).reverse().map(round => <li key={round.id}><time>{round.date}</time><span>{t(`${round.independent}/${round.total} without hints · ${round.supported} with help`, `${round.independent}/${round.total} senza indizi · ${round.supported} con aiuto`)}</span></li>)}</ol> : <p>{t("Your completed challenges will appear here. One small round is all it takes to begin.", "Qui compariranno le sfide completate. Basta un piccolo giro per iniziare.")}</p>}</div>}
+    {!!matching.length && <footer className="collection-pagination"><p>{matching.length === 1 ? t("Showing 1 word", "Mostrata 1 parola") : t(`Showing ${number.format(visible.length)} of ${number.format(matching.length)} words`, `Mostrate ${number.format(visible.length)} parole su ${number.format(matching.length)}`)}</p>{matching.length > limit && <button type="button" className="collection-load-more word-load-more" onClick={() => setLimit(limit + 24)}>{t("Show 24 more", "Mostra altre 24")} <span aria-hidden="true">↓</span></button>}</footer>}
+    {reviewView && <div className="collection-history"><h3>{t("Your recent challenges", "Le tue sfide recenti")}</h3>{p.vocabPractice?.history.length ? <ol>{p.vocabPractice.history.slice(-5).reverse().map(round => <li key={round.id}><time>{round.date}</time><span>{t(`${round.independent}/${round.total} without hints · ${round.supported} with help`, `${round.independent}/${round.total} senza indizi · ${round.supported} con aiuto`)}</span></li>)}</ol> : <p>{t("Your completed challenges will appear here.", "Qui compariranno le sfide completate.")}</p>}</div>}
   </section>;
 }

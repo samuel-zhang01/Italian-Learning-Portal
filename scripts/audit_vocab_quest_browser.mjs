@@ -69,7 +69,7 @@ async function buildTiles(page, target) {
 }
 async function freshContext(language, width) {
   const context = await browser.newContext({
-    viewport: { width, height: 1000 }, reducedMotion: "reduce", timezoneId: "UTC",
+    viewport: { width, height: width === 320 ? 568 : width === 390 ? 844 : 1000 }, reducedMotion: "reduce", timezoneId: "UTC",
     isMobile: width <= 390, hasTouch: width <= 768, acceptDownloads: true, ignoreHTTPSErrors: false,
   });
   await context.route("**/*", route => {
@@ -96,6 +96,18 @@ try {
     assert.ok((await page.locator(".vq-page-heading").innerText()).includes(language === "en" ? "Word Quest" : "Avventura lessicale"));
     await layout(page, `${language}-${width}-hub`); await shot(page, `${language}-${width}-hub`);
     if (width === 390 || width === 1440) await shot(page, `${language}-${width}-hub-full`, true);
+    if (width <= 390) {
+      const inFirstScreen = locator => locator.evaluate(element => {
+        const { top, bottom } = element.getBoundingClientRect();
+        return top >= 0 && bottom <= window.innerHeight;
+      });
+      assert.ok(await inFirstScreen(page.locator(".vq-primary-start")), "Start is visible on the initial phone screen");
+      await page.locator(".vq-view-nav").getByRole("button", { name: language === "en" ? "All words" : "Tutte le parole", exact: true }).click();
+      const firstWord = page.locator(".collection-word h3").first();
+      await firstWord.waitFor();
+      assert.ok(await inFirstScreen(page.locator("#word-search")), "Collection search is in the first screen");
+      assert.ok(await inFirstScreen(firstWord), "The first headword is readable without scrolling");
+    }
     pass("Fresh challenge hub has zero earned progress and fits the viewport", language, width);
     await context.close();
   }
@@ -171,7 +183,7 @@ try {
 
     // A written hint and answer tiles both leave durable support evidence.
     item = await actualItem(page);
-    await page.getByRole("button", { name: t("A little hint", "Un piccolo indizio"), exact: true }).click();
+    await page.getByRole("button", { name: t("Spelling hint", "Un indizio"), exact: true }).click();
     await page.locator(".vq-hint").waitFor(); await page.reload(); await page.locator(".vq-hint").waitFor();
     await submit(page, item.answers[0]); p = await current(page);
     assert.equal(p.vocabPractice.records[ids[2]].last.assisted, true); await next(page);
@@ -188,7 +200,9 @@ try {
     p = await current(page); const firstHistory = p.vocabPractice.history.find(round => round.id === roundId);
     assert.deepEqual([firstHistory.total, firstHistory.independent, firstHistory.supported], [5, 2, 2]);
     assert.equal(p.vocabPractice.active, null); assert.equal(vocabularyJourney(p, today, vocabPracticeItems).xp, 10);
-    assert.equal(await page.locator(".vq-finish-goal progress").getAttribute("value"), "0.5");
+    const goal = page.locator(".vq-finish-goal").getByRole("progressbar");
+    assert.equal(await goal.getAttribute("aria-valuenow"), "5");
+    assert.equal(await goal.getAttribute("aria-valuemax"), "10");
     await layout(page, `${language}-${width}-finish`); await shot(page, `${language}-${width}-finish`);
     pass("A five-word challenge records one mistake, two independent answers and two supported answers honestly", language, width);
 

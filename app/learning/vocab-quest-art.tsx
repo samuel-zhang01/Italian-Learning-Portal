@@ -41,9 +41,6 @@ export function WordBuddy({ happy = false }: { happy?: boolean }) {
     <ellipse cx="61" cy="109" rx="9" ry="5" fill="#F19063" opacity=".65"/><ellipse cx="144" cy="108" rx="9" ry="5" fill="#F19063" opacity=".65"/>
     <rect x="63" y="135" width="83" height="35" rx="10" fill="#FFFEF9" stroke="#24533F" strokeWidth="2.5" transform="rotate(-5 63 135)"/>
     <path d="m79 157 6-14 6 14m-10-5h8m11 3c-6 0-5-9 1-9h4v10m0-5h-4" stroke="#24533F" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="m184 44 2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5Z" fill="#9264C7"/>
-    <circle cx="26" cy="62" r="5" fill="#E58E73"/>
-    <path d="m183 151 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#4C9860"/>
   </svg>;
 }
 
@@ -54,13 +51,12 @@ export function GoalRing({ value, label, caption }: { value: number; label: stri
   </div>;
 }
 
-export function topicArt(id: string): { icon: QuestIconName; tone: number } {
-  const icon = /food|cafe|restaurant|drink|supermarket|kitchen/.test(id) ? "coffee"
+export function topicIcon(id: string): QuestIconName {
+  return /food|cafe|restaurant|drink|supermarket|kitchen/.test(id) ? "coffee"
     : /travel|direction|transport|city|hotel|place/.test(id) ? "compass"
     : /home|house|room/.test(id) ? "home"
     : /body|health|feeling/.test(id) ? "heart"
     : /nature|garden|weather/.test(id) ? "leaf"
     : /verb|past|present/.test(id) ? "bolt"
     : /phrase|question|conversation|survival/.test(id) ? "chat" : "book";
-  return { icon, tone: [...id].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 6 };
 }
