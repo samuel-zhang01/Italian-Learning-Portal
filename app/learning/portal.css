@@ -292,6 +292,7 @@
 .week-days b {
   height: 31px;
   width: 31px;
+  max-width: 100%;
   display: grid;
   place-items: center;
   font-size: 13px;
@@ -823,17 +824,18 @@
 }
 .choice-row {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 9px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 3.5em), 1fr));
+  gap: .5rem;
 }
-.choice-row button {
+.daily-app .choice-row button {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--paper);
-  flex: 1;
-  padding: 12px;
+  padding: .5rem .25rem;
+  white-space: nowrap;
+  overflow-wrap: normal;
   font:
-    26px Georgia,
+    1.625rem Georgia,
     serif;
 }
 .choice-row small {
@@ -1161,6 +1163,7 @@
 }
 .accent-keys {
   display: flex;
+  flex-wrap: wrap;
   gap: 7px;
   margin: -8px 0 20px;
 }
@@ -2237,7 +2240,7 @@ html {
 }
 .vocabulary-chooser { margin: 18px 0; }
 .vocabulary-chooser summary { cursor: pointer; font-weight: 650; }
-.vocabulary-topic-heading { scroll-margin-top: 130px; }
+.vocabulary-topic-heading { scroll-margin-block-start: var(--spacing-6, 1.5rem); }
 .chapter-links p { display: flex; flex-wrap: wrap; gap: 10px; }
 .chapter-gist { margin: 18px 0; }
 .chapter-retell { margin: 20px 0 0; }
@@ -2273,6 +2276,17 @@ html {
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
 }
+.resource-library :is(.resource-card, .learning-method) a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+}
+.resource-grid .resource-card {
+  display: flex;
+  flex-direction: column;
+}
+.resource-grid .resource-card h3 { margin-block: 0; }
+.resource-grid .resource-card small { margin-block-start: auto; }
 .resource-card small {
   display: block;
   color: var(--muted);
@@ -2495,5 +2509,10 @@ html {
 .class-update > div:first-child { flex: 1 1 22rem; }
 .class-update h2 { margin: .3rem 0 .6rem; }
 .class-update p { max-width: 60ch; }
-.class-update-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; max-width: 100%; }
+.class-update-actions { display: grid; align-content: center; gap: .65rem; max-width: 100%; }
 .class-update-actions button { white-space: normal; text-align: left; min-height: 44px; max-width: 100%; }
+.class-update-actions .button { justify-content: start; }
+.daily-app .class-update-actions .text-button { justify-self: start; padding-inline: 0; }
+@container (max-width: 42.5rem) {
+  .class-update-actions { width: 100%; }
+}

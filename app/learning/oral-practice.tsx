@@ -40,7 +40,6 @@ export function OralPracticeView(props: Props) {
   const runs = Object.entries(state.runs).sort(([a], [b]) => b.localeCompare(a));
   return <div className="workspace oral-practice oral-catalogue">
     <button className="text-button" onClick={() => go("today")}>← {t("Back to today", "Torna a oggi")}</button>
-    <p className="eyebrow">{t("LISTEN · UNDERSTAND · MAKE IT YOURS", "ASCOLTA · COMPRENDI · FALLO TUO")}</p>
     <h1 ref={heading} tabIndex={-1}>{t("A short listening & speaking session.", "Una breve sessione di ascolto e parlato.")}</h1>
     <p>{t("Choose this as a short alternative to your usual session. Listen for meaning, check a detail if you have time, then tell a changed version in your own Italian. Your usual plan stays available.", "Scegli questa breve alternativa alla sessione abituale. Ascolta per capire il senso, controlla un dettaglio se hai tempo e poi racconta una versione diversa in italiano. Il tuo piano abituale resta disponibile.")}</p>
     <p className="hint">{t("Written drafts and self-checks save in this browser and in your progress backup. Times are suggestions; you can pause. Playback uses a synthetic Italian device voice. You can also read with support. No microphone is needed.", "Bozze scritte e autoverifiche si salvano in questo browser e nel backup dei progressi. I tempi sono indicativi: puoi fermarti. L’ascolto usa una voce italiana sintetica del dispositivo. Puoi anche leggere con un aiuto. Non serve il microfono.")}</p>
@@ -97,7 +96,7 @@ function OralRun({ p, t, text, go, today, scene, run, runKey, transferMode, upda
   const checkKind: OralCheckKind | null = !transferMode && (run.stage === "gist" || run.stage === "detail") ? run.stage : null;
   const question = checkKind ? scene[checkKind] : null, answer = checkKind ? run[checkKind] : null;
   const firstDate = answer?.first?.date, firstChoice = answer?.first?.choiceId;
-  useEffect(() => { if (firstDate && firstChoice) return focusStudyHeading(feedback.current); }, [checkKind, firstDate, firstChoice]);
+  useEffect(() => { if (firstDate && firstChoice) return focusStudyHeading(feedback.current, "start"); }, [checkKind, firstDate, firstChoice]);
   const title = transferMode ? t("A new situation, another day", "Una nuova situazione, un altro giorno") : run.stage === "gist" ? t("Listen for the main idea", "Ascolta per capire il senso generale") : run.stage === "detail" ? t("Catch one detail", "Cogli un dettaglio") : run.stage === "retell" ? t("Tell a changed version", "Racconta una versione diversa") : t("Your practice is saved", "La tua pratica è salvata");
   const sceneText = <div className="oral-transcript">{scene.lines.map((line, index) => <div key={index}><p lang="it"><b>{line.speaker}:</b> {line.text.it}</p>{p.translations && <p lang="en">{line.text.en}</p>}</div>)}</div>;
   return <div className="workspace oral-practice oral-run">

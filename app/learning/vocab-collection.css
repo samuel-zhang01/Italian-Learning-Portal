@@ -106,11 +106,16 @@
 .daily-app .word-collection .collection-options[hidden] { display: none; }
 .daily-app .word-collection .collection-field {
   display: grid;
+  align-content: end;
+  grid-template-columns: minmax(0,1fr);
+  overflow-wrap: anywhere;
   gap: 4px;
   min-width: 0;
   font-size: 13px;
   font-weight: 600;
 }
+/* Keep a native select's long option inside the field even at larger text sizes. */
+.daily-app .word-collection .collection-field select { contain: paint; }
 .daily-app .word-collection .collection-layout { display: flex; gap: 4px; }
 .daily-app .word-collection .collection-states {
   display: flex;
@@ -167,6 +172,7 @@
   line-height: 1.5;
 }
 .daily-app .word-collection .collection-results {
+  position: relative;
   margin: 8px 0 12px;
 }
 .daily-app .word-collection .collection-results > p { margin: 0; }
@@ -211,7 +217,6 @@
   border-radius: 0;
   background: transparent;
   box-shadow: none;
-  scroll-margin-top: 150px;
 }
 .daily-app .word-collection .collection-word:last-child { border-bottom: 1px solid var(--dictionary-rule); }
 .daily-app .word-collection .collection-entry {
@@ -272,12 +277,23 @@
   font-size: 13px;
   text-decoration: underline;
 }
-.daily-app .word-collection .collection-words-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
-.daily-app .word-collection .collection-words-grid .collection-word { border: 1px solid var(--dictionary-rule); background: var(--dictionary-paper); }
+.daily-app .word-collection .collection-words-list { grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr) auto auto; column-gap: var(--spacing-4); }
+.daily-app .word-collection .collection-words-list .collection-word,
+.daily-app .word-collection .collection-words-list .collection-entry { grid-column: 1/-1; display: grid; grid-template-columns: subgrid; }
+.daily-app .word-collection .collection-words-list .collection-details { grid-column: 1/-1; }
+.daily-app .word-collection .collection-words-list .collection-open { justify-content: end; width: 100%; }
+.daily-app .word-collection .collection-words-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--spacing-3); align-items: stretch; grid-auto-flow: row dense; }
+.daily-app .word-collection .collection-words-grid .collection-word { display: grid; border: 0; background: var(--dictionary-paper); }
 .daily-app .word-collection .collection-words-grid .collection-entry { grid-template-columns: minmax(0,1fr) auto; gap: 4px 8px; padding: 16px; }
-.daily-app .word-collection .collection-words-grid .collection-word-actions { grid-column: 2; grid-row: 1; }
+.daily-app .word-collection .collection-words-grid .collection-word-actions { grid-column: 2; grid-row: 1; align-self: start; }
 .daily-app .word-collection .collection-words-grid .collection-entry-footer { justify-self: end; }
-.daily-app .word-collection .word-card-open { grid-column: 1/-1; }
+/* Keep the selected headword in sequence. Its definition spans the row below;
+   the remaining headwords fill the row in their original reading order. */
+.daily-app .word-collection .collection-words-grid .word-card-open { display: contents; }
+.daily-app .word-collection .collection-words-grid .collection-entry,
+.daily-app .word-collection .collection-words-grid .collection-details { background: var(--dictionary-paper); border: 1px solid var(--dictionary-rule); }
+.daily-app .word-collection .collection-words-grid .word-card-open .collection-entry { border-color: var(--dictionary-green); }
+.daily-app .word-collection .collection-words-grid .collection-details { grid-column: 1/-1; }
 .daily-app .word-collection .collection-details {
   margin: 0;
   padding: 20px;
@@ -321,19 +337,21 @@
   .daily-app .word-collection .collection-words-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 650px) {
-  .daily-app .word-collection .collection-options { grid-template-columns: repeat(2,minmax(0,1fr)); padding: 12px; }
+  .daily-app .word-collection .collection-options { grid-template-columns: repeat(auto-fit,minmax(min(100%, 10rem),1fr)); padding: 12px; }
   .daily-app .word-collection .collection-layout { grid-column: 1 / -1; }
-  .daily-app .word-collection .collection-layout button { white-space: nowrap; }
+  .daily-app .word-collection .collection-layout { flex-wrap: wrap; }
   .daily-app .word-collection .collection-states { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 4px; }
   .daily-app .word-collection .collection-state { flex-direction: column; gap: 0; padding: 4px; font-size: 13px; line-height: 1.3; }
-  .daily-app .word-collection .collection-state :is(span, small) { white-space: nowrap; }
-  .daily-app .word-collection .collection-result-total { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .daily-app .word-collection .collection-state { min-width: 0; justify-content: start; }
+  .daily-app .word-collection .collection-state span { max-width: 100%; margin-block: auto; }
+  .daily-app .word-collection .collection-result-total { position: absolute; inset: 0 auto auto 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .daily-app .word-collection .collection-results { justify-content: flex-end; margin-bottom: 8px; }
   .daily-app .word-collection .collection-cover,
   .daily-app .word-collection .collection-practise { font-size: 13px; padding-inline: 8px; }
   .daily-app .word-collection .collection-practice-bar { gap: 4px; }
   .daily-app .word-collection .collection-words-grid { grid-template-columns: minmax(0,1fr); }
-  .daily-app .word-collection .collection-entry,
+  .daily-app .word-collection .collection-words-list { grid-template-columns: minmax(0,1fr) auto; column-gap: var(--spacing-1); }
+  .daily-app .word-collection .collection-words-list .collection-entry,
   .daily-app .word-collection .collection-words-grid .collection-entry { grid-template-columns: minmax(0,1fr) auto; gap: 0 4px; padding: 8px 0; }
   .daily-app .word-collection .collection-words-grid .collection-entry { padding-inline: 12px; }
   .daily-app .word-collection .collection-word-actions,
@@ -345,5 +363,4 @@
   .daily-app .word-collection .collection-detail-columns { grid-template-columns: minmax(0,1fr); gap: 16px; }
   .daily-app .word-collection .collection-options-toggle svg { display: none; }
   .daily-app .word-collection .collection-options-toggle { padding-inline: 8px; }
-  .daily-app .word-collection .collection-word { scroll-margin-top: 184px; }
 }

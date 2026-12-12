@@ -87,7 +87,7 @@ export function VocabularyExplorer(props: Props) {
   const number = useMemo(() => new Intl.NumberFormat(p.language === "it" ? "it-IT" : "en-GB", { useGrouping: "always" }), [p.language]);
   useEffect(() => {
     if (!expanded) return;
-    const frame = requestAnimationFrame(() => document.getElementById(`details-${expanded}`)?.closest("article")?.scrollIntoView({ block: "nearest" }));
+    const frame = requestAnimationFrame(() => document.getElementById(`details-${expanded}`)?.previousElementSibling?.scrollIntoView({ block: "nearest" }));
     return () => cancelAnimationFrame(frame);
   }, [expanded]);
   const writeParams = (next: WordFilters, word = expanded, nextSort = sort, nextLayout = layout, nextCover = cover) => replaceCatalogueParams({ view: reviewView ? "review" : "library", bank: next.bank, q: next.query, level: next.level, status: next.status === "all" ? "any" : next.status, source: next.source, type: next.partOfSpeech ?? "all", collection: next.collection ?? "all", word, sort: nextSort, layout: nextLayout, cover: nextCover ? "true" : "" });

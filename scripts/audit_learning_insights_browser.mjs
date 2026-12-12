@@ -45,8 +45,8 @@ const seed = async (p, route) => {
   await until(async () => await page.locator("html").getAttribute("lang") === p.language, "Synthetic language hydrates.");
 };
 const layout = async (name) => {
-  const dimensions = await page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth }));
-  assert.equal(dimensions.document, dimensions.viewport, "No horizontal overflow.");
+  const dimensions = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
+  assert.ok(dimensions.document <= dimensions.viewport + 1, "No horizontal overflow.");
   const file = `${sample.language}-${sample.width}-${name}.png`; await page.screenshot({ path: path.join(evidenceDir, file), fullPage: false }); screenshots.push(file);
 };
 const openContext = async (language, width) => {

@@ -211,7 +211,10 @@ export function ChapterDashboard({ p, t, text, go, today, chapterId, pdfs = {}, 
             <p className="eyebrow">{chapterLabel(chapter)} · {chapter.level}</p>
             <h3>{text(chapter.title)}</h3>
             <p>{text(chapter.goal)}</p>
-            {recordedEvidence(chapter)}
+            <details className="chapter-card-progress">
+              <summary>{t("Chapter progress", "Progressi del capitolo")}</summary>
+              {recordedEvidence(chapter)}
+            </details>
             <button className="button secondary" onClick={() => go(`chapters/${chapter.id}`)}>{t("Open this chapter", "Apri questo capitolo")} →</button>
           </article>)}
         </div>

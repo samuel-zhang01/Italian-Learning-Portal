@@ -52,8 +52,25 @@
 .chapter-card > .button,
 .chapter-practice-links .button {
   align-self: flex-start;
+}
+.chapter-card-progress,
+.chapter-practice-links .button {
   margin-top: auto;
 }
+.chapter-card-progress {
+  width: 100%;
+  margin-bottom: .75rem;
+  border-block-start: 1px solid var(--line);
+}
+.chapter-card-progress > summary {
+  align-content: center;
+  min-height: 2.75rem;
+  padding-block: .6rem;
+  color: var(--green);
+  font-size: .875rem;
+  cursor: pointer;
+}
+.chapter-card-progress .chapter-recorded-evidence { margin-bottom: .5rem; }
 .chapter-recorded-evidence,
 .chapter-practice-evidence dl {
   display: grid;
@@ -169,4 +186,19 @@
   .chapter-practice-evidence dd {
     text-align: left;
   }
+}
+
+@container (min-width: 42.5rem) {
+  .chapter-card,
+  .chapter-practice-links > article {
+    display: grid;
+    grid-template-rows: subgrid;
+    justify-items: start;
+    row-gap: .75rem;
+  }
+  .chapter-card { grid-row: span 5; }
+  .chapter-practice-links > article { grid-row: span 3; }
+  .chapter-card > :is(.eyebrow, h3, p, details, button),
+  .chapter-practice-links > article > :is(h3, p, button) { margin: 0; }
+  .chapter-card-progress { align-self: start; }
 }

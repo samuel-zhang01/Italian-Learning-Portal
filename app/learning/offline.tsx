@@ -78,7 +78,6 @@ export function OfflineStudy({ t }: Props) {
     registration.waiting.postMessage("ACTIVATE_UPDATE");
   }
   return <section className="workspace offline-study">
-    <p className="eyebrow">{t("Study on this device", "Studia su questo dispositivo")}</p>
     <h1>{t("Offline study", "Studio offline")}</h1>
     <p>{t("Download the app’s lessons, grammar, vocabulary and games before going offline. Your work continues to save in this browser.", "Scarica lezioni, grammatica, lessico e giochi dell’app prima di andare offline. Il lavoro continua a salvarsi in questo browser.")}</p>
     <p>{t("Book PDFs and listening files stay separate: select your local files again when needed. External links and some device voices need a connection.", "I PDF dei libri e i file audio restano separati: seleziona di nuovo i file locali quando servono. I link esterni e alcune voci del dispositivo richiedono una connessione.")}</p>

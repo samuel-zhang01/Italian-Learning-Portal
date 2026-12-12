@@ -4,8 +4,9 @@
 .oral-practice .panel { margin: 24px 0; min-width: 0; }
 .oral-budget { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 12px; padding: 16px; border: 1px solid #cbbd9f; }
 .oral-budget legend { padding: 0 8px; font-weight: 700; }
-.oral-scene-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.oral-scene-grid .panel { display: flex; flex-direction: column; gap: 12px; }
+.oral-scene-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--spacing-5, 1.25rem); margin-block: var(--spacing-6, 1.5rem); }
+.oral-scene-grid .panel { display: flex; flex-direction: column; gap: var(--spacing-3, .75rem); margin: 0; }
+.oral-scene-grid .panel > :is(h2, p) { margin: 0; }
 .oral-scene-grid .button { margin-top: auto; }
 .oral-stages { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 24px 0; }
 .oral-stages li { border: 1px solid #cbbd9f; padding: 10px 14px; }
@@ -29,5 +30,4 @@
 .oral-history li { margin-block: 16px; }
 .oral-first-results li { margin-block: 12px; }
 .oral-practice :is(button, summary, input, textarea, select):focus-visible { outline: 3px solid #8c4f20; outline-offset: 3px; }
-@media (max-width: 850px) { .oral-scene-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .oral-practice .panel { padding: 20px; } .oral-stages { font-size: .88rem; } .oral-stages li { flex: 1 1 80px; padding: 8px; } .oral-practice .button-row { flex-wrap: wrap; } }

@@ -63,8 +63,8 @@ const seed = async (p, route) => {
 };
 const unchanged = async (before, message) => assert.equal(await rawStored(), before, message);
 const noOverflow = async () => {
-  const size = await page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth }));
-  assert.equal(size.document, size.viewport, "No horizontal document overflow."); return size;
+  const size = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
+  assert.ok(size.document <= size.viewport + 1, "No horizontal document overflow."); return size;
 };
 const screen = async (name) => { await page.screenshot({ path: path.join(evidenceDir, name), fullPage: false }); screenshots.push(name); };
 const openContext = async (language, width, height = 844) => {

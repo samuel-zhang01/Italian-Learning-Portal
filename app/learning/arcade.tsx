@@ -23,7 +23,7 @@ import {
 } from "./arcade-engine";
 import { saveWord, wordKey } from "./academy-engine";
 import { modelAnswerMismatch } from "./learning-utils";
-import { catalogueParams } from "./navigation";
+import { catalogueParams, focusStudyHeading } from "./navigation";
 import { boosterVerbs, pastVerbAnswers, verbPeople } from "./booster-catalogue";
 import { planningSources } from "./planning-data";
 import { PracticeNavigation } from "./practice-navigation";
@@ -182,20 +182,16 @@ export function PracticeArcade(props: Props) {
     <div className="workspace arcade">
       <PracticeNavigation active={settings.mode === "words" ? "vocabulary" : settings.mode === "verbs" ? "verbs" : "grammar"} t={t} go={go} />
       <header className="arcade-intro">
-        <p className="eyebrow">
-          {t("SMALL ROUNDS, USEFUL ITALIAN", "PICCOLI GIRI, ITALIANO UTILE")}
-        </p>
         <h1>
           {requestedVerbMode ? t("Verb practice.", "Pratica dei verbi.") : t("More ways to practise.", "Altri modi per esercitarti.")}
         </h1>
         <p>
           {t(
-            "Choose one game. Take your time, use a hint, and learn from each answer.",
-            "Scegli un gioco. Prenditi il tuo tempo, usa un indizio e impara da ogni risposta.",
+            "Practise without a timer. You can use a hint on each question.",
+            "Esercitati senza cronometro. Puoi chiedere un indizio per ogni domanda.",
           )}
         </p>
       </header>
-      <button className="text-button arcade-vocab-link" onClick={() => go("vocab-boost")}>{t("Looking for typed vocabulary? Open Vocabulary booster", "Vuoi scrivere le parole? Apri il vocabolario")} →</button>
       <div className="arcade-game-picker">
         <label htmlFor="arcade-game">{t("Choose a game", "Scegli un gioco")}</label>
         <select id="arcade-game" value={settings.mode} onChange={(event) => set({ mode: event.target.value as ArcadeMode })}>
@@ -498,9 +494,7 @@ function ArcadeQuestion({
   const spokenAnswer = result?.correct ? result.answer : item.answers[0];
   const finished = round.itemIds.every((id) => round.answers[id]);
   const score = arcadeRoundScore(round);
-  useEffect(() => {
-    question.current?.focus({ preventScroll: true });
-  }, []);
+  useEffect(() => focusStudyHeading(question.current, "nearest"), [item.id]);
   useEffect(() => {
     if (result) feedback.current?.focus();
   }, [result]);

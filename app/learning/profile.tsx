@@ -1,3 +1,4 @@
+import { HStack } from "@astryxdesign/core/HStack";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { ProfileState, ProfileSync } from "./profile-sync";
 import "./profile.css";
@@ -53,7 +54,6 @@ export function ProfileView({ sync, t, go }: { sync: ProfileSync; t: Translate; 
     setDownloadMessage(t("Saved copy downloaded. Restore or merge it from Progress if needed.", "Copia salvata scaricata. Puoi ripristinarla o unirla da Progressi."));
   };
   return <div className="workspace profile-page">
-    <p className="eyebrow">{t("YOUR LEARNING, WITH YOU", "IL TUO STUDIO, CON TE")}</p>
     <h1>{connected ? state.username : t("A simple study profile.", "Un semplice profilo di studio.")}</h1>
     <p>{t("Use the same username and six-digit PIN on your phone or computer. Lessons, games and drafts come with you.", "Usa lo stesso nome utente e PIN di sei cifre su telefono e computer. Lezioni, giochi e bozze ti seguono.")}</p>
     {state.status === "joining" ? <section className="panel profile-panel">
@@ -96,9 +96,11 @@ export function ProfileView({ sync, t, go }: { sync: ProfileSync; t: Translate; 
     {(formError || state.error) && <p ref={errorMessage} tabIndex={-1} className="feedback" role="alert">{formError || errorText(state.error, t)}</p>}
     <details className="profile-details"><summary>{t("Saved copies & how it works", "Copie salvate e come funziona")}</summary>
       <p>{t("The server stores a salted PIN hash, never the PIN itself. Your browser uses a secure sign-in cookie; the learning records are saved on the server and cached on this device.", "Il server conserva un hash del PIN con un sale, mai il PIN stesso. Il browser usa un cookie di accesso sicuro; i dati di studio sono salvati sul server e conservati su questo dispositivo.")}</p>
+      <HStack className="profile-recovery-actions" gap={3} wrap="wrap">
       <button className="button secondary" onClick={() => void downloadRecovery().catch(() => setDownloadMessage(t("The saved copy is unavailable in this browser.", "La copia salvata non è disponibile in questo browser.")))}>{t("Download last device copy", "Scarica l’ultima copia del dispositivo")}</button>
       <button className="button secondary" onClick={() => void downloadRecovery("remote").catch(() => setDownloadMessage(t("The saved copy is unavailable in this browser.", "La copia salvata non è disponibile in questo browser.")))}>{t("Download last online copy", "Scarica l’ultima copia online")}</button>
       <button className="text-button" onClick={() => go("progress")}>{t("Progress & backups", "Progressi e backup")} →</button>
+      </HStack>
       <p role="status">{downloadMessage}</p>
     </details>
   </div>;

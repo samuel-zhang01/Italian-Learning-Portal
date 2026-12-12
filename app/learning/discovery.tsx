@@ -49,14 +49,13 @@ export function DiscoveryView({ p, t, text, go }: Props) {
   return (
     <div className="workspace academy discovery-workspace">
       <div className="discovery-intro">
-        <p className="eyebrow">{t("FIND YOUR NEXT USEFUL IDEA", "TROVA LA PROSSIMA IDEA UTILE")}</p>
         <h1 ref={heading} tabIndex={-1} className="study-focus-heading">{t("What would you like to practise?", "Che cosa vuoi esercitare?")}</h1>
         <p>{t("Find a topic across grammar, short lessons, study programmes, vocabulary and source pages. Open a result to study or practise; your search stays in this address.", "Cerca un argomento tra grammatica, lezioni brevi, percorsi di studio, lessico e pagine delle fonti. Apri un risultato per studiare o esercitarti: la ricerca resta in questo indirizzo.")}</p>
       </div>
       <div className="discovery-controls">
         <label className="field discovery-query">
           {t("Topic, word or source page", "Argomento, parola o pagina della fonte")}
-          <input type="search" value={query} maxLength={200} onChange={(event) => change(event.target.value)} placeholder={t("Try imperfect, imperfetto, Plus 1 135…", "Prova imperfetto, imperfect, Plus 1 135…")} />
+          <input type="search" value={query} maxLength={200} onChange={(event) => change(event.target.value)} placeholder={t("Try “imperfetto”", "Prova “imperfetto”")} />
         </label>
         <label className="field">
           {t("Type of material", "Tipo di materiale")}

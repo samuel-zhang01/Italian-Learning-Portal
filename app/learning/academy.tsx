@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import { Text } from "@astryxdesign/core/Text";
 import grammarData from "./grammar.json";
 import { sourcePageLabel } from "./source-references";
 import { PracticeNavigation } from "./practice-navigation";
@@ -1147,10 +1148,15 @@ function ExerciseCard({
   const [showHint, setShowHint] = useState(false);
   const [freshAttempt, setFreshAttempt] = useState(recall);
   const questionHeading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => {
-    questionHeading.current?.focus({ preventScroll: true });
-  }, []);
+  useEffect(() => focusStudyHeading(questionHeading.current, "nearest"), [exercise.id]);
   const answerInput = useRef<HTMLInputElement>(null);
+  const feedbackHeading = useRef<HTMLElement>(null);
+  const submitted = useRef(false);
+  useEffect(() => {
+    if (!submitted.current) return;
+    submitted.current = false;
+    return focusStudyHeading(feedbackHeading.current, "nearest");
+  }, [attempts.length, last]);
   const updateAnswer = (value: string) => {
     const bounded = value.slice(0, 500);
     if (recall) setRecallAnswer(bounded);
@@ -1167,6 +1173,7 @@ function ExerciseCard({
   const submit = (event: FormEvent) => {
     event.preventDefault();
     if (!answer.trim()) return;
+    submitted.current = true;
     save((state) =>
       checkGrammarAnswer(state, unit, exercise.id, answer, {
         hintUsed,
@@ -1353,7 +1360,7 @@ function ExerciseCard({
           <div
             className={`academy-feedback ${last.correct ? "correct" : "retry"}`}
           >
-            <strong>
+            <strong ref={feedbackHeading} tabIndex={-1}>
               {last.correct
                 ? last.assisted
                   ? t("✓ Correct with support.", "✓ Corretto con un aiuto.")
@@ -1623,8 +1630,8 @@ export function ProgrammeView({ p, t, text, save, go, today }: Shared) {
               {item.days.length} {t("STUDY DAYS", "GIORNI DI STUDIO")}
             </span>
             <strong>{text(item.title)}</strong>
-            {item.id === "supported-a1" && <b>{t("Recommended for mid-A1", "Consigliato per A1 intermedio")}</b>}
             <span>{text(item.summary)}</span>
+            {item.id === "supported-a1" && <b>{t("Recommended for mid-A1", "Consigliato per A1 intermedio")}</b>}
             {active?.id === item.id && (
               <b>{t("✓ My current programme", "✓ Il mio percorso attuale")}</b>
             )}
@@ -1806,7 +1813,27 @@ export function CompanionView(props: Shared & { pageId?: string }) {
   const catalogueHeading = useRef<HTMLHeadingElement>(null);
   const pageHeading = useRef<HTMLHeadingElement>(null);
   const page = routePage ?? pages.find((item) => item.id === selectedPageId);
-  useEffect(() => focusStudyHeading(pageId ? pageHeading.current : catalogueHeading.current), [pageId, page?.id]);
+  const pageList = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!pageId) return focusStudyHeading(catalogueHeading.current);
+    const list = pageList.current;
+    const selected = list?.querySelector<HTMLElement>('[aria-current="page"]');
+    const revealSelection = () => {
+      if (!list || !selected) return;
+      const listTop = list.getBoundingClientRect().top + list.clientTop;
+      const row = selected.getBoundingClientRect();
+      if (row.top < listTop) list.scrollTop += row.top - listTop;
+      else if (row.bottom > listTop + list.clientHeight) list.scrollTop += row.bottom - listTop - list.clientHeight;
+    };
+    revealSelection();
+    const observer = new ResizeObserver(revealSelection);
+    if (list && selected) {
+      observer.observe(list);
+      observer.observe(selected);
+    }
+    const cancelFocus = focusStudyHeading(pageHeading.current, "start");
+    return () => { observer.disconnect(); cancelFocus(); };
+  }, [pageId, page?.id]);
   const selectedSource = sources.find(
     (source) => source.id === (page?.sourceId ?? sourceId),
   );
@@ -1868,18 +1895,23 @@ export function CompanionView(props: Shared & { pageId?: string }) {
         </div>
       </div>
       <div className="academy-companion-controls">
-        <label className="field">
+        <label className="field companion-source-picker">
           {t("My source file", "Il mio file del corso")}
           <select
             value={selectedSource?.id ?? sourceId}
             onChange={(event) => sourceChange(event.target.value)}
           >
-            {sources.map((source) => (
-              <option key={source.id} value={source.id}>
-                {source.title}
-              </option>
+            {[...new Set(sources.map((source) => source.course))].map((course) => (
+              <optgroup key={course} label={t(`Course ${course}`, `Corso ${course}`)}>
+                {sources.filter((source) => source.course === course).map((source) => (
+                  <option key={source.id} value={source.id}>{source.title}</option>
+                ))}
+              </optgroup>
             ))}
           </select>
+          <Text className="companion-source-title" type="inherit" aria-hidden="true">
+            {selectedSource?.title}
+          </Text>
         </label>
         <label className="field">
           {t(
@@ -1918,7 +1950,7 @@ export function CompanionView(props: Shared & { pageId?: string }) {
       <div className="academy-companion-layout">
         <aside className="academy-page-browser">
           <h2>{t("Choose a page", "Scegli una pagina")}</h2>
-          <div className="academy-page-list">
+          <div className="academy-page-list" ref={pageList}>
             {shown.map((item) => (
               <button
                 key={item.id}

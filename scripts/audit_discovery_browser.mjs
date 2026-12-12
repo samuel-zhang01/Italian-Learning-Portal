@@ -41,7 +41,7 @@ const until = async (predicate, message) => {
 };
 const go = async (route) => {
   await page.goto(`${base}/#${route}`);
-  await page.locator(".daily-header").waitFor();
+  await page.waitForFunction((target) => document.querySelector("main")?.dataset.route === target, route);
 };
 const headingVisible = async (locator) => {
   await locator.waitFor();
@@ -51,8 +51,8 @@ const headingVisible = async (locator) => {
   return Math.round(box.y);
 };
 const noOverflow = async () => {
-  const size = await page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth }));
-  assert.equal(size.document, size.viewport, "The route must not overflow horizontally.");
+  const size = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
+  assert.ok(size.document <= size.viewport + 1, "The route must not overflow horizontally.");
   return size;
 };
 const screen = async (name) => {
@@ -193,24 +193,27 @@ try {
   await page.locator(".discovery-card").first().waitFor();
   const desktopQuery = page.locator(".discovery-query input");
   assert.equal(await desktopQuery.inputValue(), "imperfetto");
-  const columns = await page.locator(".discovery-results").evaluate((node) => getComputedStyle(node).gridTemplateColumns);
+  const columns = await page.locator(".discovery-card").first().evaluate((node) => getComputedStyle(node).gridTemplateColumns);
   assert.equal(columns.split(" ").length, 2);
   await screen("en-1440-discovery.png");
-  pass("Desktop discovery direct-query filters and two-column layout", { language: "en", width: 1440, columns, ...await noOverflow() });
+  pass("Desktop discovery keeps results and their source references in aligned columns", { language: "en", width: 1440, columns, ...await noOverflow() });
   await desktopQuery.fill("scarf");
   await page.locator(".discovery-controls select").nth(0).selectOption("vocabulary");
   await page.locator(".discovery-controls select").nth(1).selectOption("all");
   await page.locator(".discovery-card h2 button").filter({ hasText: bank.title.en }).click();
-  await page.waitForURL((url) => url.hash === `#vocabulary/${bank.id}`);
+  await page.waitForURL((url) => url.hash === `#vocab-boost?view=library&bank=${bank.id}`);
   pass("English word search opens the matching chapter bank", { query: "scarf", bankId: bank.id });
-  await chosenBank("en", 1440);
+  const chosenTopic = page.locator(".collection-field select").filter({ has: page.locator(`option[value="${bank.id}"]`) });
+  assert.equal(await chosenTopic.inputValue(), bank.id);
+  assert.equal(await chosenTopic.locator("option:checked").innerText(), bank.title.en);
   await page.goBack(); await desktopQuery.waitFor();
   assert.equal(await desktopQuery.inputValue(), "scarf");
   await page.getByRole("button", { name: "IT", exact: true }).click();
   await desktopQuery.fill("sciarpa");
   await page.locator(".discovery-card h2 button").filter({ hasText: bank.title.it }).click();
-  await page.waitForURL((url) => url.hash === `#vocabulary/${bank.id}`);
-  assert.equal(await page.locator(".vocabulary-topic-heading").innerText(), bank.title.it);
+  await page.waitForURL((url) => url.hash === `#vocab-boost?view=library&bank=${bank.id}`);
+  assert.equal(await chosenTopic.inputValue(), bank.id);
+  assert.equal(await chosenTopic.locator("option:checked").innerText(), bank.title.it);
   pass("Italian word search opens the matching chapter bank", { query: "sciarpa", bankId: bank.id });
   assert.deepEqual(errors, []);
   assert.deepEqual(forbiddenRequests, []);

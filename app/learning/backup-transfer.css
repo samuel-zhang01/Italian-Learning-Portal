@@ -1,1 +1,15 @@
-.backup-transfer .restore-preview{margin:18px 0;padding:18px;border:1px solid #cbbda4;background:#fcf7ea}.backup-transfer table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.9rem}.backup-transfer th,.backup-transfer td{padding:8px 4px;border-bottom:1px solid #dbd2bf;text-align:left}.backup-transfer td{font-variant-numeric:tabular-nums}.backup-transfer h4{margin:24px 0 10px}.backup-filename{overflow-wrap:anywhere;font-weight:700}.backup-transfer .button-row{flex-wrap:wrap}.backup-transfer button{max-width:100%;white-space:normal}
+.backup-transfer .restore-preview {
+  margin-block: var(--spacing-4, 1rem);
+  padding: var(--spacing-3, .75rem);
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.backup-transfer table { width: 100%; border-collapse: collapse; margin-block: var(--spacing-4, 1rem); font-size: .9rem; }
+.backup-transfer :is(th, td) { padding: .5rem .25rem; border-bottom: 1px solid var(--line); text-align: start; }
+.backup-transfer :is(th, td):not(:first-child) { white-space: nowrap; text-align: end; }
+.backup-transfer tbody th { font-weight: 500; }
+.backup-transfer td { font-variant-numeric: tabular-nums; }
+.backup-transfer h4 { margin: 1.5rem 0 .625rem; }
+.backup-filename { overflow-wrap: anywhere; font-weight: 700; }
+.backup-transfer .button-row { flex-wrap: wrap; }
+.backup-transfer button { max-width: 100%; white-space: normal; }

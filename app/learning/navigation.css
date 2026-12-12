@@ -46,16 +46,23 @@
 .daily-app :is(button, .button, .file-button) { transition: background-color 120ms ease, border-color 120ms ease; }
 .daily-app .button:active:not(:disabled) { box-shadow: inset 0 1px 2px #253b2d26; }
 
-.daily-app .practice-hub-grid { gap: 20px; }
-.daily-app .practice-hub-card { padding: 24px; gap: 16px; }
-.daily-app .practice-hub-card h2 { font-size: 20px; }
+.daily-app .practice-hub-grid { gap: 1.25rem; }
+.daily-app .practice-hub-card { padding: 1.5rem; gap: 1rem; }
+.daily-app .practice-hub-card h2 { font: normal 1.5rem/1.2 Georgia, serif; }
 .daily-app .practice-hub-card > p { font-size: 15px; line-height: 1.65; }
 .practice-hub-actions { width: 100%; margin-top: auto; display: grid; gap: 8px; }
 .practice-hub-actions > .button { width: 100%; min-height: 48px; }
-.practice-hub-actions > .text-button { justify-self: start; }
+.daily-app .practice-hub-actions > .text-button { justify-self: start; padding-inline: 0; text-align: start; }
+.practice-hub-actions > .hint { margin: 0; }
 @container (min-width: 761px) {
-  /* Reserve the same secondary-action row so the three main actions align. */
-  .practice-hub-actions { grid-template-rows: auto minmax(44px, auto); }
+  .daily-app .practice-hub-card {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 1rem;
+    align-items: start;
+  }
+  .practice-hub-actions { margin: 0; }
 }
 @container (max-width: 760px) {
   .daily-app .workspace { padding-block: 24px 40px; }
@@ -63,10 +70,156 @@
   .daily-app .practice-hub-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
 @container (max-width: 400px) {
-  .daily-app .practice-menu { padding-inline: 18px; }
-  .daily-app .workspace { padding-inline: 18px; }
   .daily-app .practice-hub-card { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .daily-app :is(button, .button, .file-button) { transition: none; }
+}
+
+/* Align the printed page, menu and binding to one content line. The focused
+   forms keep their own line length inside these same responsive margins. */
+.daily-app {
+  --page-line: 72rem;
+  --page-inset: clamp(1rem, 3.125vw, 2rem);
+  --page-frame: calc(var(--page-line) + 2 * var(--page-inset));
+  --binding-inset: max(var(--page-inset), (100% - var(--page-line)) / 2);
+  --touch-size: 2.75rem;
+  --shell-gap: .5rem;
+}
+.daily-app > main > :is(.workspace, .study-wrap) { padding-inline: var(--page-inset); }
+.daily-app > main > .workspace:not(:where(.profile-page, .arcade-playing, .oral-run)),
+.daily-app > main .workspace.vocab-quest:not(:where(.vq-round, .vq-finish)) {
+  padding-inline: var(--page-inset);
+  width: 100%;
+  max-width: var(--page-frame);
+}
+.daily-app > .daily-header,
+.daily-app > .daily-footer { padding-inline: var(--binding-inset); }
+
+.daily-app > .daily-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--shell-gap) 1.5rem;
+  height: auto;
+  min-height: 0;
+  padding-block: .875rem;
+}
+.daily-header > .wordmark { order: 0; min-height: var(--touch-size); }
+.daily-header > .lang-switch { order: 2; margin: 0; }
+.daily-app > .daily-header nav {
+  display: flex;
+  order: 1;
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .25rem;
+  padding: 0;
+}
+.daily-app > .daily-header nav button {
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  gap: .375rem;
+  padding: .5rem .75rem;
+  min-height: var(--touch-size);
+  border: 0;
+  font-size: .875rem;
+  line-height: 1.2;
+  background: transparent;
+  box-shadow: none;
+}
+.daily-app > .daily-header nav svg { display: block; width: 1.125rem; height: 1.125rem; flex: none; }
+.daily-app > .daily-header nav button::before { content: none; }
+.daily-app > .daily-header nav button[aria-current] { background: var(--green); color: var(--paper); }
+.daily-app > .daily-header nav button:hover:not([aria-current]) { background: var(--cream); }
+.daily-app .practice-menu {
+  max-width: var(--page-frame);
+  padding-inline: var(--page-inset);
+  padding-block: .5rem;
+  border-bottom: 0;
+}
+.daily-app .practice-menu > summary {
+  width: fit-content;
+  max-width: 100%;
+  min-height: var(--touch-size);
+  padding: .625rem 0;
+  border: 0;
+  background: transparent;
+  font-size: .875rem;
+  color: var(--green);
+}
+.daily-app .practice-menu > summary:is(:hover, :focus-visible, :active) {
+  background: var(--cream);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.daily-app .practice-menu[open] .study-tools-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .25rem 1rem;
+  padding: .5rem 0 1rem;
+  border-block: 1px solid var(--line);
+}
+.daily-app .practice-menu .study-tools-nav button {
+  min-width: 0;
+  padding: .5rem;
+  text-align: start;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  border-radius: 0;
+}
+.daily-app .practice-menu .study-tools-nav button::before { content: none; }
+.daily-app .practice-menu .study-tools-nav button:hover { background: var(--cream); }
+.daily-app .practice-menu .study-tools-nav button[aria-current] { color: var(--paper); background: var(--green); }
+.daily-app > .daily-footer {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--shell-gap);
+}
+.daily-footer > span { white-space: normal; }
+.daily-footer > button { max-width: 100%; min-height: var(--touch-size); }
+
+@container (max-width: 54rem) {
+  .daily-app > .daily-header { gap: .375rem 1rem; padding-block: .5rem; }
+  .daily-header > .lang-switch { order: 1; margin-inline-start: auto; }
+  .daily-app > .daily-header nav { order: 2; flex-basis: 100%; }
+  .daily-app > .daily-header nav button {
+    flex: 1 1 0;
+    min-width: max-content;
+    flex-direction: column;
+    gap: .25rem;
+    padding: .375rem .125rem;
+    font-size: .75rem;
+  }
+}
+@container (max-width: 20rem) {
+  .daily-app > .daily-header .wordmark { font-size: 1.625rem !important; }
+  .daily-app > .daily-header .brand-disc { width: 1.875rem; height: 2rem; font-size: 1.625rem; }
+}
+.daily-app.vocab-active > .daily-header {
+  padding-block: .5rem;
+  padding-inline: max(var(--page-inset), (100% - 45rem) / 2);
+}
+.daily-app.vocab-active > .daily-header nav,
+.daily-app.vocab-active .brand-disc,
+.daily-app.vocab-active .practice-menu,
+.daily-app.vocab-active .daily-footer { display: none; }
+.daily-app.vocab-active > .daily-header .wordmark { font-size: 1.5625rem !important; }
+
+@container (min-width: 68rem) {
+  .daily-app:not(.vocab-active) > .daily-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .daily-header > .wordmark { justify-self: start; }
+  .daily-header > .lang-switch { justify-self: end; }
 }

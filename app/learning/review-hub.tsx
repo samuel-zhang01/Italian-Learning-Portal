@@ -35,7 +35,6 @@ export function ReviewHub({ p, t, text, go, today }: Props) {
   return (
     <div className="workspace review-hub">
       <div className="review-hub-intro">
-        <p className="eyebrow">{t("A SMALL RETURN TO WHAT YOU HAVE PRACTISED", "UN PICCOLO RITORNO A CIÒ CHE HAI ESERCITATO")}</p>
         <h1 ref={heading} tabIndex={-1}>{t("Your next recall.", "Il tuo prossimo ripasso.")}</h1>
         <p>{t("A short plan from your saved attempts and due dates. Earlier mistakes come first. Each item opens its own practice; choosing a plan does not change your answers, points or review dates.", "Un breve piano dai tentativi salvati e dalle date di ripasso. Gli errori precedenti hanno la precedenza. Ogni voce apre la propria pratica: scegliere un piano non cambia risposte, punti o date di ripasso.")}</p>
       </div>

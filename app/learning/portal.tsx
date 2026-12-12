@@ -415,12 +415,6 @@ export default function Portal() {
           <span className="brand-disc">p.</span>
           <span>
             parliamo<span className="brand-dot">.</span>
-            <small>
-              {t(
-                "A LITTLE ITALIAN, EVERY DAY",
-                "UN PO’ D’ITALIANO, OGNI GIORNO",
-              )}
-            </small>
           </span>
         </button>
         <nav aria-label={t("Main navigation", "Navigazione principale")}>
@@ -728,15 +722,7 @@ export default function Portal() {
         {notice}
       </div>
       <footer className="daily-footer">
-        <span>
-          parliamo.{" "}
-          <span>
-            {t(
-              "Little by little, it becomes yours.",
-              "Poco a poco, diventa tuo.",
-            )}
-          </span>
-        </span>
+        <span>parliamo.</span>
         <button onClick={() => go(storageError || loadError ? "progress" : "profile")}>
           <span
             className={

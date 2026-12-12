@@ -22,13 +22,13 @@ export function replaceCatalogueParams(values: Record<string, string>) {
   window.history.replaceState(window.history.state, "", `#${catalogueRoute(path, values)}`);
 }
 
-export function focusStudyHeading(element: HTMLElement | null) {
+export function focusStudyHeading(element: HTMLElement | null, position: "top" | "start" | "nearest" = "top") {
   if (!element || typeof window === "undefined") return () => {};
   const frame = window.requestAnimationFrame(() => {
     if (!element.isConnected) return;
     element.focus({ preventScroll: true });
-    // A destination starts with its navigation visible, without a scroll animation.
-    window.scrollTo({ top: 0, behavior: "instant" });
+    if (position === "top") window.scrollTo({ top: 0, behavior: "instant" });
+    else element.scrollIntoView({ block: position, behavior: "instant" });
   });
   return () => window.cancelAnimationFrame(frame);
 }

@@ -35,7 +35,7 @@ export function A2DiagnosticView({ p, t, text, go, today, save }: Props) {
   const limited = Object.keys(state.runs).length >= 400;
   const heading = useRef<HTMLHeadingElement>(null), prompt = useRef<HTMLHeadingElement>(null), input = useRef<HTMLInputElement>(null);
   useEffect(() => focusStudyHeading(heading.current), [chapter?.id]);
-  useEffect(() => focusStudyHeading(prompt.current), [item?.id, feedback?.id, key]);
+  useEffect(() => focusStudyHeading(prompt.current, "start"), [item?.id, feedback?.id, key]);
   const update = (fn: (value: A2DiagnosticState) => A2DiagnosticState) => save((progress) => ({ ...progress, diagnostics: fn(progress.diagnostics ?? emptyA2Diagnostics()) }));
   const start = () => {
     if (!chapter || limited) return;
@@ -44,7 +44,6 @@ export function A2DiagnosticView({ p, t, text, go, today, save }: Props) {
   };
   return <div className="workspace learning-insights a2-diagnostics">
     {chapter && <button className="text-button" onClick={() => go("diagnostics")}>← {t("All chapter checks", "Tutti i controlli sui capitoli")}</button>}
-    <p className="eyebrow">{t("A SMALL SAMPLE TO CHOOSE PRACTICE", "UN PICCOLO CAMPIONE PER SCEGLIERE LA PRATICA")}</p>
     <h1 ref={heading} tabIndex={-1}>{chapter ? text(chapter.title) : t("What would help your A2 practice?", "Che cosa aiuterebbe la tua pratica A2?")}</h1>
     <p>{t("Choose a familiar Plus2 chapter. Each check samples specific grammar forms, saves your first answer and suggests preparation, practice and a transfer task. It does not certify a CEFR level or assess listening, speaking or an entire chapter.", "Scegli un capitolo di Plus2 che conosci. Ogni controllo campiona forme grammaticali specifiche, salva la prima risposta e suggerisce preparazione, pratica e un compito di applicazione. Non certifica un livello QCER e non valuta ascolto, parlato o un intero capitolo.")}</p>
     <p className="hint">{t("Try before opening notes. A hint is available and is recorded as support. Checks do not award points or complete lessons. Drafts and first answers are included in your normal progress backup.", "Prova prima di aprire gli appunti. Puoi usare un indizio, che viene registrato come aiuto. I controlli non assegnano punti e non completano lezioni. Bozze e prime risposte sono incluse nel normale backup dei progressi.")}</p>
@@ -97,7 +96,7 @@ export function WeeklyLearningReport({ p, t, go, today }: Props) {
     { title: t("A2 topic samples", "Campioni sui temi A2"), metrics: [[t("First answers saved", "Prime risposte salvate"), report.diagnostics.checked], [t("Correct without recorded hints", "Corrette senza indizi registrati"), report.diagnostics.independentCorrect], [t("Supported answers", "Risposte aiutate"), report.diagnostics.supported]], note: t("A small grammar sample does not assess a whole chapter or CEFR level.", "Un piccolo campione grammaticale non valuta un intero capitolo o un livello QCER.") },
   ];
   return <div className="workspace learning-insights weekly-learning-report">
-    <p className="eyebrow">{t("DATED EVIDENCE FROM YOUR OWN PRACTICE", "TRACCE DATATE DELLA TUA PRATICA")}</p><h1 ref={heading} tabIndex={-1}>{t("Your week of practice.", "La tua settimana di pratica.")}</h1>
+    <h1 ref={heading} tabIndex={-1}>{t("Your week of practice.", "La tua settimana di pratica.")}</h1>
     <p>{report.from} – {report.to} · {report.activeDays.length}/7 {t("days with the saved events listed below", "giorni con gli eventi salvati elencati sotto")}</p><p>{t("This rolling seven-day report describes recorded practice, not time spent, CEFR level or overall improvement. Existing tools may have trimmed older records. Untouched topics are not labelled weak.", "Questo resoconto mobile di sette giorni descrive la pratica registrata, non il tempo trascorso, il livello QCER o il miglioramento complessivo. Gli strumenti esistenti potrebbero aver ridotto le cronologie più vecchie. I temi mai esercitati non sono indicati come deboli.")}</p>
     {!report.hasEvidence && <section className="panel insights-empty"><h2>{t("No dated evidence in this window yet.", "Ancora nessuna traccia datata in questo periodo.")}</h2><p>{t("Drafts may still be saved. A quiet week does not assess your ability.", "Le bozze possono comunque essere salvate. Una settimana senza eventi non valuta la tua capacità.")}</p></section>}
     <div className="insights-report-grid">{cards.map((card) => <section className="panel" key={card.title}><h2>{card.title}</h2><dl>{card.metrics.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><p>{card.note}</p></section>)}

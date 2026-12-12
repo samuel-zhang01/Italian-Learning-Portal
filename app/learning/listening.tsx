@@ -49,7 +49,6 @@ export function ListeningView({ t }: Props) {
     window.speechSynthesis.speak(speech); setError(null);
   };
   return <div className="workspace listening-workspace">
-    <p className="eyebrow">{t("LISTEN · REPLAY · CHECK YOURSELF", "ASCOLTA · RIPETI · AUTOVERIFICA")}</p>
     <h1 ref={heading} tabIndex={-1}>{t("A little listening, at your pace.", "Un po’ di ascolto, al tuo ritmo.")}</h1>
     <p>{t("Choose an audio file from your device, or try an original portal dictation. Your audio, pasted transcript and response stay in this tab and are not uploaded or included in progress backups. Leaving or reloading clears this workspace.", "Scegli un file audio dal dispositivo oppure prova un dettato originale del portale. Audio, trascrizione incollata e risposta restano in questa scheda: non vengono caricati né inclusi nei backup dei progressi. Uscendo o ricaricando, questo spazio si svuota.")}</p>
     <div className="button-row" role="group" aria-label={t("Listening source", "Fonte dell’ascolto")}>

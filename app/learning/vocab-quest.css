@@ -63,19 +63,21 @@
   & .vq-hero .vq-primary-start:hover:not(:disabled) { background: #ffe6a2; }
   & .vq-mobile-goal { display: none; }
   & .vq-snapshot, & .vq-finish-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; border-bottom: 1px solid var(--rule); padding: 20px 0; margin: 0 0 32px; }
-  & .vq-snapshot > div { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 4px; padding: 0 12px; border-left: 1px solid var(--rule); }
+  & .vq-snapshot > div { display: grid; grid-template-rows: subgrid; grid-row: span 2; align-content: start; row-gap: var(--spacing-1); min-width: 0; padding: 0 12px; border-left: 1px solid var(--rule); }
+  & .vq-snapshot dd { grid-row: 1; }
+  & .vq-snapshot dt { grid-row: 2; overflow-wrap: anywhere; }
   & .vq-snapshot > div:first-child { border: 0; padding-left: 0; }
   & .vq-snapshot dt, & .vq-finish-stats span { margin: 0; color: var(--pencil); font-size: 13px; line-height: 1.4; }
   & .vq-snapshot dd, & .vq-finish-stats strong { font: 32px/1 var(--display); font-variant-numeric: lining-nums tabular-nums; color: var(--green); }
   & .vq-section-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
   & .vq-challenge-grid, & .vq-topic-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
-  & .vq-challenge-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: start; padding: 20px 16px; background: var(--sheet); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); }
+  & .vq-challenge-card { display: grid; grid-template-rows: subgrid; grid-row: span 4; row-gap: var(--spacing-2); justify-items: start; align-items: start; min-width: 0; overflow-wrap: anywhere; text-align: start; padding: 20px 16px; background: var(--sheet); border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); }
   & .vq-challenge-card:hover { border-color: var(--green); background: var(--sheet-warm); }
   & .vq-challenge-kind, & .vq-challenge-action, & .vq-topic-top, & .vq-invite-link { display: flex; align-items: center; gap: 8px; }
   & .vq-challenge-kind { font-size: 12px; color: var(--pencil); }
   & .vq-challenge-card > strong { font: 500 23px/1.15 var(--display); }
   & .vq-challenge-description { font-size: 14px; line-height: 1.4; color: var(--pencil); }
-  & .vq-challenge-action { margin-top: auto; padding-top: 8px; color: var(--green); font-size: 13px; font-weight: 600; }
+  & .vq-challenge-action { align-self: end; padding-top: 8px; color: var(--green); font-size: 13px; font-weight: 600; }
   & .vq-topics { margin-top: 32px; }
   & .vq-search-label { display: block; margin-bottom: 8px; font-size: 14px; }
   & #vocab-search, & #vocab-answer, & .vq-round-settings select { width: 100%; min-height: 48px; box-sizing: border-box; padding: 12px 16px; border: 1px solid #a39880; border-radius: 4px; color: var(--ink); background: var(--sheet); box-shadow: none; font: inherit; font-size: 16px; }
@@ -96,7 +98,7 @@
   & .vq-more { width: 100%; margin-top: 16px; }
   & .vq-round-settings { margin-top: 24px; }
   & :is(.vq-round-settings, .vq-end, .vocab-example) summary { cursor: pointer; background: transparent; padding: 12px 4px; border: 0; font-size: 14px; }
-  & .vq-round-settings > div { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+  & .vq-round-settings > div { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: 16px; }
   & .vq-round-settings label { font-size: 14px; }
   & .vq-round-settings select { display: block; margin-top: 8px; }
   & :is(.vq-round-settings > p, .vq-reward-note, .vq-next-badge, .vq-round-saved) { color: var(--pencil); font-size: 13px; line-height: 1.5; margin-top: 12px; }
@@ -107,7 +109,7 @@
   & .vq-sidebar .vq-section-heading > svg { display: none; }
   & .vq-daily-goal { text-align: center; }
   & .vq-daily-goal p { font-size: 14px; line-height: 1.5; color: var(--pencil); }
-  & .vq-goal-ring { position: relative; width: 120px; margin: 12px auto; }
+  & .vq-goal-ring { position: relative; width: min(100%, 8em); margin: 12px auto; }
   & .vq-goal-ring svg { display: block; width: 100%; transform: rotate(-90deg); }
   & .vq-goal-ring circle { fill: none; stroke: #e4dece; stroke-width: 7; }
   & .vq-goal-ring circle.vq-goal-ring-fill { stroke: var(--green); }
@@ -121,7 +123,8 @@
   & .vq-badge-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px 8px; }
   & .vq-badge { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
   & .vq-badge > span { display: grid; place-items: center; position: relative; border: 1px solid var(--rule); border-radius: 50%; height: 40px; width: 40px; background: var(--sheet-warm); color: var(--pencil); }
-  & .vq-badge strong { font-size: 12px; font-weight: 500; }
+  & .vq-badge strong { font-size: 12px; font-weight: 500; overflow-wrap: anywhere; }
+  & .vq-badge small { margin-top: auto; }
   & .vq-badge.is-earned > span { background: #ffe19b; border-color: #b1903c; color: var(--green); }
   & .vq-badge i { position: absolute; right: -4px; bottom: -2px; display: grid; place-items: center; width: 16px; height: 16px; background: var(--green); color: white; border-radius: 50%; }
   & .vq-collection-invite { display: grid; grid-template-columns: auto 1fr; text-align: left; align-items: center; gap: 8px 12px; padding: 16px; border: 1px solid var(--rule); border-radius: 4px; background: var(--sheet-warm); color: var(--green); }
@@ -174,23 +177,27 @@
   & .vq-finish-hero { display: flex; gap: 24px; align-items: center; padding: 24px; background: var(--sheet-warm); border: 1px solid var(--rule); }
   & .vq-finish-hero .vq-buddy { width: clamp(72px,15vw,120px); flex: none; }
   & .vq-finish-hero p { margin-top: 8px; }
-  & .vq-finish-stats > div { display: grid; justify-items: center; text-align: center; gap: 8px; }
+  & .vq-finish-stats > div { display: grid; grid-template-rows: subgrid; grid-row: span 2; justify-items: center; text-align: center; row-gap: var(--spacing-2); overflow-wrap: anywhere; }
   & .vq-finish-stats svg { display: none; }
   & .vq-finish-goal { display: flex; align-items: center; gap: 16px; }
   & .vq-finish-goal > div { flex: 1; min-width: 0; }
   & .vq-finish-goal strong { display: block; margin-bottom: 8px; }
   & .vq-finish-goal small { display: block; color: var(--pencil); }
   & .vq-finish-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0; }
-  & .vq-round-receipt > div { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 8px 0; border-bottom: 1px solid var(--rule); }
-  & .vq-round-receipt > div > span:first-child { flex: 1; min-width: 100px; }
+  & .vq-round-receipt { display: grid; grid-template-columns: minmax(0,1fr) auto auto; column-gap: var(--spacing-3); }
+  & .vq-round-receipt > * { grid-column: 1/-1; }
+  & .vq-round-receipt > div { display: grid; grid-template-columns: subgrid; align-items: center; padding-block: var(--spacing-2); border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+  & .vq-round-receipt .word-status { justify-self: start; }
+  & .vq-round-receipt button { justify-self: end; }
   & .vq-round-receipt small { display: block; color: var(--pencil); font-size: 14px; }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 62rem) {
   .daily-app .vocab-quest {
     & .vq-dashboard { grid-template-columns: minmax(0,1fr); gap: 24px; }
     & .vq-sidebar { grid-template-columns: repeat(2,minmax(0,1fr)); border: 0; padding: 0; }
     & .vq-sidebar .vq-daily-goal { display: none; }
+    & .vq-collection-invite { grid-column: 1 / -1; }
     & .vq-mobile-goal { display: block; grid-column: 1/-1; padding-top: 12px; border-top: 1px solid #70816d; }
     & .vq-mobile-goal > span { display: flex; gap: 8px; align-items: center; font-size: 13px; margin-bottom: 8px; }
     & .vq-mobile-goal strong { margin-left: auto; }
@@ -218,7 +225,7 @@
     & .vq-snapshot dd { font-size: 26px; }
     & .vq-section-heading { margin-bottom: 12px; }
     & .vq-challenge-grid { grid-template-columns: minmax(0,1fr); gap: 8px; }
-    & .vq-challenge-card { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; padding: 12px 16px; }
+    & .vq-challenge-card { grid-row: auto; grid-template-rows: auto; grid-template-columns: minmax(0,1fr) fit-content(45%); gap: 4px 8px; padding: 12px 16px; }
     & .vq-challenge-kind { grid-column: 2; grid-row: 1; align-self: center; }
     & .vq-challenge-card > strong { grid-column: 1; grid-row: 1; }
     & .vq-challenge-description { grid-column: 1/-1; }
@@ -229,6 +236,9 @@
     & .vq-finish-hero { padding: 16px; gap: 12px; }
     & .vq-finish-actions { display: grid; }
     & .vq-finish-hero h1 { font-size: 30px; }
+    & .vq-round-receipt { grid-template-columns: minmax(0,1fr) auto; }
+    & .vq-round-receipt > div > span:first-child { grid-column: 1/-1; }
+    & .vq-round-receipt .word-status { grid-column: 1; }
   }
 }
 @media (max-width: 360px) {
@@ -237,7 +247,7 @@
     &.vq-round { padding-inline: 8px; }
     & .vq-question { padding-inline: 8px; }
     & .vq-accent-keys { gap: 1px; }
-    & .vq-hero { grid-template-columns: minmax(0,1fr) 76px; padding: 16px; gap: 12px; }
+    & .vq-hero { grid-template-columns: minmax(0,1fr) 5.5rem; padding: 16px; gap: 12px; }
     & .vq-hero h2 { font-size: 30px; }
     & .vq-view-nav svg { display: none; }
     & .vq-view-nav button { padding-inline: 8px; }

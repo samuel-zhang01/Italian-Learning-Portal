@@ -186,15 +186,15 @@ export function DailySession({
   const requestedActivityFocus = useRef(false);
   useEffect(() => {
     if (window.matchMedia("(max-width: 680px)").matches)
-      return focusStudyHeading(activityHeading.current);
+      return focusStudyHeading(activityHeading.current, "start");
   }, []);
   useEffect(() => {
     if (!requestedActivityFocus.current) return;
     requestedActivityFocus.current = false;
-    return focusStudyHeading(activityHeading.current);
+    return focusStudyHeading(activityHeading.current, "start");
   }, [active]);
   const chooseActivity = (activity: SessionActivity) => {
-    if (activity === active) { focusStudyHeading(activityHeading.current); return; }
+    if (activity === active) { focusStudyHeading(activityHeading.current, "start"); return; }
     requestedActivityFocus.current = true;
     setActive(activity);
   };
@@ -765,7 +765,7 @@ export function VocabularyView({
     ?? banks.find((bank) => bank.id === chapter?.bankId)?.id ?? banks[0].id);
   const [query, setQuery] = useState(() => typeof window === "undefined" ? "" : new URLSearchParams(window.location.hash.split("?")[1] ?? "").get("q") ?? "");
   const bankHeading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => bankId ? focusStudyHeading(bankHeading.current) : undefined, [bankId]);
+  useEffect(() => bankId ? focusStudyHeading(bankHeading.current, "start") : undefined, [bankId]);
   const remember = (id: string, value: string) => {
     const params = new URLSearchParams(); if (value.trim()) params.set("q", value);
     window.history.replaceState(window.history.state, "", `#vocabulary/${id}${params.size ? `?${params}` : ""}`);
@@ -838,7 +838,7 @@ export function VocabularyView({
             className="button secondary"
             aria-pressed={b.id === selected}
             key={b.id}
-            onClick={() => { setSelected(b.id); remember(b.id, query); focusStudyHeading(bankHeading.current); }}
+            onClick={() => { setSelected(b.id); remember(b.id, query); focusStudyHeading(bankHeading.current, "start"); }}
           >
             {text(b.title)}
           </button>
