@@ -36,9 +36,15 @@ function offlineRuntime(globals = {}) {
   return exports;
 }
 test('offline download includes only public emitted assets and preserves unrelated caches', async () => {
-  const f = fixture(); let pending;
+  const f = fixture({
+    ...fixture().bundle,
+    'assets/focusOutline.stylex-abc.js': { type: 'chunk', code: 'export const focus = true' },
+    'assets/notes.private.txt': { type: 'asset', source: 'excluded' },
+  }); let pending;
   f.handlers.install({waitUntil: p => pending = p}); await pending;
   assert.ok(f.requests.includes('/assets/main-abc.js'));
+  assert.ok(f.requests.includes('/assets/focusOutline.stylex-abc.js'));
+  assert.ok(!f.requests.includes('/assets/notes.private.txt'));
   assert.ok(!f.requests.some(p => p.includes('book') || p.includes('materials')));
   f.handlers.activate({waitUntil: p => pending = p}); await pending;
   assert.deepEqual(f.deleted, ['parliamo-public-old']);

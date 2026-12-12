@@ -37,7 +37,7 @@ export function offlineBuild(): Plugin {
         icons: [{ src: "/app-icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }],
       });
       this.emitFile({ type: "asset", fileName: "manifest.webmanifest", source: manifest });
-      const files = Object.keys(bundle).filter(name => /^(index\.html|assets\/[A-Za-z0-9_-]+\.(js|css|webp|svg|woff2?))$/.test(name)).sort();
+      const files = Object.keys(bundle).filter(name => /^(index\.html|assets\/[A-Za-z0-9_-]+(?:\.[A-Za-z0-9_-]+)*\.(js|css|webp|svg|woff2?))$/.test(name)).sort();
       const urls = ["/", ...files.filter(n => n !== "index.html").map(n => "/" + n), "/app-icon.svg", "/favicon.svg", "/manifest.webmanifest"];
       const workerTemplate = `
 const CACHE = 'parliamo-public-__PARLIAMO_OFFLINE_RELEASE__';
