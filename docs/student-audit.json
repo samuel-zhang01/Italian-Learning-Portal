@@ -351,8 +351,13 @@
         "en",
         "it"
       ],
-      "observations": 228,
-      "failures": 0
+      "observations": 684,
+      "failures": 0,
+      "engines": [
+        "Chromium",
+        "Firefox",
+        "WebKit"
+      ]
     },
     "vocabulary": {
       "simpleCsvRows": 3057,
