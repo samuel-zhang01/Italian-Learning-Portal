@@ -24,7 +24,7 @@
     "Image-based tables can have OCR defects. Teaching examples and cited concepts were checked; OCR is not used as an automatic answer key.",
     "The reference glossary, songs, external video listening activities and complete course homework are not reproduced.",
     "No original class audio is supplied by the daily app; optional playback uses device speech synthesis.",
-    "Course 3 future conditional, imperfect, future and imperative syllabus topics await corresponding lessons."
+    "At the initial October review, the syllabus alone was insufficient evidence for the conditional, imperfect, future and imperative. Subsequent dated reviews below document the supplied lessons on the imperative, imperfect and conditional."
   ],
   "files": [
     {
@@ -657,5 +657,185 @@
       "sourceRevision": "068ff7e7ff44106e4a9668f2891ee7b76b59a985",
       "sourceCI": "https://github.com/samuel-zhang01/Italian-Learning-Portal/actions/runs/43271925492"
     }
+  },
+  "course3_weeks6_9_2026_12_12": {
+    "reviewedOn": "2026-12-12",
+    "programmeId": "course3-weeks6-9",
+    "totalSources": 6,
+    "totalPagesAndSlides": 90,
+    "practiceCompanions": 58,
+    "referenceCompanions": 32,
+    "newMissions": 11,
+    "coreDays": 10,
+    "optionalBeginnerMission": "week7-count-back-to-the-hour",
+    "sources": [
+      {
+        "id": "src-59efa543b4ed",
+        "filename": "PDF_Week_6_Imperfetto.pdf",
+        "archivePath": "Course 3/PDF_Week_6_Imperfetto.pdf",
+        "sha256": "59efa543b4ed7c42e00ca27f600541bf2a6773e4e4f22610ae0f7ba00b13e2e9",
+        "physicalPagesOrSlides": 12,
+        "unit": "physical PDF page",
+        "label": {
+          "en": "Week 6 · Memories and past habits",
+          "it": "Settimana 6 · Ricordi e abitudini passate"
+        },
+        "referenceOnly": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ],
+        "missionIds": [
+          "week6-voices-at-the-table",
+          "week6-two-actions-at-once",
+          "week6-usually-and-that-once"
+        ],
+        "reviewNotes": [
+          "Past habits, simultaneous actions and the contrast with a single completed event are practised in new situations. Assignment pointers receive no practice credit."
+        ]
+      },
+      {
+        "id": "src-30d32f134999",
+        "filename": "PDF.pdf",
+        "archivePath": "Course 3/PDF.pdf",
+        "sha256": "30d32f134999872e06ad56920f3013da9a8eb46378eebcaa96e5b3317b757195",
+        "physicalPagesOrSlides": 19,
+        "unit": "physical PDF page",
+        "label": {
+          "en": "Week 7 · The conditional (pre-intermediate)",
+          "it": "Settimana 7 · Il condizionale (pre-intermedio)"
+        },
+        "referenceOnly": [
+          1,
+          2,
+          3,
+          11,
+          17,
+          18,
+          19
+        ],
+        "missionIds": [
+          "week7-imagine-a-shared-afternoon",
+          "week7-soften-a-request",
+          "week7-report-managing",
+          "week8-who-replied"
+        ],
+        "reviewNotes": [
+          "The cover identifies the pre-intermediate class and physical page 2 explicitly identifies Week 7. The 15-page PDF_Week_7.pdf is a separate beginners packet.",
+          "The appendix reviews cominciare with two auxiliaries, farcela, negative coordination and indefinite subjects. The source correction and homework activities stay private.",
+          "Physical pages 7, 9, 12–15, 17–19 include substantial image text. The PDF was rendered to check these pages against extraction and OCR."
+        ]
+      },
+      {
+        "id": "src-1a279fa17cdf",
+        "filename": "PDF_Week_7.pdf",
+        "archivePath": "Course 3/PDF_Week_7.pdf",
+        "sha256": "1a279fa17cdf084dafa3f66b62564aedc59792581f0837cbd677d35a23d67ee0",
+        "physicalPagesOrSlides": 15,
+        "unit": "physical PDF page",
+        "label": {
+          "en": "Week 7 · Likes and telling the time (beginner refresher)",
+          "it": "Settimana 7 · Gusti e orari (ripasso principianti)"
+        },
+        "referenceOnly": [
+          1,
+          2,
+          3,
+          14,
+          15
+        ],
+        "missionIds": [
+          "week7-count-back-to-the-hour"
+        ],
+        "reviewNotes": [
+          "The cover identifies a beginner class. It is a different file from the older twenty-page Course 1 handout. The clock transfer is optional, alongside the existing piacere and agreement material."
+        ]
+      },
+      {
+        "id": "src-ece283eedfa1",
+        "filename": "PDF_Week_8_L2.pdf",
+        "archivePath": "Course 3/PDF_Week_8_L2.pdf",
+        "sha256": "ece283eedfa114deb13982e3874c6e3646807b87eb224ab7f31a4ba7f353ead3",
+        "physicalPagesOrSlides": 12,
+        "unit": "physical PDF page",
+        "label": {
+          "en": "Week 8 · Review and advice",
+          "it": "Settimana 8 · Ripasso e consigli"
+        },
+        "referenceOnly": [
+          1,
+          2,
+          3,
+          10,
+          11,
+          12
+        ],
+        "missionIds": [
+          "week8-who-replied"
+        ],
+        "reviewNotes": [
+          "Page 2 recaps topics. Page 3 previews the following term and is not evidence that its advanced topics were taught.",
+          "Page 10 has class listening questions. No embedded file or audio link was present on that page; no answer or transcription was inferred.",
+          "Page 12 is an independent oral assignment. The PDF contains no filled submission. Image-based activity prompts on pages 5, 7 and 8 were visually reviewed."
+        ]
+      },
+      {
+        "id": "src-8e1ea9ea1e4b",
+        "filename": "Week 8_Il Testamento scomparso.pptx",
+        "archivePath": "Course 3/Week 8_Il Testamento scomparso.pptx",
+        "sha256": "8e1ea9ea1e4b285bbbd6f4d66f0cfc922889b6fac9ad2d436295fe253f70c0af",
+        "physicalPagesOrSlides": 11,
+        "unit": "slide",
+        "label": {
+          "en": "Week 8 · The missing will",
+          "it": "Settimana 8 · Il testamento scomparso"
+        },
+        "referenceOnly": [
+          1,
+          2
+        ],
+        "missionIds": [
+          "week8-compare-accounts"
+        ],
+        "reviewNotes": [
+          "Numbering follows the 11 slides in the supplied deck. Both the slide text and the rendered slides were reviewed; slides 2, 4 and 10 contain image-based labels.",
+          "An independent role-play, separate from the revision PDF. Portal practice uses different people, objects and events. The dossier, testimony, clues and verdict are not republished."
+        ]
+      },
+      {
+        "id": "src-054fae6a9c99",
+        "filename": "Week 9_Ripasso_Term 1.pptx",
+        "archivePath": "Course 3/Week 9_Ripasso_Term 1.pptx",
+        "sha256": "054fae6a9c99c776a4bfdf5f957c895d35c1ae1c395fc64b121acfa2ba59ccff",
+        "physicalPagesOrSlides": 21,
+        "unit": "slide",
+        "label": {
+          "en": "Week 9 · End-of-term review",
+          "it": "Settimana 9 · Ripasso di fine trimestre"
+        },
+        "referenceOnly": [
+          1,
+          2,
+          3,
+          4,
+          19,
+          20,
+          21
+        ],
+        "missionIds": [
+          "week8-compare-accounts",
+          "week9-pass-on-preferences",
+          "week9-change-the-narrator"
+        ],
+        "reviewNotes": [
+          "All 21 slides were visually checked. This is cumulative retrieval, not an additional grammar level.",
+          "Slide 4 links an external song; no lyrics, audio or presumed listening answers are reproduced. Slides 3 and 20 concern independent assignments.",
+          "Fresh practice focuses on reporting a preference and retelling the same event about a different subject. Cross-week links and existing grammar units revisit other tournament themes."
+        ]
+      }
+    ],
+    "coverage": "The original sources remain in the private archive. Local PDF connection uses the file checksum. The mystery and tournament decks are cited by the slide numbers in the supplied presentations. Independent assignments, the private mystery solution, an external song and unavailable audio have no published answers."
   }
 }

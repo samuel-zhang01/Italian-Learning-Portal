@@ -1,4 +1,5 @@
 import type { GrammarUnit, Mission, PageCompanion, Pair, Programme, Progress, Source, VocabularyBank } from "./types.ts";
+import { sourceTitle } from "./source-references.ts";
 
 export type DiscoveryKind = "grammar" | "lesson" | "programme" | "vocabulary" | "page" | "source";
 export type DiscoveryLevel = "all" | "A1" | "A2";
@@ -63,6 +64,7 @@ export function buildDiscoveryIndex(data: Catalogue): DiscoveryEntry[] {
   const sourceById = new Map(data.sources.map((source) => [source.id, source]));
   const unitById = new Map(data.units.map((unit) => [unit.id, unit]));
   const sourceLevel = (source: Source) => {
+    if (source.level) return source.level;
     const title = normaliseSearch(`${source.title} ${source.path}`);
     return title.includes("nuovo espresso plus 2") ? "A2" : title.includes("nuovo espresso plus 1") ? "A1" : null;
   };
@@ -79,7 +81,7 @@ export function buildDiscoveryIndex(data: Catalogue): DiscoveryEntry[] {
   };
   const refText = (values: DiscoveryEntry["sources"]) => values.map((ref) => {
     const source = sourceById.get(ref.id);
-    return `${source?.title ?? ""} ${source?.path ?? ""} ${ref.pages.join(" ")}`;
+    return source ? `${pairText(sourceTitle(source))} ${source.path} ${ref.pages.join(" ")}` : "";
   }).join(" ");
   const levelOf = (units: GrammarUnit[]) => {
     const levels = new Set(units.map((unit) => unit.level));
@@ -122,7 +124,7 @@ export function buildDiscoveryIndex(data: Catalogue): DiscoveryEntry[] {
   for (const source of data.sources) {
     const first = data.pages.find((page) => page.sourceId === source.id);
     if (!first) continue;
-    add({ id: source.id, kind: "source", title: { en: source.title, it: source.title },
+    add({ id: source.id, kind: "source", title: sourceTitle(source),
       summary: source.pagination
         ? { en: `${source.pages} pages in the reviewed document render. Word pagination may differ.`, it: `${source.pages} pagine nel documento renderizzato e verificato. L’impaginazione in Word può variare.` }
         : { en: `${source.pages} physical pages / slides. Open its companion catalogue.`, it: `${source.pages} pagine / diapositive fisiche. Apri le schede della fonte.` },
@@ -132,10 +134,12 @@ export function buildDiscoveryIndex(data: Catalogue): DiscoveryEntry[] {
   for (const page of data.pages) {
     const source = sourceById.get(page.sourceId);
     if (!source) continue;
+    const name = sourceTitle(source);
+    const slide = source.path.toLowerCase().endsWith(".pptx");
     add({ id: page.id, kind: "page", title: page.focus,
       summary: source.pagination
-        ? { en: `${source.title} · reviewed render page ${page.page}`, it: `${source.title} · pagina ${page.page} del documento renderizzato e verificato` }
-        : { en: `${source.title} · physical page ${page.page}`, it: `${source.title} · pagina fisica ${page.page}` },
+        ? { en: `${name.en} · reviewed render page ${page.page}`, it: `${name.it} · pagina ${page.page} del documento renderizzato e verificato` }
+        : { en: `${name.en} · ${slide ? "slide" : "physical page"} ${page.page}`, it: `${name.it} · ${slide ? "diapositiva" : "pagina fisica"} ${page.page}` },
       route: `companion/${page.id}`, level: sourceLevel(source) ?? levelOf(page.unitIds.map((id) => unitById.get(id)).filter((unit): unit is GrammarUnit => Boolean(unit))),
       sources: [{ id: source.id, pages: [page.page] }], pageKind: page.kind,
       terms: `${pairText(page.focus)} ${source.title} ${source.path} ${page.page} ${page.unitIds.map((id) => unitById.get(id)).filter((unit): unit is GrammarUnit => Boolean(unit)).map(grammarSearchText).join(" ")}` });

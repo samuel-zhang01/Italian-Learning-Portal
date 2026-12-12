@@ -313,5 +313,76 @@
       "sourceRevision": "068ff7e7ff44106e4a9668f2891ee7b76b59a985",
       "sourceCI": "https://github.com/samuel-zhang01/Italian-Learning-Portal/actions/runs/43271925492"
     }
+  },
+  "course3_weeks6_9_2026_12_12": {
+    "programme": "course3-weeks6-9",
+    "testedAgainst": "Local production build on 2026-12-12, with isolated synthetic progress.",
+    "journey": {
+      "missions": 11,
+      "coreDays": 10,
+      "optionalBeginnerLessons": 1,
+      "languages": [
+        "en",
+        "it"
+      ],
+      "allMissionViewports": {
+        "en": 390,
+        "it": 320
+      },
+      "representativeDesktopWidth": 1440,
+      "checks": 57,
+      "layoutObservations": 34,
+      "focusChecks": 8,
+      "tested": [
+        "Opening the preview, visiting the optional lesson and returning preserve the current programme. Explicit selection starts the new route.",
+        "Each mission supports correction after a wrong first answer, draft reload, self-assessment, first-attempt scoring, a notebook entry and an independently answered next-day review.",
+        "Guided daily practice includes a vocabulary bank, an original scene, bilingual feedback, a speaking prompt and a memory trail.",
+        "PDF page and presentation slide citations open the corresponding source entry. Reference-only homework pages identify the independent work."
+      ]
+    },
+    "sharedLayout": {
+      "widths": [
+        320,
+        879,
+        1440
+      ],
+      "routeAndDisclosureStates": 38,
+      "languages": [
+        "en",
+        "it"
+      ],
+      "observations": 228,
+      "failures": 0
+    },
+    "vocabulary": {
+      "simpleCsvRows": 3057,
+      "newRows": 157,
+      "visibleEntries": 3109,
+      "previousCsvIdentitiesChecked": 2900,
+      "vocabularyTests": 44
+    },
+    "repositoryChecks": {
+      "dailyTestsPassed": 344,
+      "typecheck": "passed",
+      "lint": "passed",
+      "productionBuild": "passed",
+      "astryxDoctor": {
+        "passed": 14,
+        "warnings": 0,
+        "failures": 0
+      },
+      "offlineBrowserChecksPassed": 6
+    },
+    "fixes": [
+      "Specified one simple imperfect verb in the Week 8 account-comparison prompts so the accepted response matches the instruction.",
+      "Rephrased an Italian recall clue for nessuno that disclosed the answer.",
+      "Clarified that a change of narrator changes the form of the auxiliary. The auxiliary choice follows the verb and context.",
+      "Labelled the separate Week 7 classes by level and topic, made them discoverable under the corresponding level filters, and set the guided session level independently of shared vocabulary bank difficulty."
+    ],
+    "limits": [
+      "Chromium used simulated phone and desktop viewports. Physical devices and screen readers were outside this audit.",
+      "The next-day checks advance an isolated browser clock.",
+      "Some class listening tasks require a separate recording. The portal supplies original practice, and the private companions identify the listening steps."
+    ]
   }
 }

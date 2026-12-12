@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-12",
+  "reviewedOn": "2026-12-12",
   "banks": [
     {
       "id": "survival",
@@ -12459,6 +12459,669 @@
         "it": "Inventa un messaggio dopo un fine settimana fuori. Di’ che cosa sembra utile a te o al gruppo e che cosa vi manca. Usa sembrare una volta e mancare una volta."
       },
       "resource": "club"
+    },
+    {
+      "missionId": "week6-voices-at-the-table",
+      "bank": "espresso2-u02",
+      "notes": [
+        {
+          "en": "In the imperfetto, fare uses facev-, bere uses bevev- and dire uses dicev-. The ending still tells us who: facevo, facevamo, facevano. Set the memory in the past and pick an ending for each person.",
+          "it": "All’imperfetto, fare ha la base facev-, bere ha bevev- e dire ha dicev-. La desinenza indica chi compiva l’azione: facevo, facevamo, facevano. Colloca il ricordo nel passato e scegli la desinenza per ogni persona."
+        },
+        {
+          "en": "Say bevo aloud, then listen to the middle syllables of bevevamo.",
+          "it": "Di’ bevo ad alta voce, poi ascolta le sillabe centrali di bevevamo."
+        },
+        {
+          "en": "Try the same memory with one cousin and then with two cousins. Does the ending change?",
+          "it": "Prova a raccontare lo stesso ricordo prima con un cugino e poi con due cugini. Cambia la desinenza?"
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: Who used to make the biscuits?",
+          "it": "A: Chi faceva i biscotti?"
+        },
+        {
+          "en": "B: My grandparents used to make them.",
+          "it": "B: Li facevano i miei nonni."
+        },
+        {
+          "en": "A: And what did you all use to drink?",
+          "it": "A: E voi che cosa bevevate?"
+        },
+        {
+          "en": "B: We used to drink apple juice.",
+          "it": "B: Bevevamo succo di mela."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "Which fruit is in the drink? Write its Italian name in the singular.",
+          "it": "Di quale frutto è il succo? Scrivi il nome italiano al singolare."
+        },
+        "answers": [
+          "mela",
+          "la mela"
+        ],
+        "explanation": {
+          "en": "The drink is succo di mela, apple juice.",
+          "it": "La bevanda è il succo di mela."
+        }
+      },
+      "frame": {
+        "en": "Every Sunday ___ used to ___. We used to ___.",
+        "it": "Ogni domenica ___ faceva / diceva ___. Noi bevevamo ___."
+      },
+      "speaking": {
+        "en": "Invent a family ritual at a meal. Give two people or groups different habits using two of fare, bere and dire.",
+        "it": "Inventa un rito familiare a tavola. Attribuisci due abitudini diverse a due persone o gruppi usando due verbi fra fare, bere e dire."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week6-two-actions-at-once",
+      "bank": "espresso2-u02",
+      "notes": [
+        {
+          "en": "Mentre means “while”. When you picture two past actions already in progress together, use the imperfetto for both: mentre disegnavo, tu leggevi. Match each ending to its own subject. The two actions can overlap without starting or ending at exactly the same time.",
+          "it": "Mentre introduce un’azione in corso. Quando immagini due azioni passate che si svolgevano contemporaneamente, usa l’imperfetto per entrambe: mentre disegnavo, tu leggevi. Concorda ogni verbo con il suo soggetto. Le due azioni possono sovrapporsi anche se iniziano o finiscono in momenti diversi."
+        },
+        {
+          "en": "Say each half alone and name its subject before joining the halves.",
+          "it": "Pronuncia ogni metà da sola e indica il soggetto, poi unisci le due parti."
+        },
+        {
+          "en": "You can move the mentre clause to the end without changing which actions overlap.",
+          "it": "Puoi spostare la frase con mentre alla fine: le azioni contemporanee restano le stesse."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: What were you doing before the concert?",
+          "it": "A: Che cosa facevi prima del concerto?"
+        },
+        {
+          "en": "B: I was arranging the lights while Lia was rehearsing.",
+          "it": "B: Sistemavo le luci mentre Lia provava."
+        },
+        {
+          "en": "A: Was she singing?",
+          "it": "A: Cantava?"
+        },
+        {
+          "en": "B: No, she was playing the violin.",
+          "it": "B: No, suonava il violino."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "Which instrument was Lia playing? Answer in Italian.",
+          "it": "Quale strumento suonava Lia? Rispondi in italiano."
+        },
+        "answers": [
+          "violino",
+          "il violino"
+        ],
+        "explanation": {
+          "en": "Lia was playing the violin. The other speaker was arranging the lights.",
+          "it": "Lia suonava il violino. L’altra persona sistemava le luci."
+        }
+      },
+      "frame": {
+        "en": "While ___ was ___, the others were ___.",
+        "it": "Mentre ___ preparava ___, gli altri sistemavano ___."
+      },
+      "speaking": {
+        "en": "Picture a team getting a room ready. Say what one person was doing while the others were doing something else.",
+        "it": "Immagina un gruppo che preparava una sala. Di’ che cosa faceva una persona mentre gli altri facevano altro."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week6-usually-and-that-once",
+      "bank": "past",
+      "notes": [
+        {
+          "en": "Choose the viewpoint. The imperfetto shows what normally went on in a past period. The passato prossimo presents an episode as complete. Even the same verb can move between the two: leggevo for a habit, ho letto for one completed reading. A time expression helps your listener hear the change.",
+          "it": "Scegli il punto di vista. L’imperfetto presenta ciò che succedeva abitualmente in un periodo passato. Il passato prossimo presenta un episodio concluso. Anche lo stesso verbo può passare da un tempo all’altro: leggevo per un’abitudine, ho letto per una lettura conclusa. Un’espressione di tempo aiuta a cogliere il cambio."
+        },
+        {
+          "en": "Think of the habit as a whole period and the exception as one dot on its timeline.",
+          "it": "Pensa all’abitudine come a un periodo e all’eccezione come a un punto su quella linea del tempo."
+        },
+        {
+          "en": "Read your second sentence alone. Can someone tell what actually happened?",
+          "it": "Leggi solo la seconda frase. Chi ti ascolta capisce che cosa è successo davvero?"
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: Where did you usually buy your bread?",
+          "it": "A: Dove compravi il pane di solito?"
+        },
+        {
+          "en": "B: I used to buy it at the market.",
+          "it": "B: Lo compravo al mercato."
+        },
+        {
+          "en": "A: And last Friday?",
+          "it": "A: E venerdì scorso?"
+        },
+        {
+          "en": "B: The market was closed. I bought it at the station.",
+          "it": "B: Il mercato era chiuso. L’ho comprato alla stazione."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "Where was the one-off purchase? Give the Italian place name, with or without its article or preposition.",
+          "it": "Dove è avvenuto l’acquisto eccezionale? Scrivi il luogo, con o senza articolo o preposizione."
+        },
+        "answers": [
+          "stazione",
+          "la stazione",
+          "alla stazione"
+        ],
+        "explanation": {
+          "en": "The market was the usual place. Last Friday the bread came from the station.",
+          "it": "Il mercato era il posto abituale. Venerdì scorso il pane veniva dalla stazione."
+        }
+      },
+      "frame": {
+        "en": "In those days I usually ___. One day, though, I ___.",
+        "it": "A quei tempi di solito ___. Un giorno, invece, ___."
+      },
+      "speaking": {
+        "en": "Choose a real or imagined Saturday habit. Tell what you usually did and what you did differently one Saturday.",
+        "it": "Scegli un’abitudine del sabato, vera o inventata. Racconta che cosa facevi di solito e che cosa hai fatto di diverso un sabato."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week7-imagine-a-shared-afternoon",
+      "bank": "espresso2-u03",
+      "notes": [
+        {
+          "en": "Use the present conditional to picture a possible choice. The endings are -ei for io, -emmo for noi and -ebbero for loro. With regular -are verbs the a changes to e before the ending: disegnare → disegnerei. With partire, the i stays: partirei.",
+          "it": "Per immaginare una scelta possibile usa il condizionale presente. Le desinenze sono -ei per io, -emmo per noi e -ebbero per loro. Nei verbi regolari in -are la a diventa e: disegnare → disegnerei. Con partire la i rimane: partirei."
+        },
+        {
+          "en": "Start with a single verb and change the person: partirei, partiremmo, partirebbero.",
+          "it": "Parti da un solo verbo e cambia la persona: partirei, partiremmo, partirebbero."
+        },
+        {
+          "en": "Read the message as a possibility. You have not booked anything yet.",
+          "it": "Leggi il messaggio come una possibilità. Non hai ancora prenotato niente."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: With a spare hour, where would you stop?",
+          "it": "A: Con un’ora libera, dove ti fermeresti?"
+        },
+        {
+          "en": "B: I would visit the old theatre.",
+          "it": "B: Visiterei il vecchio teatro."
+        },
+        {
+          "en": "A: And your friends?",
+          "it": "A: E i tuoi amici?"
+        },
+        {
+          "en": "B: They would wait for me at the café.",
+          "it": "B: Mi aspetterebbero al bar."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "Where would the friends wait? Give the place in Italian.",
+          "it": "Dove aspetterebbero gli amici? Scrivi il luogo in italiano."
+        },
+        "answers": [
+          "bar",
+          "il bar",
+          "al bar"
+        ],
+        "explanation": {
+          "en": "The speaker would visit the theatre. The friends would wait at the café.",
+          "it": "Chi parla visiterebbe il teatro. Gli amici aspetterebbero al bar."
+        }
+      },
+      "frame": {
+        "en": "With a free afternoon I would ___. Together we would ___.",
+        "it": "Con un pomeriggio libero io ___. Insieme noi ___."
+      },
+      "speaking": {
+        "en": "Imagine a free afternoon at a museum, market or park. Say what you would do alone and what you and a friend would do together.",
+        "it": "Immagina un pomeriggio libero al museo, al mercato o al parco. Di’ che cosa faresti per conto tuo e che cosa fareste insieme."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week7-soften-a-request",
+      "bank": "espresso2-u03",
+      "notes": [
+        {
+          "en": "The main verb can carry the polite request on its own. Compare the instruction Aspetta qui with the question Aspetteresti qui? Add -esti to the conditional stem for tu and -este for voi: aspetteresti, aspettereste. With dare, compare daresti and dareste. Keep the action and the addressee when you change the tone.",
+          "it": "Il verbo principale può esprimere da solo la richiesta gentile. Confronta l’istruzione Aspetta qui con la domanda Aspetteresti qui? Aggiungi -esti alla base del condizionale per il tu e -este per il voi: aspetteresti, aspettereste. Con dare ottieni daresti e dareste. Mantieni l’azione e il destinatario quando cambi il tono."
+        },
+        {
+          "en": "A question mark alone does not change the ending: compare aspetti and aspetteresti.",
+          "it": "Il punto interrogativo da solo non cambia la desinenza: confronta aspetti e aspetteresti."
+        },
+        {
+          "en": "Try your two questions aloud. Keep tu and voi in mind even when you omit them.",
+          "it": "Pronuncia le due domande. Tieni a mente tu e voi anche quando li sottintendi."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: Would you open the small window?",
+          "it": "A: Apriresti la finestra piccola?"
+        },
+        {
+          "en": "B: Of course. And the door?",
+          "it": "B: Certo. E la porta?"
+        },
+        {
+          "en": "A: Would you leave it closed, please?",
+          "it": "A: La lasceresti chiusa, per favore?"
+        },
+        {
+          "en": "B: Fine, I’ll only open the window.",
+          "it": "B: Va bene, apro solo la finestra."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "What should stay closed? Write the Italian noun.",
+          "it": "Che cosa deve restare chiuso? Scrivi il nome italiano."
+        },
+        "answers": [
+          "porta",
+          "la porta"
+        ],
+        "explanation": {
+          "en": "The reply leaves the door closed and opens the small window.",
+          "it": "Nella risposta la porta resta chiusa e viene aperta la finestra piccola."
+        }
+      },
+      "frame": {
+        "en": "Would you (tu) ___? Would you (voi) ___?",
+        "it": "Mi ___ (tu), per favore? Voi ___?"
+      },
+      "speaking": {
+        "en": "At a community event, ask one friend for a small favour. Then ask a group for another favour. Use the main action verb in the conditional each time.",
+        "it": "A una festa di quartiere chiedi un piccolo favore a un amico. Poi chiedine un altro a un gruppo. Usa ogni volta il verbo dell’azione al condizionale."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week7-report-managing",
+      "bank": "espresso2-u03",
+      "notes": [
+        {
+          "en": "Ce la faccio describes what I can manage now. For a result, say ce l’ho fatta. In the passato prossimo, ce stays, la becomes l’ before avere, and fatta stays feminine singular. Change avere to show who managed: ce l’abbiamo fatta, ce l’hanno fatta. Add a + infinitive to name the task.",
+          "it": "Ce la faccio indica ciò che riesco a fare adesso. Per un risultato dico ce l’ho fatta. Al passato prossimo rimane ce, la diventa l’ davanti ad avere e fatta resta al femminile singolare. Cambia avere secondo la persona: ce l’abbiamo fatta, ce l’hanno fatta. Per indicare l’impresa aggiungi a + infinito."
+        },
+        {
+          "en": "Say the spoken unit ce l’ho fatta together, then write the apostrophe before ho.",
+          "it": "Pronuncia insieme ce l’ho fatta, poi scrivi l’apostrofo prima di ho."
+        },
+        {
+          "en": "To say the attempt failed, place non before ce.",
+          "it": "Per dire che il tentativo è fallito, metti non prima di ce."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: How did it go at the campsite?",
+          "it": "A: Com’è andata al campeggio?"
+        },
+        {
+          "en": "B: At first we couldn’t manage.",
+          "it": "B: All’inizio non ce la facevamo."
+        },
+        {
+          "en": "A: And in the end?",
+          "it": "A: E alla fine?"
+        },
+        {
+          "en": "B: We managed to put up the tent before the rain.",
+          "it": "B: Ce l’abbiamo fatta a montare la tenda prima della pioggia."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "What did they put up? Write the object in Italian.",
+          "it": "Che cosa hanno montato? Scrivi l’oggetto in italiano."
+        },
+        "answers": [
+          "tenda",
+          "la tenda",
+          "una tenda"
+        ],
+        "explanation": {
+          "en": "They succeeded in putting up the tent.",
+          "it": "Sono riusciti a montare la tenda."
+        }
+      },
+      "frame": {
+        "en": "I can manage to ___. Yesterday we managed to ___.",
+        "it": "Ce la faccio a ___. Ieri ce l’abbiamo fatta a ___."
+      },
+      "speaking": {
+        "en": "Write a two-line update about a small challenge. Say what you can manage now, then tell a friend what you or your group managed yesterday.",
+        "it": "Scrivi un aggiornamento di due righe su una piccola sfida. Di’ che cosa riesci a fare ora, poi racconta che cosa tu o il tuo gruppo siete riusciti a fare ieri."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week7-count-back-to-the-hour",
+      "bank": "time",
+      "notes": [
+        {
+          "en": "For 5:45, start with the next hour, le sei, and subtract a quarter: sono le sei meno un quarto. Keep è l’una when the next hour is one: at 12:50 the clock reads è l’una meno dieci. You can also read out the hour and minutes directly. Here, practise the version with meno.",
+          "it": "Per le 5:45 parti dall’ora successiva, le sei, e sottrai un quarto: sono le sei meno un quarto. Mantieni è l’una quando l’ora successiva è l’una: alle 12:50 l’orologio segna l’una meno dieci. Puoi anche leggere direttamente ore e minuti. Qui esercitati con meno."
+        },
+        {
+          "en": "Move a minute hand forward in your mind until it reaches twelve. Which hour has just begun?",
+          "it": "Immagina di spostare la lancetta dei minuti fino al dodici. Quale ora è appena iniziata?"
+        },
+        {
+          "en": "For an exact hour, leave out meno: sono le nove in punto.",
+          "it": "Per un’ora esatta, ometti meno: sono le nove in punto."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: What time is it at the station?",
+          "it": "A: Che ore sono in stazione?"
+        },
+        {
+          "en": "B: It’s a quarter to nine.",
+          "it": "B: Sono le nove meno un quarto."
+        },
+        {
+          "en": "A: What time does the train leave?",
+          "it": "A: A che ora parte il treno?"
+        },
+        {
+          "en": "B: At nine sharp.",
+          "it": "B: Alle nove in punto."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "How many minutes are left before the train leaves? Write the number in Italian words.",
+          "it": "Quanti minuti mancano alla partenza del treno? Scrivi il numero in lettere."
+        },
+        "answers": [
+          "quindici"
+        ],
+        "explanation": {
+          "en": "From a quarter to nine to nine sharp is fifteen minutes.",
+          "it": "Dalle nove meno un quarto alle nove in punto passano quindici minuti."
+        }
+      },
+      "frame": {
+        "en": "___:___: it is ___ to ___.",
+        "it": "___:___: sono le ___ meno ___."
+      },
+      "speaking": {
+        "en": "Imagine two clocks in different cities. Write their digital times and say each time in Italian with meno.",
+        "it": "Immagina due orologi in città diverse. Scrivi i due orari in cifre e indica ciascuna ora in italiano usando meno."
+      },
+      "resource": "club",
+      "sessionLevel": "A1"
+    },
+    {
+      "missionId": "week8-who-replied",
+      "bank": "espresso2-u03",
+      "notes": [
+        {
+          "en": "Qualcuno and nessuno stand for a person. When nessuno comes before the verb as its subject, it makes the sentence negative on its own. When it follows the verb in an ordinary negative statement, put non before the verb.",
+          "it": "Qualcuno e nessuno indicano una persona. Quando nessuno precede il verbo come soggetto, rende negativa la frase da solo. Quando segue il verbo in una normale frase negativa, metti non prima del verbo."
+        },
+        {
+          "en": "Nessuno takes a singular verb when it is the subject.",
+          "it": "Nessuno vuole il verbo al singolare quando è il soggetto."
+        },
+        {
+          "en": "Move nessuno across the verb in an invented reply and check whether you need non.",
+          "it": "Sposta nessuno dall’altra parte del verbo in una risposta inventata e controlla se serve non."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: Has anyone called the workshop?",
+          "it": "A: Ha telefonato qualcuno al laboratorio?"
+        },
+        {
+          "en": "B: No, nobody has called.",
+          "it": "B: No, non ha telefonato nessuno."
+        },
+        {
+          "en": "A: Has anyone left a note?",
+          "it": "A: Qualcuno ha lasciato un biglietto?"
+        },
+        {
+          "en": "B: Yes, on the counter.",
+          "it": "B: Sì, sul bancone."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "Where is the note? Complete sul ___ with the Italian noun.",
+          "it": "Dov’è il biglietto? Completa sul ___ con il nome italiano."
+        },
+        "answers": [
+          "bancone"
+        ],
+        "explanation": {
+          "en": "The last reply places the note on the counter, sul bancone.",
+          "it": "L’ultima risposta indica che il biglietto è sul bancone."
+        }
+      },
+      "frame": {
+        "en": "Has anyone ___? No, nobody ___.",
+        "it": "Qualcuno ha ___? No, non ha ___ nessuno."
+      },
+      "speaking": {
+        "en": "Invent a two-line exchange at a reception desk. Ask whether anyone called, then give a negative reply.",
+        "it": "Inventa uno scambio di due battute alla reception. Chiedi se qualcuno ha telefonato, poi rispondi di no."
+      },
+      "resource": "club",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week8-compare-accounts",
+      "bank": "week3-story",
+      "notes": [
+        {
+          "en": "Use the imperfetto to put someone in the middle of an activity. Use the passato prossimo for a completed event. An exact time can accompany either tense. Decide whether you are describing the scene at that moment or marking a change.",
+          "it": "Usa l’imperfetto per descrivere un’attività in corso. Usa il passato prossimo per un evento concluso. Un orario preciso può accompagnare entrambi i tempi. Chiediti se stai descrivendo la scena in quel momento o segnalando un cambiamento."
+        },
+        {
+          "en": "Keep the viewpoint of each person clear by naming them before their first action.",
+          "it": "Per chiarire il punto di vista, nomina ogni persona prima della sua prima azione."
+        },
+        {
+          "en": "Repeat the time in your own account if the order would otherwise be unclear.",
+          "it": "Ripeti l’orario nel tuo racconto se altrimenti l’ordine non è chiaro."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: Where were you at twelve?",
+          "it": "A: Dove eri alle dodici?"
+        },
+        {
+          "en": "B: I was drawing in the hall. And you?",
+          "it": "B: Disegnavo nell’atrio. E tu?"
+        },
+        {
+          "en": "A: I was reading the programme. Then a window opened.",
+          "it": "A: Leggevo il programma. Poi si è aperta una finestra."
+        },
+        {
+          "en": "B: I heard it too.",
+          "it": "B: L’ho sentita anch’io."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "What opened? Give the Italian noun, with or without its article.",
+          "it": "Che cosa si è aperto? Scrivi il nome italiano con o senza articolo."
+        },
+        "answers": [
+          "finestra",
+          "una finestra",
+          "la finestra"
+        ],
+        "explanation": {
+          "en": "The visitor says si è aperta una finestra.",
+          "it": "La persona dice si è aperta una finestra."
+        }
+      },
+      "frame": {
+        "en": "At ___, one person was ___ and the other was ___. Then ___.",
+        "it": "Alle ___, una persona ___ e l’altra ___. Poi ___."
+      },
+      "speaking": {
+        "en": "Imagine two visitors at a gallery. Give one detail from each visitor at the same time and one event they both noticed.",
+        "it": "Immagina due visitatori in una galleria. Racconta che cosa faceva ciascuno allo stesso orario e indica un evento che entrambi hanno notato."
+      },
+      "resource": "past-listening",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week9-pass-on-preferences",
+      "bank": "espresso1-u04",
+      "notes": [
+        {
+          "en": "First identify the person who has the preference. Replace a lui with gli or a lei with le. Then look at the thing liked: use piace for a singular thing or an infinitive and piacciono for several things.",
+          "it": "Individua prima la persona che esprime il gusto. Sostituisci a lui con gli o a lei con le. Guarda poi ciò che piace: usa piace per una cosa singolare o un infinito e piacciono per più cose."
+        },
+        {
+          "en": "For an infinitive, keep piace even if a plural noun follows the infinitive.",
+          "it": "Con un infinito usa piace anche se dopo l’infinito trovi un nome plurale."
+        },
+        {
+          "en": "Read the sentence again starting with the thing liked to check its number.",
+          "it": "Per controllare il numero, rileggi la frase partendo da quello che piace."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: We have invited Rosa and Aldo. What can we organise?",
+          "it": "A: Abbiamo invitato Rosa e Aldo. Che cosa possiamo organizzare?"
+        },
+        {
+          "en": "B: Rosa draws a lot. She likes portraits.",
+          "it": "B: Rosa disegna molto. Le piacciono i ritratti."
+        },
+        {
+          "en": "A: And Aldo?",
+          "it": "A: E Aldo?"
+        },
+        {
+          "en": "B: He likes taking photos.",
+          "it": "B: Gli piace scattare foto."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "What kind of pictures does Rosa like? Answer in Italian in the plural.",
+          "it": "Quali immagini piacciono a Rosa? Rispondi in italiano al plurale."
+        },
+        "answers": [
+          "ritratti",
+          "i ritratti"
+        ],
+        "explanation": {
+          "en": "Rosa likes portraits, i ritratti.",
+          "it": "A Rosa piacciono i ritratti."
+        }
+      },
+      "frame": {
+        "en": "This is ___. She/he likes ___. This is ___. She/he likes to ___.",
+        "it": "Ti presento ___. Le/Gli piacciono ___. Ti presento ___. Le/Gli piace ___."
+      },
+      "speaking": {
+        "en": "Introduce two invented guests. Report what each likes using a pronoun in your next sentence. Use a plural item and an activity.",
+        "it": "Presenta due ospiti immaginari. Nella frase successiva usa un pronome per dire che cosa piace a ciascuno. Usa una cosa al plurale e un’attività."
+      },
+      "resource": "hobby",
+      "sessionLevel": "A2"
+    },
+    {
+      "missionId": "week9-change-the-narrator",
+      "bank": "week3-morning",
+      "notes": [
+        {
+          "en": "Keep the event in the passato prossimo as the subject changes. With essere, make the participle agree with the subject, including in reflexive verbs. With avere and a noun object after the verb, the participle stays the same.",
+          "it": "Quando cambi soggetto, mantieni l’evento al passato prossimo. Con essere il participio concorda con il soggetto, anche nei verbi riflessivi. Con avere e un nome come oggetto dopo il verbo, il participio resta uguale."
+        },
+        {
+          "en": "With two female subjects, the participle after essere ends in -e.",
+          "it": "Con due soggetti femminili, il participio dopo essere termina in -e."
+        },
+        {
+          "en": "For a reflexive action, check the pronoun, the form of essere and the participle.",
+          "it": "Per un’azione riflessiva, controlla il pronome, la forma di essere e il participio."
+        }
+      ],
+      "dialogue": [
+        {
+          "en": "A: What did Lidia do after breakfast?",
+          "it": "A: Che cosa ha fatto Lidia dopo colazione?"
+        },
+        {
+          "en": "B: She went out and bought a newspaper.",
+          "it": "B: È uscita e ha comprato un giornale."
+        },
+        {
+          "en": "A: And her two sisters?",
+          "it": "A: E le sue due sorelle?"
+        },
+        {
+          "en": "B: They went out and bought a map.",
+          "it": "B: Sono uscite e hanno comprato una mappa."
+        }
+      ],
+      "question": {
+        "prompt": {
+          "en": "What did the sisters buy? Give the Italian noun with or without its article.",
+          "it": "Che cosa hanno comprato le sorelle? Scrivi il nome italiano con o senza articolo."
+        },
+        "answers": [
+          "mappa",
+          "una mappa",
+          "la mappa"
+        ],
+        "explanation": {
+          "en": "The last reply says una mappa; the newspaper belonged to Lidia’s part of the account.",
+          "it": "L’ultima risposta dice una mappa; il giornale compare nella parte del racconto dedicata a Lidia."
+        }
+      },
+      "frame": {
+        "en": "___ came in and bought ___. ___ and ___ came in and bought ___.",
+        "it": "___ è entrata e ha comprato ___. ___ e ___ sono entrate e hanno comprato ___."
+      },
+      "speaking": {
+        "en": "Invent two completed actions for one visitor, one with essere and one with avere. Retell the same actions for two named visitors.",
+        "it": "Inventa due azioni concluse di una visitatrice, una con essere e una con avere. Riferisci le stesse azioni a due visitatrici con un nome."
+      },
+      "resource": "auxiliary-drill",
+      "sessionLevel": "A2"
     }
   ],
   "resources": [

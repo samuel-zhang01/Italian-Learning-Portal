@@ -408,6 +408,8 @@ def simple_word_type(row):
     if normalize(row['italian'])=='ci sono':return 'verb phrase'
     if normalize(row['italian'])=='uno / una':return 'number'
     if normalize(row['italian']) in {'la prendo','lo prendo'}:return 'phrase'
+    if term in {'gli','le'} and meanings in {'to him','to her','to them'}:return 'pronoun'
+    if term=='paziente' and meanings=='patient':return 'adjective'
     if term=='loro' and 'subject pronoun' in meanings:return 'pronoun'
     if term=='bentornato':return 'interjection'
     if term in {'la','le','lo','gli'} and meanings=='the':return 'article'
@@ -424,9 +426,9 @@ def simple_word_type(row):
     if term=='piano' and 'quiet' not in meanings and 'slow' not in meanings:return 'noun'
     if term=='statunitense' and 'citizen' in meanings:return 'adjective / noun'
     groups={
-        'noun': '''acca|accettazione|acquisizione|alloggio|ambasciata|amica|amico|anno|assicuratore|attesa|attico|aula|autista|azienda|ballerina|ballerino|ballo|bambina|barca|bibliotecario|bicchiere|biglietteria|bilocale|binario|bottega|bozza|cambiamento|cameriere|camomilla|candidatura|cantautore|capo classico|carabiniere|cartella|cartellone|catalogazione|cd|cestino|chiocciola|cibo|cioccolata|coca-cola|commesso|compito|condizione|consiglio|conto|cous-cous|cuoco|cura|data|desiderio|destinatario|disoccupato|equilibrio|esploratore|estetista|etichetta|etto|età|euro|farmacista|file|fotografa|galleria|gattina|gattino|gattona|gattone|gioiello|giornale|girocollo|impiego|imprevisto|incrocio|infanzia|infermiera|informatico|ingegnere|ingrediente|iniziativa|interruzione|intervallo|invitato|istruzione|labbro|laboratorio|lavagna|lettera|lettura|libero professionista|libreria|librone|litro|maiale|mail|mansarda|mare|materia|meccanico|merce|metro|mezz'ora|mezzogiorno|mocassino|modulo|motivo|nastro|nipote|nome|oliva|ora|origine|pacco|paese|paglia|palcoscenico|pallone|panificio|papà|parcheggio|parrucchiere|passaggio|passatempo|pausa pranzo|pc|pelle|pensione|pensionato|percorso|periferia|pesca|ping-pong|poliziotto|polso|porto|porzione|prova|quadro|quarto|reception|registrazione|requisito|residenza|ritardo|sala da pranzo|sapone|scadenza|scala|scialle|sci|scrivania|scusa|settore|sfondo|soffitta|soggiorno|soluzione|spazzolino|stampante|statua|suggerimento|supposizione|studentessa|taglia|tasso di occupazione|tassista|tavolino|tentativo|terrazza|tessera|tragitto|tv|viso|volontariato|water''',
-        'plural noun': 'alimentari|anni|bambini|consigli|guanti|mani|occhi|occhiali|parenti|spese',
-        'adjective': '''accogliente|affabile|alimentare|allegro|amaro|ammobiliato|animato|antico|aperto|azzurro|brasiliano|buono|caratteristico|castano|cinese|costoso|esatto|francese|grande|impegnato|importante|incluso|inglese|italiana|leggero|libero|luminoso|lunghissimo|magnifico|magro|migliore|muscoloso|necessario|nervoso|originale|piccolissimo|pratico|robusto|salato|sfortunato|sicuro|single|slanciato|spazioso|sposato|sportivo|stabile|statunitense|stretto|tranquillo''',
+        'noun': '''acca|accettazione|acquisizione|alloggio|ambasciata|amica|amico|anno|assicuratore|attesa|attico|aula|autista|azienda|ballerina|ballerino|ballo|bambina|barca|bibliotecario|bicchiere|biglietteria|bilocale|binario|bottega|bozza|cambiamento|cameriere|camomilla|candidatura|cantautore|capo classico|carabiniere|cartella|cartellone|catalogazione|cd|cestino|chiocciola|cibo|cioccolata|coca-cola|commesso|compito|condizione|consiglio|conto|cous-cous|cugina|cuoco|cura|data|desiderio|destinatario|disoccupato|equilibrio|esploratore|estetista|etichetta|etto|età|euro|farmacista|file|fotografa|galleria|gattina|gattino|gattona|gattone|gioiello|giornale|girocollo|impiego|imprevisto|incrocio|infanzia|infermiera|informatico|ingegnere|ingrediente|iniziativa|interruzione|intervallo|invitato|istruzione|labbro|laboratorio|lavagna|lettera|lettura|libero professionista|libreria|librone|litro|maiale|mail|mansarda|mare|materia|meccanico|merce|metro|mezz'ora|mezzogiorno|mocassino|modulo|motivo|nastro|nipote|nome|oliva|ora|origine|pacco|paese|paglia|palcoscenico|pallone|panificio|papà|parcheggio|parrucchiere|passaggio|passatempo|pausa pranzo|pc|pelle|pensione|pensionato|percorso|periferia|pesca|ping-pong|poliziotto|polso|porto|porzione|prova|quadro|quarto|reception|registrazione|requisito|residenza|ritardo|sala da pranzo|sapone|scadenza|scala|scialle|sci|scrivania|scusa|settore|sfondo|soffitta|soggiorno|soluzione|spazzolino|stampante|statua|suggerimento|supposizione|studentessa|taglia|tasso di occupazione|tassista|tavolino|tentativo|terrazza|tessera|tragitto|tv|viso|volontariato|water''',
+        'plural noun': 'alimentari|anni|bambini|consigli|denti|guanti|mani|occhi|occhiali|parenti|spese',
+        'adjective': '''accogliente|affabile|alimentare|allegro|amaro|ammobiliato|animato|antico|aperto|azzurro|brasiliano|buono|caratteristico|castano|cinese|costoso|esatto|francese|fredda|grande|impegnato|importante|incluso|inglese|italiana|leggero|libero|luminoso|lunghissimo|magnifico|magro|migliore|muscoloso|necessario|nervoso|originale|piccolissimo|pratico|robusto|salata|salato|sfortunato|sicuro|single|slanciato|spazioso|sposato|sportivo|stabile|statunitense|stretto|tranquillo''',
         'adverb': '''all'aperto|all'estero|all'improvviso|avantieri|bene|davvero|dritto|gentilmente|già|ieri|in ordine|invece|lentamente|lontano|magari|meglio|molto|recentemente|regolarmente|soprattutto|subito|tranquillamente''',
         'adverb / preposition': 'accanto|dopo|intorno|prima',
         'article': "il|l'|un|un'|una",
@@ -436,7 +438,7 @@ def simple_word_type(row):
         'preposition': 'fra|tra',
         'prepositional phrase': "all'università",
         'noun phrase': "dell'acqua",
-        'pronominal verb': 'metterci|volerci',
+        'pronominal verb': 'metterci|pensarci|volerci',
         'conjunction': 'o|siccome|quindi',
         'conjunction / adverb': 'perché',
         'pronoun / conjunction': 'che',
@@ -454,7 +456,7 @@ def simple_word_type(row):
         'proper noun': 'brasile|cina|egitto|francia|germania|giappone|grecia|inghilterra|italia|marocco|natale|polonia|portogallo|regno unito|spagna|svizzera',
         'interjection': "buongiorno|ciao|d'accordo|esatto|grazie|ok|peccato|prego|salve|scusi|si|sì",
         'abbreviation': 'd.c|ecc',
-        'verb form': "abbi|apri|ascolta|aspettate|aspetti|c'è|conosco|da'|desidera|devo|di'|esco|fa'|faccia|posso|preferisci|preferisco|prenda|prendi|prepariamo|puoi|scrivi|sei|senta|siamo|siete|sii|so|sono|sta'|va'|vada|voglio|vorrei|è",
+        'verb form': "abbi|apri|ascolta|aspettate|aspetti|bevevamo|c'è|ce la faccio|ce l'abbiamo fatta|conosco|da'|daresti|desidera|devo|disegnerei|di'|esco|fa'|faccia|facevano|hanno acceso|lascereste|partirebbero|partiremmo|posso|preferisci|preferisco|prenda|prendi|prepariamo|puoi|scrivi|sei|senta|si sono preparate|siamo|siete|sii|so|sono|sono uscite|sta'|va'|vada|voglio|vorrei|è|è uscita",
     }
     overrides={normalize(term):kind for kind,terms in groups.items() for term in terms.split('|')}
     # These identical spellings have different functions in the course examples.
@@ -640,6 +642,15 @@ def main():
     supplied_class_glossaries(register)
     booster=portal_vocabulary(register)
     inputs=companion_vocabulary(register)
+    # Add authored lesson terms last so an established dictionary spelling,
+    # meaning and identity remain canonical when a lesson revisits it.
+    for mission in load(ROOT/'app/learning/curriculum.json')['missions']:
+        for index,word in enumerate(mission['words']):
+            if '→' in word['it']:
+                continue
+            register.add(word['it'],word['en'],kind='portal_extension',translation_source='original_portal',
+                         ref={'path':'app/learning/curriculum.json','catalogue_id':f"{mission['id']}:{index}",
+                              'kind':'portal_extension','match':'authored daily lesson vocabulary','course':mission['course']})
     if args.include_literal_occurrences:literal_class_occurrences(register,extracts,booster)
     rows=make_rows(register,old)
     current_ids={row['entry_id'] for row in rows}

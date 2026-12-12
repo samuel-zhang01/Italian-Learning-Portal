@@ -98,7 +98,7 @@ test("full and compact catalogues produce identical plans for all programmes, bu
       cases += 1;
     }
   }
-  assert.equal(cases, 3948);
+  assert.equal(cases, 4228);
 });
 
 test("saved session pinning and grammar recall fallback remain identical with compact data", () => {

@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-12",
+  "reviewedOn": "2026-12-12",
   "missions": [
     {
       "id": "say-hello",
@@ -9016,6 +9016,1329 @@
         "piacere",
         "a2-indirect-pronouns"
       ]
+    },
+    {
+      "id": "week6-voices-at-the-table",
+      "course": 3,
+      "title": {
+        "en": "Recall a family ritual",
+        "it": "Ricorda un rito di famiglia"
+      },
+      "goal": {
+        "en": "Tell someone what different people used to do around a table.",
+        "it": "Racconta che cosa facevano di solito persone diverse intorno a un tavolo."
+      },
+      "rule": {
+        "en": "In the imperfetto, fare uses facev-, bere uses bevev- and dire uses dicev-. The ending still tells us who: facevo, facevamo, facevano. Set the memory in the past and pick an ending for each person.",
+        "it": "All’imperfetto, fare ha la base facev-, bere ha bevev- e dire ha dicev-. La desinenza indica chi compiva l’azione: facevo, facevamo, facevano. Colloca il ricordo nel passato e scegli la desinenza per ogni persona."
+      },
+      "examples": [
+        {
+          "en": "At Sunday lunch my cousins used to make the coffee.",
+          "it": "Al pranzo della domenica i miei cugini facevano il caffè."
+        },
+        {
+          "en": "My sister and I used to drink milk out of two red cups.",
+          "it": "Io e mia sorella bevevamo il latte in due tazze rosse."
+        },
+        {
+          "en": "My uncle always used to say a few words before dessert.",
+          "it": "Mio zio diceva sempre due parole prima del dolce."
+        }
+      ],
+      "words": [
+        {
+          "en": "a cup",
+          "it": "una tazza"
+        },
+        {
+          "en": "every Sunday",
+          "it": "ogni domenica"
+        },
+        {
+          "en": "we used to drink",
+          "it": "bevevamo"
+        },
+        {
+          "en": "they used to make",
+          "it": "facevano"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Every Sunday: noi ___ il succo di pera. Use bere in the imperfetto.",
+            "it": "Ogni domenica: noi ___ il succo di pera. Usa bere all’imperfetto."
+          },
+          "answers": [
+            "bevevamo"
+          ],
+          "explanation": {
+            "en": "Use bevev- with the noi ending -amo.",
+            "it": "Usa bevev- con la desinenza -amo di noi."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Da piccoli, i gemelli ___ sempre la stessa battuta. Use dire in the imperfetto.",
+            "it": "Da piccoli, i gemelli ___ sempre la stessa battuta. Usa dire all’imperfetto."
+          },
+          "answers": [
+            "dicevano"
+          ],
+          "explanation": {
+            "en": "Both twins used to say it: dicev- takes the loro ending -ano.",
+            "it": "Lo dicevano entrambi i gemelli: a dicev- aggiungi -ano per loro."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Use fare in the imperfetto: da piccola io ___ il pane con mia zia.",
+          "it": "Usa fare all’imperfetto: da piccola io ___ il pane con mia zia."
+        },
+        "answers": [
+          "facevo"
+        ],
+        "explanation": {
+          "en": "For io, facev- ends in -o. It describes a childhood habit.",
+          "it": "Per io, facev- termina in -o. Descrive un’abitudine dell’infanzia."
+        }
+      },
+      "output": {
+        "en": "Invent a family ritual at a meal. Give two people or groups different habits using two of fare, bere and dire.",
+        "it": "Inventa un rito familiare a tavola. Attribuisci due abitudini diverse a due persone o gruppi usando due verbi fra fare, bere e dire."
+      },
+      "model": {
+        "en": "At snack time my father used to make the tea. We used to drink it on the steps.",
+        "it": "A merenda mio padre faceva il tè. Noi lo bevevamo sui gradini."
+      },
+      "rubric": [
+        {
+          "en": "I made it clear whose habit each one was.",
+          "it": "Ho chiarito di chi era ciascuna abitudine."
+        },
+        {
+          "en": "I kept facev-, bevev- or dicev- before the ending.",
+          "it": "Ho mantenuto facev-, bevev- o dicev- prima della desinenza."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-59efa543b4ed",
+          "pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-imperfetto"
+      ]
+    },
+    {
+      "id": "week6-two-actions-at-once",
+      "course": 3,
+      "title": {
+        "en": "Describe two things happening at once",
+        "it": "Descrivi due azioni in corso nello stesso momento"
+      },
+      "goal": {
+        "en": "Use mentre to put two ongoing actions into a single memory.",
+        "it": "Usa mentre per unire due azioni in corso nello stesso ricordo."
+      },
+      "rule": {
+        "en": "Mentre means “while”. When you picture two past actions already in progress together, use the imperfetto for both: mentre disegnavo, tu leggevi. Match each ending to its own subject. The two actions can overlap without starting or ending at exactly the same time.",
+        "it": "Mentre introduce un’azione in corso. Quando immagini due azioni passate che si svolgevano contemporaneamente, usa l’imperfetto per entrambe: mentre disegnavo, tu leggevi. Concorda ogni verbo con il suo soggetto. Le due azioni possono sovrapporsi anche se iniziano o finiscono in momenti diversi."
+      },
+      "examples": [
+        {
+          "en": "While Ada was tuning the guitar, we were putting out the chairs.",
+          "it": "Mentre Ada accordava la chitarra, noi sistemavamo le sedie."
+        },
+        {
+          "en": "I was writing the programme while my friends were rehearsing.",
+          "it": "Scrivevo il programma mentre i miei amici provavano."
+        }
+      ],
+      "words": [
+        {
+          "en": "while",
+          "it": "mentre"
+        },
+        {
+          "en": "to rehearse",
+          "it": "provare"
+        },
+        {
+          "en": "to tune a guitar",
+          "it": "accordare una chitarra"
+        },
+        {
+          "en": "to arrange the chairs",
+          "it": "sistemare le sedie"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Both actions were in progress: mentre noi ___ le sedie, Ada accordava la chitarra. Use sistemare.",
+            "it": "Le due azioni erano in corso: mentre noi ___ le sedie, Ada accordava la chitarra. Usa sistemare."
+          },
+          "answers": [
+            "sistemavamo"
+          ],
+          "explanation": {
+            "en": "The people arranging the chairs are noi. Their action overlaps with Ada’s.",
+            "it": "Il soggetto di sistemare è noi. L’azione si svolge insieme a quella di Ada."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Scrivevo la scaletta mentre i cantanti ___. Use provare in the imperfetto.",
+            "it": "Scrivevo la scaletta mentre i cantanti ___. Usa provare all’imperfetto."
+          },
+          "answers": [
+            "provavano"
+          ],
+          "explanation": {
+            "en": "The singers were rehearsing, so provare takes the plural ending.",
+            "it": "I cantanti stavano facendo le prove: provare prende la desinenza plurale."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Add the Italian word for “while”: io leggevo il programma ___ tu cercavi il posto.",
+          "it": "Inserisci la parola che indica contemporaneità: io leggevo il programma ___ tu cercavi il posto."
+        },
+        "answers": [
+          "mentre"
+        ],
+        "explanation": {
+          "en": "Mentre links two actions seen as ongoing at the same time.",
+          "it": "Mentre unisce due azioni presentate nel loro svolgimento contemporaneo."
+        }
+      },
+      "output": {
+        "en": "Picture a team getting a room ready. Say what one person was doing while the others were doing something else.",
+        "it": "Immagina un gruppo che preparava una sala. Di’ che cosa faceva una persona mentre gli altri facevano altro."
+      },
+      "model": {
+        "en": "While I was hanging up the photos, my friends were carrying the tables.",
+        "it": "Mentre appendevo le foto, i miei amici portavano i tavoli."
+      },
+      "rubric": [
+        {
+          "en": "Both actions were in progress together.",
+          "it": "Le due azioni erano in corso nello stesso momento."
+        },
+        {
+          "en": "I used mentre and gave each verb the ending for its own subject.",
+          "it": "Ho usato mentre e ho concordato ogni verbo con il suo soggetto."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-59efa543b4ed",
+          "pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ]
+    },
+    {
+      "id": "week6-usually-and-that-once",
+      "course": 3,
+      "title": {
+        "en": "Tell what usually happened and what changed once",
+        "it": "Racconta un’abitudine e una volta diversa"
+      },
+      "goal": {
+        "en": "Pair a repeated habit with one finished exception.",
+        "it": "Accosta un’abitudine a un episodio concluso che fa eccezione."
+      },
+      "rule": {
+        "en": "Choose the viewpoint. The imperfetto shows what normally went on in a past period. The passato prossimo presents an episode as complete. Even the same verb can move between the two: leggevo for a habit, ho letto for one completed reading. A time expression helps your listener hear the change.",
+        "it": "Scegli il punto di vista. L’imperfetto presenta ciò che succedeva abitualmente in un periodo passato. Il passato prossimo presenta un episodio concluso. Anche lo stesso verbo può passare da un tempo all’altro: leggevo per un’abitudine, ho letto per una lettura conclusa. Un’espressione di tempo aiuta a cogliere il cambio."
+      },
+      "examples": [
+        {
+          "en": "In those days I used to walk to work. On the day of the strike I worked from home.",
+          "it": "A quei tempi andavo al lavoro a piedi. Il giorno dello sciopero ho lavorato da casa."
+        },
+        {
+          "en": "We used to play in the courtyard. One Saturday we played in the square.",
+          "it": "Giocavamo in cortile. Un sabato abbiamo giocato in piazza."
+        }
+      ],
+      "words": [
+        {
+          "en": "in those days",
+          "it": "a quei tempi"
+        },
+        {
+          "en": "usually",
+          "it": "di solito"
+        },
+        {
+          "en": "one Saturday",
+          "it": "un sabato"
+        },
+        {
+          "en": "that evening",
+          "it": "quella sera"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "A former habit: in quel periodo, ogni sabato io ___ un giornale. Use comprare.",
+            "it": "Una vecchia abitudine: in quel periodo, ogni sabato io ___ un giornale. Usa comprare."
+          },
+          "answers": [
+            "compravo"
+          ],
+          "explanation": {
+            "en": "Compravo presents the repeated purchase as part of a routine.",
+            "it": "Compravo presenta l’acquisto ripetuto come parte di un’abitudine."
+          }
+        },
+        {
+          "prompt": {
+            "en": "One completed choice: quel sabato, invece, io ___ un fumetto. Use comprare in the passato prossimo.",
+            "it": "Una scelta conclusa: quel sabato, invece, io ___ un fumetto. Usa comprare al passato prossimo."
+          },
+          "answers": [
+            "ho comprato"
+          ],
+          "explanation": {
+            "en": "The single completed purchase takes ho comprato.",
+            "it": "L’acquisto concluso in quella singola occasione richiede ho comprato."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Give the finished exception in the passato prossimo: di solito cenavamo a casa, ma quella sera noi ___ fuori. Use cenare.",
+          "it": "Racconta l’eccezione conclusa al passato prossimo: di solito cenavamo a casa, ma quella sera noi ___ fuori. Usa cenare."
+        },
+        "answers": [
+          "abbiamo cenato"
+        ],
+        "explanation": {
+          "en": "Abbiamo cenato reports the outcome of that particular evening.",
+          "it": "Abbiamo cenato racconta ciò che è successo proprio quella sera."
+        }
+      },
+      "output": {
+        "en": "Choose a real or imagined Saturday habit. Tell what you usually did and what you did differently one Saturday.",
+        "it": "Scegli un’abitudine del sabato, vera o inventata. Racconta che cosa facevi di solito e che cosa hai fatto di diverso un sabato."
+      },
+      "model": {
+        "en": "We used to listen to the match on the radio. One Saturday we watched it at the stadium.",
+        "it": "Ascoltavamo la partita alla radio. Un sabato abbiamo visto la partita allo stadio."
+      },
+      "rubric": [
+        {
+          "en": "I used the imperfetto for the habit.",
+          "it": "Ho usato l’imperfetto per l’abitudine."
+        },
+        {
+          "en": "I used the passato prossimo for a finished exception and made its timing clear.",
+          "it": "Ho usato il passato prossimo per un’eccezione conclusa e ho chiarito quando è avvenuta."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-59efa543b4ed",
+          "pages": [
+            4,
+            7,
+            8
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ]
+    },
+    {
+      "id": "week7-imagine-a-shared-afternoon",
+      "course": 3,
+      "title": {
+        "en": "Imagine what you and your friends would do",
+        "it": "Immagina che cosa fareste insieme"
+      },
+      "goal": {
+        "en": "Describe an imagined afternoon from two points of view using the present conditional.",
+        "it": "Descrivi un pomeriggio immaginario da due punti di vista usando il condizionale presente."
+      },
+      "rule": {
+        "en": "Use the present conditional to picture a possible choice. The endings are -ei for io, -emmo for noi and -ebbero for loro. With regular -are verbs the a changes to e before the ending: disegnare → disegnerei. With partire, the i stays: partirei.",
+        "it": "Per immaginare una scelta possibile usa il condizionale presente. Le desinenze sono -ei per io, -emmo per noi e -ebbero per loro. Nei verbi regolari in -are la a diventa e: disegnare → disegnerei. Con partire la i rimane: partirei."
+      },
+      "examples": [
+        {
+          "en": "With a free afternoon I would draw the old bridge.",
+          "it": "Con un pomeriggio libero disegnerei il vecchio ponte."
+        },
+        {
+          "en": "We would leave early. Our friends would leave after lunch.",
+          "it": "Noi partiremmo presto. I nostri amici partirebbero dopo pranzo."
+        }
+      ],
+      "words": [
+        {
+          "en": "a free afternoon",
+          "it": "un pomeriggio libero"
+        },
+        {
+          "en": "I would draw",
+          "it": "disegnerei"
+        },
+        {
+          "en": "we would leave",
+          "it": "partiremmo"
+        },
+        {
+          "en": "they would leave",
+          "it": "partirebbero"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Picture a possible afternoon: io ___ il panorama. Use disegnare in the conditional.",
+            "it": "Immagina un pomeriggio possibile: io ___ il panorama. Usa disegnare al condizionale."
+          },
+          "answers": [
+            "disegnerei"
+          ],
+          "explanation": {
+            "en": "Use disegner- plus the first-person ending -ei.",
+            "it": "Usa disegner- con la desinenza -ei della prima persona."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Imagine a train trip: noi ___ domattina. Use partire in the conditional.",
+            "it": "Immagina un viaggio in treno: noi ___ domattina. Usa partire al condizionale."
+          },
+          "answers": [
+            "partiremmo"
+          ],
+          "explanation": {
+            "en": "Noi takes -emmo, with a double m.",
+            "it": "Per noi si usa -emmo, con due m."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Your friends imagine staying late: loro ___ fino alle nove. Use restare in the conditional.",
+          "it": "I tuoi amici immaginano di fermarsi fino a tardi: loro ___ fino alle nove. Usa restare al condizionale."
+        },
+        "answers": [
+          "resterebbero"
+        ],
+        "explanation": {
+          "en": "Restare has the conditional stem rester-. Add -ebbero for loro.",
+          "it": "Il condizionale di restare ha la base rester-. Aggiungi -ebbero per loro."
+        }
+      },
+      "output": {
+        "en": "Imagine a free afternoon at a museum, market or park. Say what you would do alone and what you and a friend would do together.",
+        "it": "Immagina un pomeriggio libero al museo, al mercato o al parco. Di’ che cosa faresti per conto tuo e che cosa fareste insieme."
+      },
+      "model": {
+        "en": "At the market I would take a photo of the flowers. Together we would look for a gift.",
+        "it": "Al mercato fotograferei i fiori. Insieme cercheremmo un regalo."
+      },
+      "rubric": [
+        {
+          "en": "I chose conditional forms for two imagined actions.",
+          "it": "Ho scelto forme del condizionale per due azioni immaginate."
+        },
+        {
+          "en": "The endings distinguish io from noi.",
+          "it": "Le desinenze distinguono io da noi."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-30d32f134999",
+          "pages": [
+            4,
+            6,
+            8,
+            9
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-conditional"
+      ]
+    },
+    {
+      "id": "week7-soften-a-request",
+      "course": 3,
+      "title": {
+        "en": "Turn an instruction into a courteous question",
+        "it": "Trasforma un’istruzione in una domanda cortese"
+      },
+      "goal": {
+        "en": "Ask a friend or a group for help by changing the main verb to the conditional.",
+        "it": "Chiedi aiuto a un amico o a un gruppo mettendo al condizionale il verbo principale."
+      },
+      "rule": {
+        "en": "The main verb can carry the polite request on its own. Compare the instruction Aspetta qui with the question Aspetteresti qui? Add -esti to the conditional stem for tu and -este for voi: aspetteresti, aspettereste. With dare, compare daresti and dareste. Keep the action and the addressee when you change the tone.",
+        "it": "Il verbo principale può esprimere da solo la richiesta gentile. Confronta l’istruzione Aspetta qui con la domanda Aspetteresti qui? Aggiungi -esti alla base del condizionale per il tu e -este per il voi: aspetteresti, aspettereste. Con dare ottieni daresti e dareste. Mantieni l’azione e il destinatario quando cambi il tono."
+      },
+      "examples": [
+        {
+          "en": "One friend: Would you keep my seat for me?",
+          "it": "A un’amica: mi terresti il posto?"
+        },
+        {
+          "en": "Two friends: Would you leave the door open?",
+          "it": "A due amici: lascereste la porta aperta?"
+        },
+        {
+          "en": "Would you give me the programme, please?",
+          "it": "Mi daresti il programma, per favore?"
+        }
+      ],
+      "words": [
+        {
+          "en": "my seat",
+          "it": "il mio posto"
+        },
+        {
+          "en": "the entrance",
+          "it": "l’ingresso"
+        },
+        {
+          "en": "would you give (tu)",
+          "it": "daresti"
+        },
+        {
+          "en": "would you leave (voi)",
+          "it": "lascereste"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Make this a courteous question to ONE friend with aspettare: «Aspetta all’ingresso!» → «___ all’ingresso?»",
+            "it": "Rivolgiti a UNA persona con una domanda cortese e usa aspettare: «Aspetta all’ingresso!» → «___ all’ingresso?»"
+          },
+          "answers": [
+            "aspetteresti"
+          ],
+          "explanation": {
+            "en": "Aspetteresti keeps the action aspettare and addresses tu.",
+            "it": "Aspetteresti mantiene l’azione di aspettare e si rivolge a una persona a cui dai del tu."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Ask TWO friends with dare in the conditional: «Mi ___ una penna, per favore?»",
+            "it": "Chiedilo a DUE amici con dare al condizionale: «Mi ___ una penna, per favore?»"
+          },
+          "answers": [
+            "dareste"
+          ],
+          "explanation": {
+            "en": "Dareste addresses voi. Daresti would address one friend.",
+            "it": "Dareste si rivolge a voi. Daresti si rivolgerebbe a un solo amico."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Use portare in a courteous question to ONE colleague you address as tu: «___ anche la lista?»",
+          "it": "Usa portare in una domanda cortese a UN collega a cui dai del tu: «___ anche la lista?»"
+        },
+        "answers": [
+          "porteresti"
+        ],
+        "explanation": {
+          "en": "The request is for tu, so porter- takes -esti.",
+          "it": "La richiesta è per una persona a cui dai del tu: aggiungi -esti alla base porter-."
+        }
+      },
+      "output": {
+        "en": "At a community event, ask one friend for a small favour. Then ask a group for another favour. Use the main action verb in the conditional each time.",
+        "it": "A una festa di quartiere chiedi un piccolo favore a un amico. Poi chiedine un altro a un gruppo. Usa ogni volta il verbo dell’azione al condizionale."
+      },
+      "model": {
+        "en": "Would you pass me a pencil? And would you two bring the chairs?",
+        "it": "Mi passeresti una matita? E voi due portereste le sedie?"
+      },
+      "rubric": [
+        {
+          "en": "My questions say which action I am asking for.",
+          "it": "Le domande chiariscono quale azione sto chiedendo."
+        },
+        {
+          "en": "I used one conditional form for tu and another for voi.",
+          "it": "Ho usato una forma del condizionale per tu e un’altra per voi."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-30d32f134999",
+          "pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-conditional",
+        "a2-informal-imperative"
+      ]
+    },
+    {
+      "id": "week7-report-managing",
+      "course": 3,
+      "title": {
+        "en": "Say whether you managed in the end",
+        "it": "Di’ se alla fine ce l’hai fatta"
+      },
+      "goal": {
+        "en": "Separate what you can manage now from a task you managed to finish.",
+        "it": "Distingui ciò che riesci a fare adesso da un’impresa che hai portato a termine."
+      },
+      "rule": {
+        "en": "Ce la faccio describes what I can manage now. For a result, say ce l’ho fatta. In the passato prossimo, ce stays, la becomes l’ before avere, and fatta stays feminine singular. Change avere to show who managed: ce l’abbiamo fatta, ce l’hanno fatta. Add a + infinitive to name the task.",
+        "it": "Ce la faccio indica ciò che riesco a fare adesso. Per un risultato dico ce l’ho fatta. Al passato prossimo rimane ce, la diventa l’ davanti ad avere e fatta resta al femminile singolare. Cambia avere secondo la persona: ce l’abbiamo fatta, ce l’hanno fatta. Per indicare l’impresa aggiungi a + infinito."
+      },
+      "examples": [
+        {
+          "en": "I can manage to lift the box on my own.",
+          "it": "Ce la faccio a sollevare la scatola da solo."
+        },
+        {
+          "en": "We managed to repair the lock.",
+          "it": "Ce l’abbiamo fatta a riparare la serratura."
+        },
+        {
+          "en": "They did not manage to catch the ferry.",
+          "it": "Non ce l’hanno fatta a prendere il traghetto."
+        }
+      ],
+      "words": [
+        {
+          "en": "I can manage it",
+          "it": "ce la faccio"
+        },
+        {
+          "en": "in the end",
+          "it": "alla fine"
+        },
+        {
+          "en": "we managed it",
+          "it": "ce l’abbiamo fatta"
+        },
+        {
+          "en": "to repair",
+          "it": "riparare"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Right now: ce la ___ a portare la valigia da sola. Use fare, io.",
+            "it": "Adesso: ce la ___ a portare la valigia da sola. Usa fare alla prima persona singolare."
+          },
+          "answers": [
+            "faccio"
+          ],
+          "explanation": {
+            "en": "The present form with io is ce la faccio.",
+            "it": "La forma al presente con io è ce la faccio."
+          }
+        },
+        {
+          "prompt": {
+            "en": "A finished team effort: noi ce l’___ fatta a montare lo scaffale. Fill in the auxiliary.",
+            "it": "Un lavoro di gruppo concluso: noi ce l’___ fatta a montare lo scaffale. Inserisci l’ausiliare."
+          },
+          "answers": [
+            "abbiamo"
+          ],
+          "explanation": {
+            "en": "Use noi abbiamo. In this expression the participle stays fatta.",
+            "it": "Usa noi abbiamo. In questa espressione il participio resta fatta."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Yesterday two brothers succeeded: ce l’hanno ___ a trovare il cane. Complete the expression.",
+          "it": "Ieri due fratelli ci sono riusciti: ce l’hanno ___ a trovare il cane. Completa l’espressione."
+        },
+        "answers": [
+          "fatta"
+        ],
+        "explanation": {
+          "en": "The expression keeps fatta even when the people who succeeded are male or plural.",
+          "it": "L’espressione mantiene fatta anche quando le persone che ci sono riuscite sono maschili o plurali."
+        }
+      },
+      "output": {
+        "en": "Write a two-line update about a small challenge. Say what you can manage now, then tell a friend what you or your group managed yesterday.",
+        "it": "Scrivi un aggiornamento di due righe su una piccola sfida. Di’ che cosa riesci a fare ora, poi racconta che cosa tu o il tuo gruppo siete riusciti a fare ieri."
+      },
+      "model": {
+        "en": "I can manage to read the map. Yesterday we managed to find the footpath.",
+        "it": "Ce la faccio a leggere la mappa. Ieri ce l’abbiamo fatta a trovare il sentiero."
+      },
+      "rubric": [
+        {
+          "en": "I kept ce la in the present and ce l’ before the past auxiliary.",
+          "it": "Ho mantenuto ce la al presente e ce l’ davanti all’ausiliare al passato."
+        },
+        {
+          "en": "I used fatta and added a + infinitive to name the achievement.",
+          "it": "Ho usato fatta e ho aggiunto a + infinito per indicare l’impresa."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-30d32f134999",
+          "pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-indefinites-farcela",
+        "past-avere"
+      ]
+    },
+    {
+      "id": "week7-count-back-to-the-hour",
+      "course": 3,
+      "title": {
+        "en": "Tell the time by counting back",
+        "it": "Indica l’ora contando i minuti che mancano"
+      },
+      "goal": {
+        "en": "Use meno to describe a clock time before the next hour.",
+        "it": "Usa meno per indicare quanti minuti mancano all’ora seguente."
+      },
+      "rule": {
+        "en": "For 5:45, start with the next hour, le sei, and subtract a quarter: sono le sei meno un quarto. Keep è l’una when the next hour is one: at 12:50 the clock reads è l’una meno dieci. You can also read out the hour and minutes directly. Here, practise the version with meno.",
+        "it": "Per le 5:45 parti dall’ora successiva, le sei, e sottrai un quarto: sono le sei meno un quarto. Mantieni è l’una quando l’ora successiva è l’una: alle 12:50 l’orologio segna l’una meno dieci. Puoi anche leggere direttamente ore e minuti. Qui esercitati con meno."
+      },
+      "examples": [
+        {
+          "en": "It is a quarter to six.",
+          "it": "Sono le sei meno un quarto."
+        },
+        {
+          "en": "It is ten to one.",
+          "it": "È l’una meno dieci."
+        },
+        {
+          "en": "It is five to eight.",
+          "it": "Sono le otto meno cinque."
+        }
+      ],
+      "words": [
+        {
+          "en": "a quarter to",
+          "it": "meno un quarto"
+        },
+        {
+          "en": "ten to",
+          "it": "meno dieci"
+        },
+        {
+          "en": "the next hour",
+          "it": "l’ora successiva"
+        },
+        {
+          "en": "the clock",
+          "it": "l’orologio"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "5:45. Use meno: sono le ___ meno un quarto. Write the hour in Italian words.",
+            "it": "5:45. Usa meno: sono le ___ meno un quarto. Scrivi l’ora in lettere."
+          },
+          "answers": [
+            "sei"
+          ],
+          "explanation": {
+            "en": "The hour after five is six. Fifteen minutes still separate the clock from six.",
+            "it": "Dopo le cinque vengono le sei. Mancano quindici minuti alle sei."
+          }
+        },
+        {
+          "prompt": {
+            "en": "12:50. Use meno: è l’una meno ___. Write the minutes in Italian words.",
+            "it": "12:50. Usa meno: è l’una meno ___. Scrivi i minuti in lettere."
+          },
+          "answers": [
+            "dieci"
+          ],
+          "explanation": {
+            "en": "Ten minutes separate 12:50 from one o’clock.",
+            "it": "Dalle 12:50 all’una mancano dieci minuti."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "8:55. Complete with the Italian word for the next hour: sono le ___ meno cinque.",
+          "it": "8:55. Completa con il nome dell’ora successiva: sono le ___ meno cinque."
+        },
+        "answers": [
+          "nove"
+        ],
+        "explanation": {
+          "en": "Five minutes later it will be nine o’clock.",
+          "it": "Cinque minuti dopo saranno le nove."
+        }
+      },
+      "output": {
+        "en": "Imagine two clocks in different cities. Write their digital times and say each time in Italian with meno.",
+        "it": "Immagina due orologi in città diverse. Scrivi i due orari in cifre e indica ciascuna ora in italiano usando meno."
+      },
+      "model": {
+        "en": "2:45: it is a quarter to three. 6:50: it is ten to seven.",
+        "it": "2:45: sono le tre meno un quarto. 6:50: sono le sette meno dieci."
+      },
+      "rubric": [
+        {
+          "en": "I named the next hour, then counted how many minutes were missing.",
+          "it": "Ho indicato l’ora successiva e poi contato i minuti mancanti."
+        },
+        {
+          "en": "My sentence and my digital time describe the same moment.",
+          "it": "La frase e l’orario in cifre indicano lo stesso momento."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-1a279fa17cdf",
+          "pages": [
+            12
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "time-frequency"
+      ]
+    },
+    {
+      "id": "week8-who-replied",
+      "course": 3,
+      "title": {
+        "en": "Did anyone reply?",
+        "it": "Ha risposto qualcuno?"
+      },
+      "goal": {
+        "en": "Ask whether someone answered, then report that nobody did.",
+        "it": "Chiedi se ha risposto qualcuno e riferisci che non ha risposto nessuno."
+      },
+      "rule": {
+        "en": "Qualcuno and nessuno stand for a person. When nessuno comes before the verb as its subject, it makes the sentence negative on its own. When it follows the verb in an ordinary negative statement, put non before the verb.",
+        "it": "Qualcuno e nessuno indicano una persona. Quando nessuno precede il verbo come soggetto, rende negativa la frase da solo. Quando segue il verbo in una normale frase negativa, metti non prima del verbo."
+      },
+      "examples": [
+        {
+          "en": "Has anyone called the office?",
+          "it": "Ha chiamato qualcuno in ufficio?"
+        },
+        {
+          "en": "Nobody called this morning.",
+          "it": "Nessuno ha telefonato stamattina."
+        },
+        {
+          "en": "I haven’t heard from anyone.",
+          "it": "Non ho sentito nessuno."
+        }
+      ],
+      "words": [
+        {
+          "en": "someone; anyone in a question",
+          "it": "qualcuno"
+        },
+        {
+          "en": "nobody",
+          "it": "nessuno"
+        },
+        {
+          "en": "to reply",
+          "it": "rispondere"
+        },
+        {
+          "en": "to call back",
+          "it": "richiamare"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Nobody came in. Put one word before the verb: ___ è entrato.",
+            "it": "La stanza è rimasta vuota. Completa con un pronome che indica l’assenza di persone: ___ è entrato."
+          },
+          "answers": [
+            "nessuno"
+          ],
+          "explanation": {
+            "en": "Nessuno is the subject before è entrato and already supplies the negative meaning.",
+            "it": "Nessuno è il soggetto prima di è entrato e dà già alla frase un senso negativo."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Ask if anyone has called back: Ha richiamato ___?",
+            "it": "Chiedi se una persona ha richiamato: Ha richiamato ___?"
+          },
+          "answers": [
+            "qualcuno"
+          ],
+          "explanation": {
+            "en": "Qualcuno leaves the caller’s identity open.",
+            "it": "Qualcuno lascia aperta l’identità della persona che ha chiamato."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Nobody answered the message. Supply the missing word: ___ ha risposto nessuno al messaggio.",
+          "it": "Il messaggio è rimasto senza risposta. Completa: ___ ha risposto nessuno al messaggio."
+        },
+        "answers": [
+          "non"
+        ],
+        "explanation": {
+          "en": "Nessuno comes after the verb here. Non goes before the auxiliary ha.",
+          "it": "Qui nessuno viene dopo il verbo. Non precede l’ausiliare ha."
+        }
+      },
+      "output": {
+        "en": "Invent a two-line exchange at a reception desk. Ask whether anyone called, then give a negative reply.",
+        "it": "Inventa uno scambio di due battute alla reception. Chiedi se qualcuno ha telefonato, poi rispondi di no."
+      },
+      "model": {
+        "en": "Did anyone call about the parcel? No, nobody called.",
+        "it": "Ha telefonato qualcuno per il pacco? No, non ha telefonato nessuno."
+      },
+      "rubric": [
+        {
+          "en": "My question leaves the caller unidentified.",
+          "it": "Nella domanda non identifico la persona che ha chiamato."
+        },
+        {
+          "en": "I checked whether nessuno comes before or after the verb in my reply.",
+          "it": "Ho controllato se nessuno viene prima o dopo il verbo nella risposta."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-ece283eedfa1",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "src-30d32f134999",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-indefinites-farcela",
+        "questions-negation"
+      ]
+    },
+    {
+      "id": "week8-compare-accounts",
+      "course": 3,
+      "title": {
+        "en": "Check the timing of two accounts",
+        "it": "Confronta gli orari di due racconti"
+      },
+      "goal": {
+        "en": "Ask what was happening at a given time and what happened next, then compare two accounts.",
+        "it": "Chiedi che cosa succedeva a una certa ora e che cosa è successo dopo, poi confronta due racconti."
+      },
+      "rule": {
+        "en": "Use the imperfetto to put someone in the middle of an activity. Use the passato prossimo for a completed event. An exact time can accompany either tense. Decide whether you are describing the scene at that moment or marking a change.",
+        "it": "Usa l’imperfetto per descrivere un’attività in corso. Usa il passato prossimo per un evento concluso. Un orario preciso può accompagnare entrambi i tempi. Chiediti se stai descrivendo la scena in quel momento o segnalando un cambiamento."
+      },
+      "examples": [
+        {
+          "en": "What were you doing at four? I was drawing in the courtyard.",
+          "it": "Che cosa facevi alle quattro? Disegnavo in cortile."
+        },
+        {
+          "en": "What happened at five past four? A bell rang.",
+          "it": "Che cosa è successo alle quattro e cinque? È suonata una campana."
+        },
+        {
+          "en": "While Lia was drawing, a guide opened the gate.",
+          "it": "Mentre Lia disegnava, una guida ha aperto il cancello."
+        }
+      ],
+      "words": [
+        {
+          "en": "the courtyard",
+          "it": "il cortile"
+        },
+        {
+          "en": "the gate",
+          "it": "il cancello"
+        },
+        {
+          "en": "at that moment",
+          "it": "in quel momento"
+        },
+        {
+          "en": "shortly afterwards",
+          "it": "poco dopo"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Describe what was in progress using one word in the imperfect. Alle tre io ___ il mosaico quando è entrata la guida. (osservare)",
+            "it": "Descrivi l’azione in corso con una sola parola all’imperfetto. Alle tre io ___ il mosaico quando è entrata la guida. (osservare)"
+          },
+          "answers": [
+            "osservavo"
+          ],
+          "explanation": {
+            "en": "Osservavo describes what I was doing when someone entered.",
+            "it": "Osservavo descrive quello che facevo quando qualcuno è entrato."
+          }
+        },
+        {
+          "prompt": {
+            "en": "A single completed event: Poi la guida ___ la porta e ci ha salutati. (chiudere, passato prossimo)",
+            "it": "Un solo evento concluso: Poi la guida ___ la porta e ci ha salutati. (chiudere, passato prossimo)"
+          },
+          "answers": [
+            "ha chiuso"
+          ],
+          "explanation": {
+            "en": "The guide closed the door. Chiudere uses avere and the irregular participle chiuso.",
+            "it": "La guida ha compiuto l’azione. Chiudere usa avere e il participio irregolare chiuso."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Complete the background action with one word in the imperfect. A mezzogiorno, mentre voi ___ con la guida, il telefono è squillato. (parlare)",
+          "it": "Completa l’azione di sfondo con una sola parola all’imperfetto. A mezzogiorno, mentre voi ___ con la guida, il telefono è squillato. (parlare)"
+        },
+        "answers": [
+          "parlavate"
+        ],
+        "explanation": {
+          "en": "Use the voi imperfect for the conversation that was going on.",
+          "it": "Usa l’imperfetto di voi per la conversazione che era in corso."
+        }
+      },
+      "output": {
+        "en": "Imagine two visitors at a gallery. Give one detail from each visitor at the same time and one event they both noticed.",
+        "it": "Immagina due visitatori in una galleria. Racconta che cosa faceva ciascuno allo stesso orario e indica un evento che entrambi hanno notato."
+      },
+      "model": {
+        "en": "At eleven Mara was drawing and Teo was reading a label. Then a light went out.",
+        "it": "Alle undici Mara disegnava e Teo leggeva un cartellino. Poi si è spenta una luce."
+      },
+      "rubric": [
+        {
+          "en": "I located both people at the same time using the imperfetto.",
+          "it": "Ho collocato entrambe le persone nello stesso momento usando l’imperfetto."
+        },
+        {
+          "en": "I gave one completed event in the passato prossimo.",
+          "it": "Ho raccontato un evento concluso al passato prossimo."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-8e1ea9ea1e4b",
+          "pages": [
+            7,
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "id": "src-054fae6a9c99",
+          "pages": [
+            14,
+            15
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "a2-past-narrative",
+        "a2-imperfetto"
+      ]
+    },
+    {
+      "id": "week9-pass-on-preferences",
+      "course": 3,
+      "title": {
+        "en": "Pass on someone else’s preferences",
+        "it": "Riferisci i gusti di un’altra persona"
+      },
+      "goal": {
+        "en": "Tell a friend what another person likes without repeating that person’s name.",
+        "it": "Racconta a un amico che cosa piace a un’altra persona senza ripeterne il nome."
+      },
+      "rule": {
+        "en": "First identify the person who has the preference. Replace a lui with gli or a lei with le. Then look at the thing liked: use piace for a singular thing or an infinitive and piacciono for several things.",
+        "it": "Individua prima la persona che esprime il gusto. Sostituisci a lui con gli o a lei con le. Guarda poi ciò che piace: usa piace per una cosa singolare o un infinito e piacciono per più cose."
+      },
+      "examples": [
+        {
+          "en": "What does Lea like? She likes puzzles.",
+          "it": "Che cosa piace a Lea? Le piacciono gli indovinelli."
+        },
+        {
+          "en": "And what about Elio? He likes carving wood.",
+          "it": "E a Elio? Gli piace intagliare il legno."
+        },
+        {
+          "en": "She likes the drum, but he likes the flutes.",
+          "it": "A lei piace il tamburo, ma a lui piacciono i flauti."
+        }
+      ],
+      "words": [
+        {
+          "en": "to her",
+          "it": "le"
+        },
+        {
+          "en": "to him",
+          "it": "gli"
+        },
+        {
+          "en": "the riddle",
+          "it": "l’indovinello"
+        },
+        {
+          "en": "to carve wood",
+          "it": "intagliare il legno"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Replace a Nora with one pronoun: A Nora piacciono gli enigmi. → ___ piacciono gli enigmi.",
+            "it": "Sostituisci a Nora con un pronome: A Nora piacciono gli enigmi. → ___ piacciono gli enigmi."
+          },
+          "answers": [
+            "le"
+          ],
+          "explanation": {
+            "en": "Le stands for a Nora; enigmi stays plural.",
+            "it": "Le sostituisce a Nora; enigmi resta plurale."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Use the right present form of piacere: A Milo? Gli ___ progettare giochi.",
+            "it": "Completa con la forma giusta di piacere al presente: A Milo? Gli ___ progettare giochi."
+          },
+          "answers": [
+            "piace"
+          ],
+          "explanation": {
+            "en": "The subject is the activity progettare giochi, so use piace.",
+            "it": "Il soggetto è l’attività progettare giochi, quindi usa piace."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Mention Ada once, then report her taste: Ada colleziona strumenti. Le ___ i violini. (piacere, presente)",
+          "it": "Nomina Ada una volta, poi riferisci il suo gusto: Ada colleziona strumenti. Le ___ i violini. (piacere, presente)"
+        },
+        "answers": [
+          "piacciono"
+        ],
+        "explanation": {
+          "en": "The subject i violini is plural. Le refers to one person, Ada.",
+          "it": "Il soggetto «i violini» è plurale. Le si riferisce a una sola persona, Ada."
+        }
+      },
+      "output": {
+        "en": "Introduce two invented guests. Report what each likes using a pronoun in your next sentence. Use a plural item and an activity.",
+        "it": "Presenta due ospiti immaginari. Nella frase successiva usa un pronome per dire che cosa piace a ciascuno. Usa una cosa al plurale e un’attività."
+      },
+      "model": {
+        "en": "Here are Nina and Tommaso. She likes maps and he likes repairing radios.",
+        "it": "Ecco Nina e Tommaso. Le piacciono le mappe e gli piace riparare le radio."
+      },
+      "rubric": [
+        {
+          "en": "My pronoun clearly points to the person I mentioned.",
+          "it": "Il pronome rimanda chiaramente alla persona che ho nominato."
+        },
+        {
+          "en": "I matched piace or piacciono to the activity or things liked.",
+          "it": "Ho scelto piace o piacciono in base all’attività o alle cose che piacciono."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-054fae6a9c99",
+          "pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "piacere",
+        "a2-indirect-pronouns"
+      ]
+    },
+    {
+      "id": "week9-change-the-narrator",
+      "course": 3,
+      "title": {
+        "en": "Retell a group’s morning",
+        "it": "Racconta la mattina di un gruppo"
+      },
+      "goal": {
+        "en": "Retell the same completed actions with a plural subject. Change the form of the auxiliary and check participle agreement.",
+        "it": "Racconta di nuovo le stesse azioni con un soggetto plurale. Cambia la forma dell’ausiliare e controlla l’accordo del participio."
+      },
+      "rule": {
+        "en": "Keep the event in the passato prossimo as the subject changes. With essere, make the participle agree with the subject, including in reflexive verbs. With avere and a noun object after the verb, the participle stays the same.",
+        "it": "Quando cambi soggetto, mantieni l’evento al passato prossimo. Con essere il participio concorda con il soggetto, anche nei verbi riflessivi. Con avere e un nome come oggetto dopo il verbo, il participio resta uguale."
+      },
+      "examples": [
+        {
+          "en": "Eva went out early. Eva and Nora went out early.",
+          "it": "Eva è uscita presto. Eva e Nora sono uscite presto."
+        },
+        {
+          "en": "Irene got ready. Irene and Alba got ready.",
+          "it": "Irene si è preparata. Irene e Alba si sono preparate."
+        },
+        {
+          "en": "Sara switched on a light. Her friends switched on two lights.",
+          "it": "Sara ha acceso una luce. Le amiche hanno acceso due luci."
+        }
+      ],
+      "words": [
+        {
+          "en": "she went out",
+          "it": "è uscita"
+        },
+        {
+          "en": "they went out (all women)",
+          "it": "sono uscite"
+        },
+        {
+          "en": "they got ready (all women)",
+          "it": "si sono preparate"
+        },
+        {
+          "en": "they switched on",
+          "it": "hanno acceso"
+        }
+      ],
+      "checks": [
+        {
+          "prompt": {
+            "en": "Move from one woman to two: Vera è tornata presto. → Vera e Isa ___ presto. Write both words.",
+            "it": "Passa da una donna a due: Vera è tornata presto. → Vera e Isa ___ presto. Scrivi due parole."
+          },
+          "answers": [
+            "sono tornate"
+          ],
+          "explanation": {
+            "en": "The auxiliary becomes sono, and the feminine plural participle is tornate.",
+            "it": "L’ausiliare diventa sono e il participio femminile plurale è tornate."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Change the subject: Lia ha scritto due nomi. → Le ragazze ___ due nomi. Write both words.",
+            "it": "Cambia soggetto: Lia ha scritto due nomi. → Le ragazze ___ due nomi. Scrivi due parole."
+          },
+          "answers": [
+            "hanno scritto"
+          ],
+          "explanation": {
+            "en": "Hanno changes with the subject. Scritto stays the same before the noun object due nomi.",
+            "it": "Hanno cambia con il soggetto. Scritto resta uguale davanti all’oggetto due nomi."
+          }
+        }
+      ],
+      "review": {
+        "prompt": {
+          "en": "Retell the same event: Ada si è fermata al ponte. → Ada e Lia ___ al ponte. Write all three words.",
+          "it": "Racconta lo stesso evento: Ada si è fermata al ponte. → Ada e Lia ___ al ponte. Scrivi tre parole."
+        },
+        "answers": [
+          "si sono fermate"
+        ],
+        "explanation": {
+          "en": "The reflexive pronoun stays si, the auxiliary becomes sono and the participle agrees with two women.",
+          "it": "Il pronome riflessivo resta si, l’ausiliare diventa sono e il participio concorda con due donne."
+        }
+      },
+      "output": {
+        "en": "Invent two completed actions for one visitor, one with essere and one with avere. Retell the same actions for two named visitors.",
+        "it": "Inventa due azioni concluse di una visitatrice, una con essere e una con avere. Riferisci le stesse azioni a due visitatrici con un nome."
+      },
+      "model": {
+        "en": "Ada came in and opened a notebook. Ada and Lia came in and opened a notebook.",
+        "it": "Ada è entrata e ha aperto un quaderno. Ada e Lia sono entrate e hanno aperto un quaderno."
+      },
+      "rubric": [
+        {
+          "en": "I kept both events completed when I changed the subject.",
+          "it": "Ho mantenuto entrambe le azioni al passato prossimo cambiando soggetto."
+        },
+        {
+          "en": "I checked both auxiliaries and the participle that follows essere.",
+          "it": "Ho controllato entrambi gli ausiliari e il participio dopo essere."
+        }
+      ],
+      "sources": [
+        {
+          "id": "src-054fae6a9c99",
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "relatedGrammarIds": [
+        "past-essere",
+        "past-avere",
+        "reflexive-routine"
+      ]
     }
   ],
   "sources": [
@@ -9482,6 +10805,84 @@
         },
         "pdfSha256": "bb29de7b0fcb54041a2ed811f404bb5a32fee548eb2eee8e784f233a55884c33"
       }
+    },
+    {
+      "id": "src-59efa543b4ed",
+      "level": "A2",
+      "path": "Course 3/PDF_Week_6_Imperfetto.pdf",
+      "title": "PDF_Week_6_Imperfetto.pdf",
+      "label": {
+        "en": "Week 6 · Memories and past habits",
+        "it": "Settimana 6 · Ricordi e abitudini passate"
+      },
+      "course": 3,
+      "pages": 12,
+      "sha256": "59efa543b4ed7c42e00ca27f600541bf2a6773e4e4f22610ae0f7ba00b13e2e9"
+    },
+    {
+      "id": "src-30d32f134999",
+      "level": "A2",
+      "path": "Course 3/PDF.pdf",
+      "title": "PDF.pdf",
+      "label": {
+        "en": "Week 7 · The conditional (pre-intermediate)",
+        "it": "Settimana 7 · Il condizionale (pre-intermedio)"
+      },
+      "course": 3,
+      "pages": 19,
+      "sha256": "30d32f134999872e06ad56920f3013da9a8eb46378eebcaa96e5b3317b757195"
+    },
+    {
+      "id": "src-1a279fa17cdf",
+      "level": "A1",
+      "path": "Course 3/PDF_Week_7.pdf",
+      "title": "PDF_Week_7.pdf",
+      "label": {
+        "en": "Week 7 · Likes and telling the time (beginner refresher)",
+        "it": "Settimana 7 · Gusti e orari (ripasso principianti)"
+      },
+      "course": 3,
+      "pages": 15,
+      "sha256": "1a279fa17cdf084dafa3f66b62564aedc59792581f0837cbd677d35a23d67ee0"
+    },
+    {
+      "id": "src-ece283eedfa1",
+      "level": "A2",
+      "path": "Course 3/PDF_Week_8_L2.pdf",
+      "title": "PDF_Week_8_L2.pdf",
+      "label": {
+        "en": "Week 8 · Review and advice",
+        "it": "Settimana 8 · Ripasso e consigli"
+      },
+      "course": 3,
+      "pages": 12,
+      "sha256": "ece283eedfa114deb13982e3874c6e3646807b87eb224ab7f31a4ba7f353ead3"
+    },
+    {
+      "id": "src-8e1ea9ea1e4b",
+      "level": "A2",
+      "path": "Course 3/Week 8_Il Testamento scomparso.pptx",
+      "title": "Week 8_Il Testamento scomparso.pptx",
+      "label": {
+        "en": "Week 8 · The missing will",
+        "it": "Settimana 8 · Il testamento scomparso"
+      },
+      "course": 3,
+      "pages": 11,
+      "sha256": "8e1ea9ea1e4b285bbbd6f4d66f0cfc922889b6fac9ad2d436295fe253f70c0af"
+    },
+    {
+      "id": "src-054fae6a9c99",
+      "level": "A2",
+      "path": "Course 3/Week 9_Ripasso_Term 1.pptx",
+      "title": "Week 9_Ripasso_Term 1.pptx",
+      "label": {
+        "en": "Week 9 · End-of-term review",
+        "it": "Settimana 9 · Ripasso di fine trimestre"
+      },
+      "course": 3,
+      "pages": 21,
+      "sha256": "054fae6a9c99c776a4bfdf5f957c895d35c1ae1c395fc64b121acfa2ba59ccff"
     }
   ]
 }

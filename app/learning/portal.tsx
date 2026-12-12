@@ -3,7 +3,7 @@ import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, useSyncEx
 import { createProfileSync, PROFILE_LINK_KEY } from "./profile-sync";
 import { browserProfileStore } from "./profile-store";
 import curriculum from "./curriculum.json";
-import { sourcePageLabel } from "./source-references";
+import { sourcePageLabel, sourceTitle } from "./source-references";
 import { planningSources, planningReviewCatalogue, planningUnits } from "./planning-data";
 import { selectReviewQueue } from "./review-queue";
 import { coreRecallFeedback, firstCoreRecallToday, type LocalRecallAttempt } from "./review-evidence";
@@ -569,14 +569,14 @@ export default function Portal() {
             <SessionPreview {...shared} missions={missions} />
             <section className="class-update" aria-label={t("Latest class material", "Ultimo materiale del corso")}>
               <div>
-                <p className="eyebrow">{t("COURSE 3 · CLASS REVISION", "CORSO 3 · RIPASSO DEL CORSO")}</p>
-                <h2>{t("Put the pieces together.", "Metti insieme le strutture.")}</h2>
-                <p>{t("Two new lessons on comparing quantities and saying what seems right or what you miss. Follow five revision checkpoints, or return to Week 5 instructions and advice.", "Due lezioni nuove sui confronti tra quantità e su ciò che sembra adatto o manca. Segui cinque tappe di ripasso, oppure torna alle istruzioni e ai consigli della settimana 5.")}</p>
+                <p className="eyebrow">{t("COURSE 3 · WEEKS 6–9", "CORSO 3 · SETTIMANE 6–9")}</p>
+                <h2>{t("Memories, wishes and stories", "Ricordi, desideri e racconti")}</h2>
+                <p>{t("Describe a past habit, make a suggestion and compare two accounts of an event. Bring them together in the end-of-term review.", "Descrivi un’abitudine passata, fai una proposta e confronta due versioni di un evento. Riprendi queste strutture nel ripasso di fine trimestre.")}</p>
               </div>
               <div className="class-update-actions">
-                <button className="button secondary" onClick={() => go("programmes?programme=course3-integrated-recall")}>{t("Open class revision route", "Apri il percorso di ripasso")} →</button>
-                <button className="button secondary" onClick={() => go("programmes?programme=course3-week5")}>{t("Open Week 5 route", "Apri il percorso della settimana 5")} →</button>
-                <button className="text-button" onClick={() => go("lesson/reviewlab-compare-quantities")}>{t("Try a new 5-minute lesson", "Prova una nuova lezione di 5 minuti")} →</button>
+                <button className="button primary" onClick={() => go("programmes?programme=course3-weeks6-9")}>{t("Study Weeks 6–9", "Studia le settimane 6–9")} →</button>
+                <button className="text-button" onClick={() => go("programmes?programme=course3-integrated-recall")}>{t("Open class revision route", "Apri il percorso di ripasso")} →</button>
+                <button className="text-button" onClick={() => go("programmes?programme=course3-week5")}>{t("Open Week 5 route", "Apri il percorso della settimana 5")} →</button>
               </div>
             </section>
             <p className="today-vocab-link"><button className="button secondary" onClick={() => go("vocab-boost")}>{p.vocabPractice?.active ? t("Continue Word Quest", "Continua l’avventura lessicale") : t(`Word Quest · ${p.vocabPractice?.settings.size ?? 5} words`, `Avventura lessicale · ${p.vocabPractice?.settings.size ?? 5} parole`)} →</button></p>
@@ -855,8 +855,8 @@ function PathView({ p, t, text, go }: Shared) {
       {filter === 3 && (
         <p className="info-line">
           {t(
-            "Based on the two supplied Level 2 revision lessons. This is a bridge into the course, not a complete A2 syllabus.",
-            "Basato sulle due lezioni di ripasso del Livello 2 disponibili. È un ponte verso il corso, non un programma A2 completo.",
+            "Practise past events, comparisons, instructions and the conditional using the Course 3 class materials.",
+            "Esercitati a raccontare eventi passati, fare confronti, dare istruzioni e usare il condizionale con i materiali del corso 3.",
           )}
         </p>
       )}
@@ -1223,7 +1223,7 @@ function SourceNote({
         const s = sources.find((s) => s.id === ref.id)!;
         return (
           <div key={s.id}>
-            <strong>{s.title}</strong>
+            <strong>{t(sourceTitle(s).en, sourceTitle(s).it)}</strong>
             <small>{s.path}</small>
             <p>
                 {t(sourcePageLabel(s).en, sourcePageLabel(s).it)}
@@ -2377,8 +2377,8 @@ function Materials({
                 <summary>
                   <Icon name="book" />
                   <span>
-                    <strong>{s.title}</strong>
-                    <small>{s.path.split("/").slice(0, -1).join(" / ")}</small>
+                    <strong>{text(sourceTitle(s))}</strong>
+                    <small>{s.label ? s.path : s.path.split("/").slice(0, -1).join(" / ")}</small>
                   </span>
                   <span className="tag">
                     {linked.length

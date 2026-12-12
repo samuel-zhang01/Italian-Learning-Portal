@@ -91,6 +91,21 @@ test("every approved CSV row resolves to a visible target and imported entries d
   assert.ok(!json.includes("Organised/") && !json.includes("source_text") && !json.includes("learner_status"));
 });
 
+test("daily lesson words are searchable with complete typed answers and the original saved term", () => {
+  const childhood = vocabItems.find(item => item.word.term.it === "da piccolo/a");
+  assert.ok(childhood);
+  assert.deepEqual(childhood.answers, ["da piccolo", "da piccola"]);
+  assert.equal(isCorrect("a", childhood.answers), false);
+  const saved = saveWord(emptyProgress(), childhood.word.term);
+  assert.ok(vocabPool(saved, "saved").some(item => item.id === childhood.id));
+
+  for (const form of ["disegnerei", "partiremmo"]) {
+    const item = vocabItems.find(item => item.answers.includes(form));
+    assert.equal(vocabWordType(item), "verb form");
+    assert.ok(vocabPartOfSpeechIds(item).includes("verb"));
+  }
+});
+
 test("new typed records survive backup reload and reach the shared dated review queue", () => {
   const word = vocabItems.find(item => item.collection === "course");
   const ids = planningMissions.map(mission => mission.id);

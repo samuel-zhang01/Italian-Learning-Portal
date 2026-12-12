@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-12",
+  "reviewedOn": "2026-12-12",
   "sources": [
     {
       "id": "src-c62281320322",
@@ -464,6 +464,84 @@
         },
         "pdfSha256": "bb29de7b0fcb54041a2ed811f404bb5a32fee548eb2eee8e784f233a55884c33"
       }
+    },
+    {
+      "id": "src-59efa543b4ed",
+      "level": "A2",
+      "path": "Course 3/PDF_Week_6_Imperfetto.pdf",
+      "title": "PDF_Week_6_Imperfetto.pdf",
+      "label": {
+        "en": "Week 6 · Memories and past habits",
+        "it": "Settimana 6 · Ricordi e abitudini passate"
+      },
+      "course": 3,
+      "pages": 12,
+      "sha256": "59efa543b4ed7c42e00ca27f600541bf2a6773e4e4f22610ae0f7ba00b13e2e9"
+    },
+    {
+      "id": "src-30d32f134999",
+      "level": "A2",
+      "path": "Course 3/PDF.pdf",
+      "title": "PDF.pdf",
+      "label": {
+        "en": "Week 7 · The conditional (pre-intermediate)",
+        "it": "Settimana 7 · Il condizionale (pre-intermedio)"
+      },
+      "course": 3,
+      "pages": 19,
+      "sha256": "30d32f134999872e06ad56920f3013da9a8eb46378eebcaa96e5b3317b757195"
+    },
+    {
+      "id": "src-1a279fa17cdf",
+      "level": "A1",
+      "path": "Course 3/PDF_Week_7.pdf",
+      "title": "PDF_Week_7.pdf",
+      "label": {
+        "en": "Week 7 · Likes and telling the time (beginner refresher)",
+        "it": "Settimana 7 · Gusti e orari (ripasso principianti)"
+      },
+      "course": 3,
+      "pages": 15,
+      "sha256": "1a279fa17cdf084dafa3f66b62564aedc59792581f0837cbd677d35a23d67ee0"
+    },
+    {
+      "id": "src-ece283eedfa1",
+      "level": "A2",
+      "path": "Course 3/PDF_Week_8_L2.pdf",
+      "title": "PDF_Week_8_L2.pdf",
+      "label": {
+        "en": "Week 8 · Review and advice",
+        "it": "Settimana 8 · Ripasso e consigli"
+      },
+      "course": 3,
+      "pages": 12,
+      "sha256": "ece283eedfa114deb13982e3874c6e3646807b87eb224ab7f31a4ba7f353ead3"
+    },
+    {
+      "id": "src-8e1ea9ea1e4b",
+      "level": "A2",
+      "path": "Course 3/Week 8_Il Testamento scomparso.pptx",
+      "title": "Week 8_Il Testamento scomparso.pptx",
+      "label": {
+        "en": "Week 8 · The missing will",
+        "it": "Settimana 8 · Il testamento scomparso"
+      },
+      "course": 3,
+      "pages": 11,
+      "sha256": "8e1ea9ea1e4b285bbbd6f4d66f0cfc922889b6fac9ad2d436295fe253f70c0af"
+    },
+    {
+      "id": "src-054fae6a9c99",
+      "level": "A2",
+      "path": "Course 3/Week 9_Ripasso_Term 1.pptx",
+      "title": "Week 9_Ripasso_Term 1.pptx",
+      "label": {
+        "en": "Week 9 · End-of-term review",
+        "it": "Settimana 9 · Ripasso di fine trimestre"
+      },
+      "course": 3,
+      "pages": 21,
+      "sha256": "054fae6a9c99c776a4bfdf5f957c895d35c1ae1c395fc64b121acfa2ba59ccff"
     }
   ],
   "pages": [
@@ -42912,6 +42990,2531 @@
       "model": {
         "en": "I compare the language pattern, then try new details from memory.",
         "it": "Confronto la struttura linguistica e poi provo dettagli nuovi a memoria."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-59efa543b4ed-p1",
+      "sourceId": "src-59efa543b4ed",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Past memories and routines",
+        "it": "Ricordi e abitudini del passato"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Use the cover to identify the pre-intermediate source before opening a memory activity.",
+        "it": "Usa la copertina per riconoscere il materiale di livello pre-intermedio prima di scegliere un’attività sui ricordi."
+      },
+      "model": {
+        "en": "I will start by describing a habit I remember.",
+        "it": "Comincerò descrivendo un’abitudine che ricordo."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-59efa543b4ed-p2",
+      "sourceId": "src-59efa543b4ed",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Choose a past-narration goal",
+        "it": "Scegli un obiettivo per raccontare il passato"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Choose one aim for today: describe a person, recall a routine or report one finished event.",
+        "it": "Scegli un obiettivo per oggi: descrivere una persona, ricordare una routine o raccontare un evento concluso."
+      },
+      "model": {
+        "en": "I want to distinguish a routine from one particular occasion.",
+        "it": "Voglio distinguere un’abitudine da un’occasione precisa."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-59efa543b4ed-p3",
+      "sourceId": "src-59efa543b4ed",
+      "page": 3,
+      "kind": "reference",
+      "focus": {
+        "en": "Review of informal instructions",
+        "it": "Ripasso delle istruzioni informali"
+      },
+      "unitIds": [
+        "a2-informal-imperative"
+      ],
+      "task": {
+        "en": "Use the class corrections to check your own earlier attempt. For a fresh example open the informal imperative workshop.",
+        "it": "Usa le correzioni del corso per controllare il tuo tentativo precedente. Per un esempio nuovo apri il laboratorio sull’imperativo informale."
+      },
+      "model": {
+        "en": "I will check who receives each instruction.",
+        "it": "Controllerò a chi è rivolta ogni istruzione."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-59efa543b4ed-p4",
+      "sourceId": "src-59efa543b4ed",
+      "page": 4,
+      "kind": "practice",
+      "focus": {
+        "en": "Tell the same action as routine or exception",
+        "it": "Presenta la stessa azione come abitudine o eccezione"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Imagine choosing flowers for a kiosk. Say what you usually bought and what you bought on one special morning.",
+        "it": "Immagina di scegliere i fiori per un chiosco. Di’ che cosa compravi di solito e che cosa hai comprato una mattina speciale."
+      },
+      "model": {
+        "en": "I used to buy roses. That morning I bought tulips.",
+        "it": "Compravo le rose. Quella mattina ho comprato i tulipani."
+      },
+      "checks": [
+        {
+          "en": "One phrase identifies my usual choice.",
+          "it": "Una frase indica la mia scelta abituale."
+        },
+        {
+          "en": "The other describes one completed purchase.",
+          "it": "L’altra descrive un solo acquisto concluso."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p5",
+      "sourceId": "src-59efa543b4ed",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Describe a person with essere and avere",
+        "it": "Descrivi una persona con essere e avere"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Describe an invented person as a child, giving a quality and a possession.",
+        "it": "Descrivi una persona inventata quando era bambina, indicando una qualità e qualcosa che possedeva."
+      },
+      "model": {
+        "en": "As a child Ada was curious and had a little telescope.",
+        "it": "Da piccola Ada era curiosa e aveva un piccolo telescopio."
+      },
+      "checks": [
+        {
+          "en": "I used essere for a quality and avere for a possession.",
+          "it": "Ho usato essere per una qualità e avere per un possesso."
+        },
+        {
+          "en": "Both verbs agree with the person in my description.",
+          "it": "Entrambi i verbi concordano con la persona che descrivo."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p6",
+      "sourceId": "src-59efa543b4ed",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Change the person in a past habit",
+        "it": "Cambia la persona in un’abitudine passata"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Recount two old habits of people working in a café. Use fare, bere or dire with two different subjects.",
+        "it": "Ricorda due vecchie abitudini di chi lavorava in un bar. Usa fare, bere o dire con due soggetti diversi."
+      },
+      "model": {
+        "en": "I used to make coffee. The bakers used to drink tea.",
+        "it": "Io facevo il caffè. I fornai bevevano il tè."
+      },
+      "checks": [
+        {
+          "en": "I used the correct stem for each verb.",
+          "it": "Ho usato la base corretta di ciascun verbo."
+        },
+        {
+          "en": "I matched the endings to the speakers or people described.",
+          "it": "Ho concordato le desinenze con le persone di cui parlo."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p7",
+      "sourceId": "src-59efa543b4ed",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Put two actions in the same moment",
+        "it": "Colloca due azioni nello stesso momento"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Describe two things happening around a stage before a performance. Link them with mentre.",
+        "it": "Descrivi due azioni in corso vicino a un palco prima di uno spettacolo. Uniscile con mentre."
+      },
+      "model": {
+        "en": "While they were checking the microphones, I was counting the chairs.",
+        "it": "Mentre controllavano i microfoni, io contavo le sedie."
+      },
+      "checks": [
+        {
+          "en": "The two actions overlap in the scene.",
+          "it": "Le due azioni si sovrappongono nella scena."
+        },
+        {
+          "en": "Each verb is in the imperfetto with the appropriate subject.",
+          "it": "Ogni verbo è all’imperfetto con il soggetto adatto."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p8",
+      "sourceId": "src-59efa543b4ed",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "Choose the viewpoint for an outing",
+        "it": "Scegli il punto di vista per un’uscita"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Tell how a group usually travelled, then how everyone got home on one evening.",
+        "it": "Di’ come viaggiava di solito un gruppo, poi come tutti sono tornati a casa una sera precisa."
+      },
+      "model": {
+        "en": "We usually cycled. That evening we took a taxi.",
+        "it": "Di solito andavamo in bici. Quella sera abbiamo preso un taxi."
+      },
+      "checks": [
+        {
+          "en": "A time expression makes the change clear.",
+          "it": "Un’espressione di tempo chiarisce il cambiamento."
+        },
+        {
+          "en": "The second verb tells the outcome of one journey.",
+          "it": "Il secondo verbo racconta l’esito di un solo viaggio."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p9",
+      "sourceId": "src-59efa543b4ed",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Invent a routine from another period",
+        "it": "Immagina un’abitudine di un’altra epoca"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Imagine working in a village library many years ago. Describe two things you regularly did there.",
+        "it": "Immagina di lavorare in una biblioteca di paese tanti anni fa. Descrivi due cose che ci facevi abitualmente."
+      },
+      "model": {
+        "en": "Every morning I opened the shutters and put the newspapers in order.",
+        "it": "Ogni mattina aprivo le persiane e mettevo in ordine i giornali."
+      },
+      "checks": [
+        {
+          "en": "I chose details for a library routine.",
+          "it": "Ho scelto dettagli per un’abitudine in biblioteca."
+        },
+        {
+          "en": "Both verbs present actions as repeated.",
+          "it": "Entrambi i verbi presentano azioni ripetute."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p10",
+      "sourceId": "src-59efa543b4ed",
+      "page": 10,
+      "kind": "practice",
+      "focus": {
+        "en": "Add a place or a sound to a memory",
+        "it": "Aggiungi un luogo o un suono a un ricordo"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Choose one word for a place or a sound and use it in an invented memory.",
+        "it": "Scegli una parola che indica un luogo o un suono e usala in un ricordo inventato."
+      },
+      "model": {
+        "en": "In the corridor I used to hear the sound of footsteps.",
+        "it": "Nel corridoio sentivo il rumore dei passi."
+      },
+      "checks": [
+        {
+          "en": "A noun identifies the place or sound.",
+          "it": "Un nome indica il luogo o il suono."
+        },
+        {
+          "en": "My verb conveys a detail I remember from the past.",
+          "it": "Il verbo comunica un dettaglio che ricordo del passato."
+        }
+      ]
+    },
+    {
+      "id": "src-59efa543b4ed-p11",
+      "sourceId": "src-59efa543b4ed",
+      "page": 11,
+      "kind": "reference",
+      "focus": {
+        "en": "Take stock of your memory practice",
+        "it": "Fai il punto sulla pratica dei ricordi"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Choose a form you can recall and another to revisit tomorrow.",
+        "it": "Scegli una forma che ricordi e un’altra da ripassare domani."
+      },
+      "model": {
+        "en": "I can form the singular. I will practise the plural next.",
+        "it": "Ricordo il singolare. Ora mi eserciterò con il plurale."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-59efa543b4ed-p12",
+      "sourceId": "src-59efa543b4ed",
+      "page": 12,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent childhood-memory homework",
+        "it": "Compito autonomo sui ricordi d’infanzia"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Complete your own assignment on the original page. For separate practice, use the family-ritual mission.",
+        "it": "Svolgi il tuo compito sulla pagina originale. Per allenarti a parte, usa la lezione sui riti di famiglia."
+      },
+      "model": {
+        "en": "I will identify the subject before choosing my ending.",
+        "it": "Individuerò il soggetto prima di scegliere la desinenza."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p1",
+      "sourceId": "src-30d32f134999",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Pre-intermediate class cover",
+        "it": "Copertina del corso pre-intermedio"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Check the level and week on the private cover, then open the first learning page.",
+        "it": "Controlla livello e settimana sulla copertina privata, poi apri la prima pagina di studio."
+      },
+      "model": {
+        "en": "I can identify the class packet.",
+        "it": "So riconoscere il materiale della lezione."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p2",
+      "sourceId": "src-30d32f134999",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Speaking aims for conditional forms",
+        "it": "Obiettivi comunicativi del condizionale"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Pick one of the listed aims and decide what you want to be able to say from memory.",
+        "it": "Scegli uno degli obiettivi e decidi che cosa vuoi riuscire a dire a memoria."
+      },
+      "model": {
+        "en": "I want to be able to make a suggestion.",
+        "it": "Voglio riuscire a dare un suggerimento."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p3",
+      "sourceId": "src-30d32f134999",
+      "page": 3,
+      "kind": "reference",
+      "focus": {
+        "en": "Private review of imperfect forms",
+        "it": "Correzione privata delle forme dell’imperfetto"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "After your own attempt, compare one form in the private correction with the form you chose.",
+        "it": "Dopo il tuo tentativo, confronta una forma della correzione privata con quella che avevi scelto."
+      },
+      "model": {
+        "en": "I check the ending against the subject.",
+        "it": "Controllo la desinenza in base al soggetto."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p4",
+      "sourceId": "src-30d32f134999",
+      "page": 4,
+      "kind": "practice",
+      "focus": {
+        "en": "Hypothetical choices in a short reading",
+        "it": "Scelte immaginarie in una lettura breve"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Invent one thing you would do with an extra hour. Use a first-person conditional.",
+        "it": "Inventa una cosa che faresti con un’ora in più. Usa un condizionale alla prima persona."
+      },
+      "model": {
+        "en": "With an extra hour I would sew a small bag.",
+        "it": "Con un’ora in più cucirei una borsa piccola."
+      },
+      "checks": [
+        {
+          "en": "I describe an imagined action.",
+          "it": "Descrivo un’azione immaginata."
+        },
+        {
+          "en": "My form ends in -ei.",
+          "it": "La mia forma termina in -ei."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p5",
+      "sourceId": "src-30d32f134999",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Requests, wishes, advice and imagined actions",
+        "it": "Richieste, desideri, consigli e azioni immaginate"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Ask a friend for one small favour at a rehearsal using potresti and an infinitive.",
+        "it": "Chiedi un piccolo favore a un amico durante una prova usando potresti e un infinito."
+      },
+      "model": {
+        "en": "Could you turn up the volume?",
+        "it": "Potresti alzare il volume?"
+      },
+      "checks": [
+        {
+          "en": "I used the tu form.",
+          "it": "Ho usato la forma del tu."
+        },
+        {
+          "en": "I kept the second verb in the infinitive.",
+          "it": "Ho mantenuto il secondo verbo all’infinito."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p6",
+      "sourceId": "src-30d32f134999",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Conditional endings and selected irregular stems",
+        "it": "Desinenze del condizionale e alcuni temi irregolari"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Pick a regular verb and say what you and your group would do at a workshop.",
+        "it": "Scegli un verbo regolare e di’ che cosa faresti tu e che cosa fareste in gruppo durante un laboratorio."
+      },
+      "model": {
+        "en": "I would paint a sign. We would paint three.",
+        "it": "Io dipingerei un cartello. Noi dipingeremmo tre cartelli."
+      },
+      "checks": [
+        {
+          "en": "I kept the same verb stem.",
+          "it": "Ho mantenuto lo stesso tema verbale."
+        },
+        {
+          "en": "My endings distinguish io from noi.",
+          "it": "Le desinenze distinguono io da noi."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p7",
+      "sourceId": "src-30d32f134999",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Direct wording and polite requests",
+        "it": "Formulazioni dirette e richieste cortesi"
+      },
+      "unitIds": [
+        "a2-conditional",
+        "a2-informal-imperative"
+      ],
+      "task": {
+        "en": "Give a direct instruction and a gentler request for the same action at a group rehearsal.",
+        "it": "Per la stessa azione durante una prova di gruppo, dai un’istruzione diretta e formula una richiesta più gentile."
+      },
+      "model": {
+        "en": "Move the chair. Could you move the chair?",
+        "it": "Sposta la sedia. Potresti spostare la sedia?"
+      },
+      "checks": [
+        {
+          "en": "Both lines ask for the same action.",
+          "it": "Le due frasi chiedono la stessa azione."
+        },
+        {
+          "en": "I changed the verb form to change the tone.",
+          "it": "Ho cambiato la forma verbale per cambiare tono."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p8",
+      "sourceId": "src-30d32f134999",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "A wish and its imagined outcome",
+        "it": "Un desiderio e il suo esito immaginato"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Say what you would like to learn and what you would make with that skill.",
+        "it": "Di’ che cosa ti piacerebbe imparare e che cosa realizzeresti con quella capacità."
+      },
+      "model": {
+        "en": "I would like to learn to sew. I would make a bag.",
+        "it": "Mi piacerebbe imparare a cucire. Farei una borsa."
+      },
+      "checks": [
+        {
+          "en": "I expressed a wish.",
+          "it": "Ho espresso un desiderio."
+        },
+        {
+          "en": "I imagined a result.",
+          "it": "Ho immaginato un risultato."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p9",
+      "sourceId": "src-30d32f134999",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Making plans for an imaginary trip",
+        "it": "Progetti per un viaggio immaginario"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Imagine a free afternoon in an unfamiliar town. Suggest two stops using the conditional.",
+        "it": "Immagina un pomeriggio libero in una città che non conosci. Proponi due tappe usando il condizionale."
+      },
+      "model": {
+        "en": "I would see the old theatre and then visit the harbour.",
+        "it": "Vedrei il vecchio teatro e poi visiterei il porto."
+      },
+      "checks": [
+        {
+          "en": "I named two places.",
+          "it": "Ho nominato due posti."
+        },
+        {
+          "en": "Both verbs fit my imagined plan.",
+          "it": "Entrambi i verbi esprimono il mio piano immaginario."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p10",
+      "sourceId": "src-30d32f134999",
+      "page": 10,
+      "kind": "practice",
+      "focus": {
+        "en": "From a present action to an imagined one",
+        "it": "Da un’azione presente a una immaginata"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Turn a present-tense statement about a hobby into an imagined choice.",
+        "it": "Trasforma un’affermazione al presente su un passatempo in una scelta immaginata."
+      },
+      "model": {
+        "en": "I sing in a choir. With more time I would sing in two choirs.",
+        "it": "Canto in un coro. Con più tempo canterei in due cori."
+      },
+      "checks": [
+        {
+          "en": "I kept the same subject.",
+          "it": "Ho mantenuto lo stesso soggetto."
+        },
+        {
+          "en": "I changed the verb ending.",
+          "it": "Ho cambiato la desinenza del verbo."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p11",
+      "sourceId": "src-30d32f134999",
+      "page": 11,
+      "kind": "reference",
+      "focus": {
+        "en": "Private correction of conditional transformations",
+        "it": "Correzione privata delle trasformazioni al condizionale"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "After your own attempt, compare one form in the private correction with the form you chose.",
+        "it": "Dopo il tuo tentativo, confronta una forma della correzione privata con quella che avevi scelto."
+      },
+      "model": {
+        "en": "I check the ending against the subject.",
+        "it": "Controllo la desinenza in base al soggetto."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p12",
+      "sourceId": "src-30d32f134999",
+      "page": 12,
+      "kind": "practice",
+      "focus": {
+        "en": "Two uses of cominciare in the past",
+        "it": "Due usi di cominciare al passato"
+      },
+      "unitIds": [
+        "a2-auxiliary-alternation"
+      ],
+      "task": {
+        "en": "Use cominciare twice. First say when an event started, then say what a person started.",
+        "it": "Usa cominciare due volte. Prima indica quando è cominciato un evento, poi di’ che cosa ha cominciato una persona."
+      },
+      "model": {
+        "en": "The exhibition started Monday. I started a new drawing yesterday.",
+        "it": "La mostra è cominciata lunedì. Ieri ho cominciato un disegno nuovo."
+      },
+      "checks": [
+        {
+          "en": "I used essere for the event starting.",
+          "it": "Ho usato essere per l’inizio dell’evento."
+        },
+        {
+          "en": "I used avere when the person started something.",
+          "it": "Ho usato avere quando la persona ha cominciato qualcosa."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p13",
+      "sourceId": "src-30d32f134999",
+      "page": 13,
+      "kind": "practice",
+      "focus": {
+        "en": "Managing a difficulty and pairing negatives",
+        "it": "Riuscire in qualcosa e coordinare due negazioni"
+      },
+      "unitIds": [
+        "a2-indefinites-farcela",
+        "questions-negation"
+      ],
+      "task": {
+        "en": "Invent a sentence about a rehearsal using né… né and a second sentence about someone who attended.",
+        "it": "Inventa una frase su una prova usando né… né e una seconda frase su chi era presente."
+      },
+      "model": {
+        "en": "I play neither the flute nor the violin. Someone in the group plays both.",
+        "it": "Non suono né il flauto né il violino. Qualcuno nel gruppo suona entrambi."
+      },
+      "checks": [
+        {
+          "en": "I kept the accents on both instances of né.",
+          "it": "Ho messo l’accento su entrambi i né."
+        },
+        {
+          "en": "I used a singular verb after qualcuno.",
+          "it": "Ho usato un verbo singolare dopo qualcuno."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p14",
+      "sourceId": "src-30d32f134999",
+      "page": 14,
+      "kind": "practice",
+      "focus": {
+        "en": "Farcela in the present and the recent past",
+        "it": "Farcela al presente e al passato prossimo"
+      },
+      "unitIds": [
+        "a2-indefinites-farcela"
+      ],
+      "task": {
+        "en": "Tell a friend about a small challenge using farcela. Say what you can manage now and what you managed yesterday.",
+        "it": "Parla a un amico di una piccola sfida usando farcela. Di’ che cosa riesci a fare adesso e che cosa sei riuscito a fare ieri."
+      },
+      "model": {
+        "en": "Today I can manage on my own. Yesterday I managed it with a friend.",
+        "it": "Oggi ce la faccio da solo. Ieri ce l’ho fatta con un amico."
+      },
+      "checks": [
+        {
+          "en": "I used the particles with fare.",
+          "it": "Ho usato le particelle con fare."
+        },
+        {
+          "en": "My time reference fits the tense.",
+          "it": "L’indicazione di tempo corrisponde al tempo verbale."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p15",
+      "sourceId": "src-30d32f134999",
+      "page": 15,
+      "kind": "practice",
+      "focus": {
+        "en": "Someone and nobody",
+        "it": "Qualcuno e nessuno"
+      },
+      "unitIds": [
+        "a2-indefinites-farcela"
+      ],
+      "task": {
+        "en": "Ask whether anyone called a library, then reply that nobody called.",
+        "it": "Chiedi se qualcuno ha telefonato a una biblioteca, poi rispondi che non ha chiamato nessuno."
+      },
+      "model": {
+        "en": "Has anyone called? Nobody has called today.",
+        "it": "Ha chiamato qualcuno? Oggi non ha chiamato nessuno."
+      },
+      "checks": [
+        {
+          "en": "I used qualcuno for an unspecified person.",
+          "it": "Ho usato qualcuno per una persona non identificata."
+        },
+        {
+          "en": "I placed non before the verb when nessuno followed it.",
+          "it": "Ho messo non prima del verbo quando nessuno lo seguiva."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p16",
+      "sourceId": "src-30d32f134999",
+      "page": 16,
+      "kind": "practice",
+      "focus": {
+        "en": "Vocabulary for personal descriptions and projects",
+        "it": "Lessico per descrizioni e progetti personali"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Choose a useful word from the vocabulary page. Use it in a new plan for a weekend activity.",
+        "it": "Scegli una parola utile dalla pagina di lessico. Usala in un nuovo progetto per il fine settimana."
+      },
+      "model": {
+        "en": "I would book a canoe for Saturday.",
+        "it": "Prenoterei una canoa per sabato."
+      },
+      "checks": [
+        {
+          "en": "My example has a new detail.",
+          "it": "Il mio esempio contiene un dettaglio nuovo."
+        },
+        {
+          "en": "I can explain my chosen word.",
+          "it": "So spiegare la parola scelta."
+        }
+      ]
+    },
+    {
+      "id": "src-30d32f134999-p17",
+      "sourceId": "src-30d32f134999",
+      "page": 17,
+      "kind": "reference",
+      "focus": {
+        "en": "Private self-assessment",
+        "it": "Autovalutazione personale"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Select one point you can recall and one you would like to revisit.",
+        "it": "Scegli un punto che ricordi e uno che vorresti rivedere."
+      },
+      "model": {
+        "en": "I can ask a question. I still need to practise my reply.",
+        "it": "So fare una domanda. Devo ancora esercitarmi nella risposta."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p18",
+      "sourceId": "src-30d32f134999",
+      "page": 18,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent conditional practice",
+        "it": "Esercizio individuale sul condizionale"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Keep your class response in your notebook. Use the portal’s separate examples to practise a structure you will need.",
+        "it": "Tieni la risposta per il corso nel tuo quaderno. Usa gli esempi separati del portale per esercitare una struttura che ti servirà."
+      },
+      "model": {
+        "en": "I choose the tense before adding my own details.",
+        "it": "Scelgo il tempo prima di aggiungere i miei dettagli."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-30d32f134999-p19",
+      "sourceId": "src-30d32f134999",
+      "page": 19,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent practice with indefinite pronouns",
+        "it": "Esercizio individuale sui pronomi indefiniti"
+      },
+      "unitIds": [
+        "a2-indefinites-farcela"
+      ],
+      "task": {
+        "en": "Keep your class response in your notebook. Use the portal’s separate examples to practise a structure you will need.",
+        "it": "Tieni la risposta per il corso nel tuo quaderno. Usa gli esempi separati del portale per esercitare una struttura che ti servirà."
+      },
+      "model": {
+        "en": "I choose the tense before adding my own details.",
+        "it": "Scelgo il tempo prima di aggiungere i miei dettagli."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-1a279fa17cdf-p1",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Beginner refresher on preferences and time",
+        "it": "Ripasso per principianti su gusti e orari"
+      },
+      "unitIds": [
+        "piacere",
+        "time-frequency"
+      ],
+      "task": {
+        "en": "This file is labelled Italian Beginners. Choose a short refresher on preferences or clock time.",
+        "it": "Il file è contrassegnato come Italian Beginners. Scegli un breve ripasso sui gusti o sulla lettura dell’ora."
+      },
+      "model": {
+        "en": "I can use this file to revisit an earlier topic.",
+        "it": "Posso usare questo materiale per tornare su un argomento già studiato."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-1a279fa17cdf-p2",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Choose a conversation goal",
+        "it": "Scegli un obiettivo di conversazione"
+      },
+      "unitIds": [
+        "piacere",
+        "time-frequency"
+      ],
+      "task": {
+        "en": "Pick one part of a conversation: state a preference, reply to it or tell the time.",
+        "it": "Scegli una parte della conversazione: esprimere un gusto, reagire al gusto di qualcuno o dire l’ora."
+      },
+      "model": {
+        "en": "Today I want to reply to someone else’s preference.",
+        "it": "Oggi voglio rispondere a qualcuno che parla dei suoi gusti."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-1a279fa17cdf-p3",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 3,
+      "kind": "reference",
+      "focus": {
+        "en": "Look back at frequency and present forms",
+        "it": "Rivedi la frequenza e le forme del presente"
+      },
+      "unitIds": [
+        "irregular-present",
+        "time-frequency"
+      ],
+      "task": {
+        "en": "Use the private corrections only to check your own earlier answers. Open the frequency unit for a different example.",
+        "it": "Usa le correzioni private solo per controllare le tue risposte precedenti. Apri l’unità sulla frequenza per un esempio diverso."
+      },
+      "model": {
+        "en": "I check the subject and the position of the frequency word.",
+        "it": "Controllo il soggetto e la posizione della parola di frequenza."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-1a279fa17cdf-p4",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 4,
+      "kind": "practice",
+      "focus": {
+        "en": "React to a single or plural favourite",
+        "it": "Reagisci a un gusto al singolare o al plurale"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Name a sound you enjoy and several objects you like. Choose the appropriate form of piacere.",
+        "it": "Indica un suono che ti piace e più oggetti che ti piacciono. Scegli la forma adatta di piacere."
+      },
+      "model": {
+        "en": "I like silence and I like old records.",
+        "it": "Mi piace il silenzio e mi piacciono i vecchi dischi."
+      },
+      "checks": [
+        {
+          "en": "The first thing is singular.",
+          "it": "La prima cosa è al singolare."
+        },
+        {
+          "en": "The second subject is plural and takes piacciono.",
+          "it": "Il secondo soggetto è plurale e richiede piacciono."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p5",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Distinguish an action from a preference",
+        "it": "Distingui un’azione da una preferenza"
+      },
+      "unitIds": [
+        "present-are",
+        "piacere"
+      ],
+      "task": {
+        "en": "Write one sentence about what two friends do and a second about what they enjoy.",
+        "it": "Scrivi una frase su ciò che fanno due amici e un’altra su ciò che piace loro."
+      },
+      "model": {
+        "en": "Bea and Nico paint. They like bright colours.",
+        "it": "Bea e Nico dipingono. A loro piacciono i colori vivaci."
+      },
+      "checks": [
+        {
+          "en": "The action verb agrees with the people acting.",
+          "it": "Il verbo dell’azione concorda con le persone che la compiono."
+        },
+        {
+          "en": "Piacere agrees with the thing they like.",
+          "it": "Piacere concorda con ciò che piace."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p6",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Tell a group what you all like doing",
+        "it": "Racconta a un gruppo che cosa vi piace fare"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Use ci to name a shared preference. Choose an activity for the first sentence and plural objects for the second.",
+        "it": "Usa ci per un gusto condiviso. Scegli un’attività per la prima frase e oggetti al plurale per la seconda."
+      },
+      "model": {
+        "en": "We like taking photos. We like night-time views.",
+        "it": "Ci piace scattare foto. Ci piacciono i panorami notturni."
+      },
+      "checks": [
+        {
+          "en": "I used piace before the infinitive.",
+          "it": "Ho usato piace prima dell’infinito."
+        },
+        {
+          "en": "I used ci in both sentences because the group stays the same.",
+          "it": "Ho usato ci in entrambe le frasi perché il gruppo è lo stesso."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p7",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Name the person who has the preference",
+        "it": "Indica la persona che esprime il gusto"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Invent someone who enjoys one activity but dislikes one kind of object. Use their name after a.",
+        "it": "Inventa una persona a cui piace un’attività ma non un tipo di oggetto. Usa il nome dopo a."
+      },
+      "model": {
+        "en": "Mira likes collecting stamps. She does not like postcards.",
+        "it": "A Mira piace collezionare francobolli. Non le piacciono le cartoline."
+      },
+      "checks": [
+        {
+          "en": "I introduced the name with a.",
+          "it": "Ho introdotto il nome con a."
+        },
+        {
+          "en": "My negative sentence places non before the pronoun.",
+          "it": "Nella frase negativa ho messo non prima del pronome."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p8",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "Say what is enough for a group",
+        "it": "Di’ che cosa basta a un gruppo"
+      },
+      "unitIds": [
+        "piacere",
+        "a2-servire-quello-che"
+      ],
+      "task": {
+        "en": "Imagine packing supplies. Say that one object is enough and that two more objects are enough in another situation.",
+        "it": "Immagina di preparare del materiale. Di’ che un oggetto basta e che in un’altra situazione bastano due oggetti."
+      },
+      "model": {
+        "en": "One pencil is enough for me. Two sheets are enough for us.",
+        "it": "Mi basta una matita. Ci bastano due fogli."
+      },
+      "checks": [
+        {
+          "en": "I used basta with one object.",
+          "it": "Ho usato basta con un oggetto."
+        },
+        {
+          "en": "I used bastano with plural objects.",
+          "it": "Ho usato bastano con oggetti al plurale."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p9",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Agree with a dislike or offer a different view",
+        "it": "Condividi un gusto negativo o esprimi un gusto diverso"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Imagine that a friend dislikes long films. Give one short reply sharing that dislike and one that politely differs.",
+        "it": "Immagina che a un amico non piacciano i film lunghi. Da’ una risposta breve per condividere quel gusto e una per esprimere un gusto diverso."
+      },
+      "model": {
+        "en": "Neither do I! Or, with a different view: I do, especially at the cinema.",
+        "it": "Neanche a me! Oppure, per esprimere un gusto diverso: a me sì, soprattutto al cinema."
+      },
+      "checks": [
+        {
+          "en": "I noticed that the first speaker expressed a dislike.",
+          "it": "Ho notato che la prima persona esprimeva un gusto negativo."
+        },
+        {
+          "en": "My two replies show opposite preferences.",
+          "it": "Le mie due risposte esprimono gusti opposti."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p10",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 10,
+      "kind": "practice",
+      "focus": {
+        "en": "Keep a preference conversation going",
+        "it": "Continua una conversazione sui gusti"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Start a short exchange about music. Have the other person agree or differ and add a detail.",
+        "it": "Avvia un breve scambio sulla musica. Fai esprimere all’altra persona un gusto uguale o diverso e un dettaglio."
+      },
+      "model": {
+        "en": "I like folk dancing. So do I, especially in summer.",
+        "it": "Mi piacciono i balli popolari. Anche a me, soprattutto d’estate."
+      },
+      "checks": [
+        {
+          "en": "One speaker names a preference.",
+          "it": "Una persona esprime un gusto."
+        },
+        {
+          "en": "The other responds to that preference and adds a detail.",
+          "it": "L’altra risponde a quel gusto e aggiunge un dettaglio."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p11",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 11,
+      "kind": "practice",
+      "focus": {
+        "en": "Find shared tastes without recording names",
+        "it": "Scopri gusti comuni senza annotare nomi"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Invent two unnamed museum visitors. Write one thing both enjoy and one where they differ.",
+        "it": "Immagina due visitatori di un museo senza indicarne i nomi. Scrivi una cosa che piace a entrambi e una su cui hanno gusti diversi."
+      },
+      "model": {
+        "en": "Both enjoy mosaics. Only the first visitor likes statues.",
+        "it": "A entrambi piacciono i mosaici. Solo al primo visitatore piacciono le statue."
+      },
+      "checks": [
+        {
+          "en": "One preference is shared.",
+          "it": "Un gusto è condiviso."
+        },
+        {
+          "en": "The second sentence identifies the one visitor with a different preference.",
+          "it": "La seconda frase indica a quale visitatore piace qualcosa di diverso."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p12",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 12,
+      "kind": "practice",
+      "focus": {
+        "en": "Read the clock before the next hour",
+        "it": "Leggi l’orologio prima dell’ora successiva"
+      },
+      "unitIds": [
+        "time-frequency"
+      ],
+      "task": {
+        "en": "Write a digital time with fifteen or five minutes left before an hour. Give the same time in words using meno.",
+        "it": "Scrivi in cifre un orario a cui mancano quindici o cinque minuti all’ora successiva. Indica lo stesso orario in lettere usando meno."
+      },
+      "model": {
+        "en": "6:45: it is a quarter to seven.",
+        "it": "6:45: sono le sette meno un quarto."
+      },
+      "checks": [
+        {
+          "en": "I named the hour that comes next.",
+          "it": "Ho indicato l’ora che viene dopo."
+        },
+        {
+          "en": "The digital time agrees with the words.",
+          "it": "L’orario in cifre corrisponde a quello in lettere."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p13",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 13,
+      "kind": "practice",
+      "focus": {
+        "en": "Give a hobby a specific detail",
+        "it": "Aggiungi un dettaglio a un hobby"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Choose a hobby word and use it to explain a taste in books or music.",
+        "it": "Scegli una parola sugli hobby e usala per spiegare un gusto in fatto di libri o musica."
+      },
+      "model": {
+        "en": "I like detective novels, especially short ones.",
+        "it": "Mi piacciono i libri gialli, soprattutto quelli brevi."
+      },
+      "checks": [
+        {
+          "en": "My sentence names a specific object or activity.",
+          "it": "La frase indica un oggetto o un’attività precisa."
+        },
+        {
+          "en": "The verb agrees with that object or activity.",
+          "it": "Il verbo concorda con quell’oggetto o attività."
+        }
+      ]
+    },
+    {
+      "id": "src-1a279fa17cdf-p14",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 14,
+      "kind": "reference",
+      "focus": {
+        "en": "Reflect on a short conversation",
+        "it": "Rifletti su un breve scambio"
+      },
+      "unitIds": [
+        "piacere",
+        "time-frequency"
+      ],
+      "task": {
+        "en": "Choose one sentence you can say without looking and one to revisit.",
+        "it": "Scegli una frase che sai dire senza guardare e una da ripassare."
+      },
+      "model": {
+        "en": "I can share a preference. I will practise telling the time next.",
+        "it": "So condividere un gusto. Poi mi eserciterò a dire l’ora."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-1a279fa17cdf-p15",
+      "sourceId": "src-1a279fa17cdf",
+      "page": 15,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent speaking preparation",
+        "it": "Preparazione autonoma di un intervento orale"
+      },
+      "unitIds": [
+        "piacere",
+        "time-frequency"
+      ],
+      "task": {
+        "en": "Prepare the assigned spoken activity in your own words. For a separate warm-up open a short lesson on a hobby or a clock time.",
+        "it": "Prepara l’intervento assegnato con parole tue. Per un riscaldamento a parte, apri una lezione su un hobby o un orario."
+      },
+      "model": {
+        "en": "I will choose my own details and practise saying them aloud.",
+        "it": "Sceglierò i miei dettagli e mi eserciterò a dirli ad alta voce."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p1",
+      "sourceId": "src-ece283eedfa1",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Pre-intermediate revision packet",
+        "it": "Materiale di ripasso del corso pre-intermedio"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Check the level and week on the private cover, then open the first learning page.",
+        "it": "Controlla livello e settimana sulla copertina privata, poi apri la prima pagina di studio."
+      },
+      "model": {
+        "en": "I can identify the class packet.",
+        "it": "So riconoscere il materiale della lezione."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p2",
+      "sourceId": "src-ece283eedfa1",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Review of the first term",
+        "it": "Riepilogo del primo trimestre"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Read the outline and find a topic you have met before. Then choose an available practice activity for it.",
+        "it": "Leggi il riepilogo e trova un argomento che conosci già. Poi scegli un’attività disponibile su quel tema."
+      },
+      "model": {
+        "en": "I would like to practise past events again.",
+        "it": "Vorrei ripassare gli eventi passati."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p3",
+      "sourceId": "src-ece283eedfa1",
+      "page": 3,
+      "kind": "reference",
+      "focus": {
+        "en": "Preview of next term",
+        "it": "Anteprima del trimestre successivo"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Read the preview of the next term. Use the current week’s revision pages to choose what to practise today.",
+        "it": "Leggi l’anteprima del prossimo trimestre. Per scegliere su cosa esercitarti oggi, usa le pagine di ripasso di questa settimana."
+      },
+      "model": {
+        "en": "I’ll review a familiar topic today.",
+        "it": "Oggi ripasso un argomento già visto."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p4",
+      "sourceId": "src-ece283eedfa1",
+      "page": 4,
+      "kind": "practice",
+      "focus": {
+        "en": "Correcting agreement and verb forms",
+        "it": "Correggere accordi e forme verbali"
+      },
+      "unitIds": [
+        "adjective-agreement",
+        "there-is",
+        "past-essere",
+        "piacere"
+      ],
+      "task": {
+        "en": "Describe one object on a shelf, then several. Change the article, noun and adjective together.",
+        "it": "Descrivi un oggetto su uno scaffale, poi più oggetti. Cambia insieme articolo, nome e aggettivo."
+      },
+      "model": {
+        "en": "The empty bottle is here. The empty bottles are here.",
+        "it": "La bottiglia vuota è qui. Le bottiglie vuote sono qui."
+      },
+      "checks": [
+        {
+          "en": "I checked gender and number.",
+          "it": "Ho controllato il genere e il numero."
+        },
+        {
+          "en": "I checked the form of essere.",
+          "it": "Ho controllato la forma di essere."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p5",
+      "sourceId": "src-ece283eedfa1",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Comparing objects and activities",
+        "it": "Confrontare oggetti e attività"
+      },
+      "unitIds": [
+        "a2-comparisons"
+      ],
+      "task": {
+        "en": "Compare two objects you know using one shared quality. Change the objects and reuse the sentence structure.",
+        "it": "Confronta due oggetti che conosci usando una qualità comune. Cambia gli oggetti e riutilizza la struttura."
+      },
+      "model": {
+        "en": "The notebook is lighter than the dictionary.",
+        "it": "Il quaderno è più leggero del dizionario."
+      },
+      "checks": [
+        {
+          "en": "I named both objects.",
+          "it": "Ho nominato entrambi gli oggetti."
+        },
+        {
+          "en": "I used the appropriate form of di.",
+          "it": "Ho usato la forma adatta di di."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p6",
+      "sourceId": "src-ece283eedfa1",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Indefinites, negatives, farcela and locative ci",
+        "it": "Indefiniti, negazioni, farcela e ci di luogo"
+      },
+      "unitIds": [
+        "a2-indefinites-farcela",
+        "a1-locative-ci",
+        "questions-negation"
+      ],
+      "task": {
+        "en": "Ask whether anyone called a library, then reply that nobody called.",
+        "it": "Chiedi se qualcuno ha telefonato a una biblioteca, poi rispondi che non ha chiamato nessuno."
+      },
+      "model": {
+        "en": "Has anyone called? Nobody has called today.",
+        "it": "Ha chiamato qualcuno? Oggi non ha chiamato nessuno."
+      },
+      "checks": [
+        {
+          "en": "I used qualcuno for an unspecified person.",
+          "it": "Ho usato qualcuno per una persona non identificata."
+        },
+        {
+          "en": "I placed non before the verb when nessuno followed it.",
+          "it": "Ho messo non prima del verbo quando nessuno lo seguiva."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p7",
+      "sourceId": "src-ece283eedfa1",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Explaining a Sunday preference",
+        "it": "Spiegare una preferenza per la domenica"
+      },
+      "unitIds": [
+        "piacere"
+      ],
+      "task": {
+        "en": "Invent a leisurely activity and explain the place you would choose for it.",
+        "it": "Inventa un’attività tranquilla e spiega quale posto sceglieresti per farla."
+      },
+      "model": {
+        "en": "I like sketching by the river because it is quiet.",
+        "it": "Mi piace disegnare vicino al fiume perché è tranquillo."
+      },
+      "checks": [
+        {
+          "en": "I gave an activity and a place.",
+          "it": "Ho indicato un’attività e un luogo."
+        },
+        {
+          "en": "I explained the choice.",
+          "it": "Ho spiegato la scelta."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p8",
+      "sourceId": "src-ece283eedfa1",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "Instructions for travel problems",
+        "it": "Istruzioni per gli imprevisti in viaggio"
+      },
+      "unitIds": [
+        "a2-informal-imperative",
+        "a2-plural-imperative"
+      ],
+      "task": {
+        "en": "A friend cannot read the timetable. Give two short instructions using tu.",
+        "it": "Un amico non riesce a leggere l’orario. Dagli due istruzioni brevi usando il tu."
+      },
+      "model": {
+        "en": "Take a photo and enlarge it.",
+        "it": "Fai una foto e ingrandiscila."
+      },
+      "checks": [
+        {
+          "en": "Both instructions address the same person.",
+          "it": "Entrambe le istruzioni si rivolgono alla stessa persona."
+        },
+        {
+          "en": "I used a different action in each.",
+          "it": "Ho usato un’azione diversa per ciascuna istruzione."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p9",
+      "sourceId": "src-ece283eedfa1",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Giving possible advice",
+        "it": "Proporre consigli"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Suggest a practical way for someone to organise a small collection, using the conditional.",
+        "it": "Suggerisci a qualcuno un modo pratico per organizzare una piccola collezione usando il condizionale."
+      },
+      "model": {
+        "en": "You could write the date under each photo.",
+        "it": "Potresti scrivere la data sotto ogni foto."
+      },
+      "checks": [
+        {
+          "en": "My idea addresses the problem.",
+          "it": "La mia proposta risponde al problema."
+        },
+        {
+          "en": "I used a conditional form.",
+          "it": "Ho usato una forma del condizionale."
+        }
+      ]
+    },
+    {
+      "id": "src-ece283eedfa1-p10",
+      "sourceId": "src-ece283eedfa1",
+      "page": 10,
+      "kind": "reference",
+      "focus": {
+        "en": "Listening for details about a present",
+        "it": "Ascoltare per cogliere dettagli su un regalo"
+      },
+      "unitIds": [
+        "past-avere",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "For the original questions, listen to the class recording with your teacher or your own copy. Note a detail only after hearing it.",
+        "it": "Per le domande originali ascolta la registrazione del corso con chi insegna o usa la tua copia. Annota un dettaglio solo dopo averlo sentito."
+      },
+      "model": {
+        "en": "I listen once for the situation and again for one detail.",
+        "it": "Ascolto una volta per capire la situazione e una seconda volta per cogliere un dettaglio."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p11",
+      "sourceId": "src-ece283eedfa1",
+      "page": 11,
+      "kind": "reference",
+      "focus": {
+        "en": "Private learning check",
+        "it": "Verifica personale dei progressi"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Select one point you can recall and one you would like to revisit.",
+        "it": "Scegli un punto che ricordi e uno che vorresti rivedere."
+      },
+      "model": {
+        "en": "I can ask a question. I still need to practise my reply.",
+        "it": "So fare una domanda. Devo ancora esercitarmi nella risposta."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-ece283eedfa1-p12",
+      "sourceId": "src-ece283eedfa1",
+      "page": 12,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent oral storytelling assignment",
+        "it": "Compito individuale di narrazione orale"
+      },
+      "unitIds": [
+        "a2-past-narrative",
+        "a2-comparisons",
+        "a2-informal-imperative"
+      ],
+      "task": {
+        "en": "Keep your class response in your notebook. Use the portal’s separate examples to practise a structure you will need.",
+        "it": "Tieni la risposta per il corso nel tuo quaderno. Usa gli esempi separati del portale per esercitare una struttura che ti servirà."
+      },
+      "model": {
+        "en": "I choose the tense before adding my own details.",
+        "it": "Scelgo il tempo prima di aggiungere i miei dettagli."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p1",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Class presentation cover",
+        "it": "Copertina della presentazione del corso"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Check the level and week on the private cover, then open the first learning page.",
+        "it": "Controlla livello e settimana sulla copertina privata, poi apri la prima pagina di studio."
+      },
+      "model": {
+        "en": "I can identify the class packet.",
+        "it": "So riconoscere il materiale della lezione."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p2",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Introducing a fictional mystery",
+        "it": "Introduzione a un mistero immaginario"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Set up two columns in your notes for a first impression and a detail you can check as you read.",
+        "it": "Prepara due colonne nei tuoi appunti per una prima impressione e un dettaglio da verificare durante la lettura."
+      },
+      "model": {
+        "en": "I keep my first guess separate from the evidence.",
+        "it": "Tengo distinta la mia ipotesi iniziale dagli indizi."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p3",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 3,
+      "kind": "practice",
+      "focus": {
+        "en": "Reading a message and forming a hypothesis",
+        "it": "Leggere un messaggio e formulare un’ipotesi"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Suggest an explanation for an invented surprise at a gallery. Give a reason for keeping it a hypothesis.",
+        "it": "Proponi una spiegazione per una sorpresa inventata in una galleria. Di’ perché per ora è solo un’ipotesi."
+      },
+      "model": {
+        "en": "Perhaps the room is shut for a rehearsal. I haven’t seen the notice yet.",
+        "it": "Forse la sala è chiusa per una prova. Non ho ancora visto l’avviso."
+      },
+      "checks": [
+        {
+          "en": "I marked my hypothesis as uncertain.",
+          "it": "Ho segnalato che si tratta di un’ipotesi."
+        },
+        {
+          "en": "I explained what I still need to check.",
+          "it": "Ho spiegato che cosa devo ancora verificare."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p4",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 4,
+      "kind": "practice",
+      "focus": {
+        "en": "Identifying relationships and roles",
+        "it": "Individuare relazioni e ruoli"
+      },
+      "unitIds": [
+        "possessives-family",
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Invent a person who works in a theatre and describe their usual tasks in the past.",
+        "it": "Inventa una persona che lavorava in un teatro e descrivi le sue attività abituali."
+      },
+      "model": {
+        "en": "Ada worked backstage. Every evening she prepared the lights.",
+        "it": "Ada lavorava dietro le quinte. Ogni sera preparava le luci."
+      },
+      "checks": [
+        {
+          "en": "I identified a role.",
+          "it": "Ho indicato un ruolo."
+        },
+        {
+          "en": "I used the imperfect for repeated work.",
+          "it": "Ho usato l’imperfetto per il lavoro abituale."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p5",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Past activities in character profiles",
+        "it": "Attività passate nei profili dei personaggi"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Invent a person who works in a theatre and describe their usual tasks in the past.",
+        "it": "Inventa una persona che lavorava in un teatro e descrivi le sue attività abituali."
+      },
+      "model": {
+        "en": "Ada worked backstage. Every evening she prepared the lights.",
+        "it": "Ada lavorava dietro le quinte. Ogni sera preparava le luci."
+      },
+      "checks": [
+        {
+          "en": "I identified a role.",
+          "it": "Ho indicato un ruolo."
+        },
+        {
+          "en": "I used the imperfect for repeated work.",
+          "it": "Ho usato l’imperfetto per il lavoro abituale."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p6",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Contrasting background details",
+        "it": "Confrontare informazioni di sfondo"
+      },
+      "unitIds": [
+        "a2-imperfetto"
+      ],
+      "task": {
+        "en": "Compare two invented visitors. Give each a background detail that distinguishes their accounts.",
+        "it": "Confronta due visitatori immaginari. Per ciascuno indica un dettaglio di sfondo che distingua i due racconti."
+      },
+      "model": {
+        "en": "Elia was looking for his hat. Nino was waiting for the guide.",
+        "it": "Elia cercava il cappello. Nino aspettava la guida."
+      },
+      "checks": [
+        {
+          "en": "The two viewpoints are clear.",
+          "it": "I due punti di vista sono chiari."
+        },
+        {
+          "en": "I used the imperfect for both ongoing activities.",
+          "it": "Ho usato l’imperfetto per entrambe le attività in corso."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p7",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Sequencing events by the clock",
+        "it": "Ordinare gli eventi in base all’orario"
+      },
+      "unitIds": [
+        "time-frequency",
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Invent two successive events in a studio and give each a time.",
+        "it": "Inventa due eventi successivi in un laboratorio e indica un orario per ciascuno."
+      },
+      "model": {
+        "en": "At two a parcel arrived. At ten past two Mara opened it.",
+        "it": "Alle due è arrivato un pacco. Alle due e dieci Mara lo ha aperto."
+      },
+      "checks": [
+        {
+          "en": "I placed the events in order.",
+          "it": "Ho messo gli eventi in ordine."
+        },
+        {
+          "en": "I used a complete past form for each.",
+          "it": "Ho usato una forma completa del passato prossimo per ciascun evento."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p8",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "Asking about times, places and objects",
+        "it": "Chiedere di orari, luoghi e oggetti"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Ask an imaginary witness where they were and what they noticed afterwards.",
+        "it": "Chiedi a un testimone immaginario dov’era e che cosa ha notato dopo."
+      },
+      "model": {
+        "en": "Where were you at six? What did you hear afterwards?",
+        "it": "Dove eri alle sei? Che cosa hai sentito dopo?"
+      },
+      "checks": [
+        {
+          "en": "One question asks about a state.",
+          "it": "Una domanda riguarda una situazione."
+        },
+        {
+          "en": "One asks about a completed event.",
+          "it": "Una domanda riguarda un evento concluso."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p9",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Checking one account against another",
+        "it": "Confrontare due testimonianze"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Report two invented observations of a change in a courtyard. Name whose view each one represents.",
+        "it": "Riferisci due osservazioni inventate su un cambiamento in un cortile. Indica a chi appartiene ciascuna osservazione."
+      },
+      "model": {
+        "en": "Gina saw a light. From the window Teo heard a bell.",
+        "it": "Gina ha visto una luce. Dalla finestra Teo ha sentito una campana."
+      },
+      "checks": [
+        {
+          "en": "I named both observers.",
+          "it": "Ho nominato entrambi gli osservatori."
+        },
+        {
+          "en": "I distinguished seeing from hearing.",
+          "it": "Ho distinto ciò che si vede da ciò che si sente."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p10",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 10,
+      "kind": "practice",
+      "focus": {
+        "en": "Describing objects and their location",
+        "it": "Descrivere gli oggetti e la loro posizione"
+      },
+      "unitIds": [
+        "there-is",
+        "articulated-prepositions"
+      ],
+      "task": {
+        "en": "Put two ordinary objects in an invented room. Describe where they are so a partner can sketch them.",
+        "it": "Metti due oggetti comuni in una stanza inventata. Di’ dove si trovano in modo che un compagno possa disegnarli."
+      },
+      "model": {
+        "en": "There is a ribbon on the lamp and a postcard beside the chair.",
+        "it": "Sulla lampada c’è un nastro e accanto alla sedia c’è una cartolina."
+      },
+      "checks": [
+        {
+          "en": "I named two objects.",
+          "it": "Ho nominato due oggetti."
+        },
+        {
+          "en": "Each has a precise location.",
+          "it": "Ogni oggetto ha una posizione precisa."
+        }
+      ]
+    },
+    {
+      "id": "src-8e1ea9ea1e4b-p11",
+      "sourceId": "src-8e1ea9ea1e4b",
+      "page": 11,
+      "kind": "practice",
+      "focus": {
+        "en": "Justifying a hypothesis with observations",
+        "it": "Motivare un’ipotesi con osservazioni"
+      },
+      "unitIds": [
+        "a2-past-narrative",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Describe one observation about a rehearsal room and use it to suggest what may have happened.",
+        "it": "Descrivi un’osservazione su una sala prove e usala per formulare un’ipotesi su che cosa può essere successo."
+      },
+      "model": {
+        "en": "There were wet coats by the piano. Perhaps the musicians came in from the rain.",
+        "it": "Vicino al pianoforte c’erano cappotti bagnati. Forse i musicisti sono entrati per ripararsi dalla pioggia."
+      },
+      "checks": [
+        {
+          "en": "I distinguished an observation from my inference.",
+          "it": "Ho distinto l’osservazione dalla mia ipotesi."
+        },
+        {
+          "en": "I used the two past tenses for different jobs.",
+          "it": "Ho usato i due tempi passati con funzioni diverse."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p1",
+      "sourceId": "src-054fae6a9c99",
+      "page": 1,
+      "kind": "reference",
+      "focus": {
+        "en": "Term revision cover",
+        "it": "Copertina del ripasso di fine trimestre"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Check the level and week on the private cover, then open the first learning page.",
+        "it": "Controlla livello e settimana sulla copertina privata, poi apri la prima pagina di studio."
+      },
+      "model": {
+        "en": "I can identify the class packet.",
+        "it": "So riconoscere il materiale della lezione."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p2",
+      "sourceId": "src-054fae6a9c99",
+      "page": 2,
+      "kind": "reference",
+      "focus": {
+        "en": "Tournament aims and roles",
+        "it": "Obiettivi e ruoli del torneo"
+      },
+      "unitIds": [
+        "piacere",
+        "a2-past-narrative",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Pick one of the listed aims and decide what you want to be able to say from memory.",
+        "it": "Scegli uno degli obiettivi e decidi che cosa vuoi riuscire a dire a memoria."
+      },
+      "model": {
+        "en": "I want to be able to make a suggestion.",
+        "it": "Voglio riuscire a dare un suggerimento."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p3",
+      "sourceId": "src-054fae6a9c99",
+      "page": 3,
+      "kind": "reference",
+      "focus": {
+        "en": "Class sharing of oral homework",
+        "it": "Condivisione in classe del compito orale"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Use your own notes to recall one point from the class assignment.",
+        "it": "Usa i tuoi appunti per ricordare un punto del compito del corso."
+      },
+      "model": {
+        "en": "I practise one sentence aloud before speaking to the class.",
+        "it": "Provo una frase ad alta voce prima di parlare alla classe."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p4",
+      "sourceId": "src-054fae6a9c99",
+      "page": 4,
+      "kind": "reference",
+      "focus": {
+        "en": "Class song and listening for present verbs",
+        "it": "Canzone del corso e ascolto dei verbi al presente"
+      },
+      "unitIds": [
+        "present-are",
+        "present-ere"
+      ],
+      "task": {
+        "en": "Use the class music link privately. Listen for a verb and identify who is doing the action.",
+        "it": "Usa il collegamento musicale del corso in privato. Ascolta per riconoscere un verbo e individuare chi compie l’azione."
+      },
+      "model": {
+        "en": "I will check my verb against its subject.",
+        "it": "Controllerò il verbo in base al suo soggetto."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p5",
+      "sourceId": "src-054fae6a9c99",
+      "page": 5,
+      "kind": "practice",
+      "focus": {
+        "en": "Changing the subject in the present tense",
+        "it": "Cambiare soggetto al presente"
+      },
+      "unitIds": [
+        "irregular-present",
+        "modal-verbs",
+        "present-ire"
+      ],
+      "task": {
+        "en": "Describe one task performed by one gardener, then say that two gardeners do the same thing.",
+        "it": "Descrivi un’attività di una persona che cura il giardino, poi di’ che due persone fanno la stessa cosa."
+      },
+      "model": {
+        "en": "Lia waters the plants. Lia and Piero water the plants.",
+        "it": "Lia annaffia le piante. Lia e Piero annaffiano le piante."
+      },
+      "checks": [
+        {
+          "en": "I kept the action in the present.",
+          "it": "Ho mantenuto l’azione al presente."
+        },
+        {
+          "en": "My verb agrees with the new subject.",
+          "it": "Il verbo concorda con il nuovo soggetto."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p6",
+      "sourceId": "src-054fae6a9c99",
+      "page": 6,
+      "kind": "practice",
+      "focus": {
+        "en": "Judging and justifying a sentence form",
+        "it": "Valutare e motivare una forma nella frase"
+      },
+      "unitIds": [
+        "irregular-present",
+        "piacere"
+      ],
+      "task": {
+        "en": "Write a short sentence about a group, deliberately change the verb ending, then restore it and explain the correction.",
+        "it": "Scrivi una breve frase su un gruppo, cambia volontariamente la desinenza del verbo, poi ripristinala e spiega la correzione."
+      },
+      "model": {
+        "en": "The dancers rehearse on Mondays. The plural subject needs provano.",
+        "it": "I ballerini provano il lunedì. Il soggetto plurale richiede provano."
+      },
+      "checks": [
+        {
+          "en": "I found the subject first.",
+          "it": "Ho trovato prima il soggetto."
+        },
+        {
+          "en": "I checked person and number.",
+          "it": "Ho controllato persona e numero."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p7",
+      "sourceId": "src-054fae6a9c99",
+      "page": 7,
+      "kind": "practice",
+      "focus": {
+        "en": "Reporting preferences with indirect pronouns",
+        "it": "Riferire gusti con i pronomi indiretti"
+      },
+      "unitIds": [
+        "piacere",
+        "a2-indirect-pronouns"
+      ],
+      "task": {
+        "en": "Name someone who has a preference. Then report the preference using a pronoun.",
+        "it": "Nomina una persona che ha una preferenza. Poi riferisci il suo gusto usando un pronome."
+      },
+      "model": {
+        "en": "Eva collects stamps. She likes the colourful ones.",
+        "it": "Eva colleziona francobolli. Le piacciono quelli colorati."
+      },
+      "checks": [
+        {
+          "en": "The pronoun refers to the person.",
+          "it": "Il pronome indica la persona."
+        },
+        {
+          "en": "Piace or piacciono agrees with what is liked.",
+          "it": "Piace o piacciono concorda con ciò che piace."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p8",
+      "sourceId": "src-054fae6a9c99",
+      "page": 8,
+      "kind": "practice",
+      "focus": {
+        "en": "Choosing a colleague and explaining preferences",
+        "it": "Scegliere un collega e motivare le preferenze"
+      },
+      "unitIds": [
+        "piacere",
+        "irregular-present",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Pick an imagined partner for a community activity. Explain how a preference and a skill fit the job.",
+        "it": "Scegli una persona immaginaria per un’attività di quartiere. Spiega come un gusto e una capacità sono adatti al compito."
+      },
+      "model": {
+        "en": "I would choose Dario. He likes gardens and knows how to repair fences.",
+        "it": "Sceglierei Dario. Gli piacciono i giardini e sa riparare le recinzioni."
+      },
+      "checks": [
+        {
+          "en": "I expressed a choice.",
+          "it": "Ho espresso una scelta."
+        },
+        {
+          "en": "I gave a reason involving a preference.",
+          "it": "Ho dato un motivo legato a un gusto."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p9",
+      "sourceId": "src-054fae6a9c99",
+      "page": 9,
+      "kind": "practice",
+      "focus": {
+        "en": "Clues from descriptions and past experiences",
+        "it": "Indizi ricavati da descrizioni ed esperienze passate"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "past-avere"
+      ],
+      "task": {
+        "en": "Make up a musician and give two clues, a past habit and a completed event.",
+        "it": "Inventa una persona che suona e fornisci due indizi: un’abitudine passata e un evento concluso."
+      },
+      "model": {
+        "en": "She practised before dawn. Last year she recorded an album.",
+        "it": "Si esercitava all’alba. L’anno scorso ha registrato un disco."
+      },
+      "checks": [
+        {
+          "en": "I gave two distinct clues.",
+          "it": "Ho dato due indizi distinti."
+        },
+        {
+          "en": "I chose the past tense to fit each clue.",
+          "it": "Ho scelto il tempo passato adatto a ciascun indizio."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p10",
+      "sourceId": "src-054fae6a9c99",
+      "page": 10,
+      "kind": "practice",
+      "focus": {
+        "en": "Changing the subject in completed events",
+        "it": "Cambiare soggetto nei racconti di eventi conclusi"
+      },
+      "unitIds": [
+        "past-avere",
+        "past-essere",
+        "reflexive-routine"
+      ],
+      "task": {
+        "en": "Retell two completed actions about a pair of friends instead of one person.",
+        "it": "Riferisci due azioni concluse a due amiche invece che a una sola persona."
+      },
+      "model": {
+        "en": "Sara went out and bought a pen. Sara and Lia went out and bought a pen.",
+        "it": "Sara è uscita e ha comprato una penna. Sara e Lia sono uscite e hanno comprato una penna."
+      },
+      "checks": [
+        {
+          "en": "I changed both auxiliaries.",
+          "it": "Ho cambiato entrambi gli ausiliari."
+        },
+        {
+          "en": "I checked agreement after essere.",
+          "it": "Ho controllato l’accordo dopo essere."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p11",
+      "sourceId": "src-054fae6a9c99",
+      "page": 11,
+      "kind": "practice",
+      "focus": {
+        "en": "Linking incidents and background details",
+        "it": "Collegare imprevisti e dettagli di sfondo"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Set the scene for a surprise on a walk. Then add the event that changed it.",
+        "it": "Descrivi la scena prima di una sorpresa durante una passeggiata. Poi aggiungi l’evento che l’ha cambiata."
+      },
+      "model": {
+        "en": "The path was quiet. Suddenly a deer crossed it.",
+        "it": "Il sentiero era tranquillo. All’improvviso un cervo lo ha attraversato."
+      },
+      "checks": [
+        {
+          "en": "I gave one background detail.",
+          "it": "Ho dato un dettaglio di sfondo."
+        },
+        {
+          "en": "I marked a change with a completed action.",
+          "it": "Ho indicato un cambiamento con un’azione conclusa."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p12",
+      "sourceId": "src-054fae6a9c99",
+      "page": 12,
+      "kind": "practice",
+      "focus": {
+        "en": "Contrasting old routines with current habits",
+        "it": "Confrontare vecchie abitudini e routine attuali"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "present-past-choice"
+      ],
+      "task": {
+        "en": "Compare a daily habit now with what an invented person used to do.",
+        "it": "Confronta un’abitudine attuale di una persona inventata con quello che faceva prima."
+      },
+      "model": {
+        "en": "Now Ada walks to the office. Before, she took the tram.",
+        "it": "Ora Ada va in ufficio a piedi. Prima prendeva il tram."
+      },
+      "checks": [
+        {
+          "en": "My time markers identify the two periods.",
+          "it": "Le indicazioni temporali distinguono i due periodi."
+        },
+        {
+          "en": "The habitual past action uses the imperfect.",
+          "it": "L’abitudine passata è espressa all’imperfetto."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p13",
+      "sourceId": "src-054fae6a9c99",
+      "page": 13,
+      "kind": "practice",
+      "focus": {
+        "en": "Following up a memory with questions",
+        "it": "Approfondire un ricordo con domande"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Ask an imaginary witness where they were and what they noticed afterwards.",
+        "it": "Chiedi a un testimone immaginario dov’era e che cosa ha notato dopo."
+      },
+      "model": {
+        "en": "Where were you at six? What did you hear afterwards?",
+        "it": "Dove eri alle sei? Che cosa hai sentito dopo?"
+      },
+      "checks": [
+        {
+          "en": "One question asks about a state.",
+          "it": "Una domanda riguarda una situazione."
+        },
+        {
+          "en": "One asks about a completed event.",
+          "it": "Una domanda riguarda un evento concluso."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p14",
+      "sourceId": "src-054fae6a9c99",
+      "page": 14,
+      "kind": "practice",
+      "focus": {
+        "en": "Explaining the choice of past tense",
+        "it": "Spiegare la scelta del tempo passato"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Combine a background action with one completed event in a new scene.",
+        "it": "Unisci un’azione di sfondo e un evento concluso in una scena nuova."
+      },
+      "model": {
+        "en": "While Bruno was painting, a brush fell into the water.",
+        "it": "Mentre Bruno dipingeva, un pennello è caduto nell’acqua."
+      },
+      "checks": [
+        {
+          "en": "I put the ongoing action in the imperfect.",
+          "it": "Ho messo l’azione in corso all’imperfetto."
+        },
+        {
+          "en": "I gave the single event in the passato prossimo.",
+          "it": "Ho espresso il singolo evento al passato prossimo."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p15",
+      "sourceId": "src-054fae6a9c99",
+      "page": 15,
+      "kind": "practice",
+      "focus": {
+        "en": "Interviewing and comparing accounts",
+        "it": "Intervistare e confrontare testimonianze"
+      },
+      "unitIds": [
+        "a2-past-narrative"
+      ],
+      "task": {
+        "en": "Report two invented observations of a change in a courtyard. Name whose view each one represents.",
+        "it": "Riferisci due osservazioni inventate su un cambiamento in un cortile. Indica a chi appartiene ciascuna osservazione."
+      },
+      "model": {
+        "en": "Gina saw a light. From the window Teo heard a bell.",
+        "it": "Gina ha visto una luce. Dalla finestra Teo ha sentito una campana."
+      },
+      "checks": [
+        {
+          "en": "I named both observers.",
+          "it": "Ho nominato entrambi gli osservatori."
+        },
+        {
+          "en": "I distinguished seeing from hearing.",
+          "it": "Ho distinto ciò che si vede da ciò che si sente."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p16",
+      "sourceId": "src-054fae6a9c99",
+      "page": 16,
+      "kind": "practice",
+      "focus": {
+        "en": "Polite alternatives, wishes and suggestions",
+        "it": "Alternative cortesi, desideri e suggerimenti"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Give a direct instruction and a gentler request for the same action at a group rehearsal.",
+        "it": "Per la stessa azione durante una prova di gruppo, dai un’istruzione diretta e formula una richiesta più gentile."
+      },
+      "model": {
+        "en": "Move the chair. Could you move the chair?",
+        "it": "Sposta la sedia. Potresti spostare la sedia?"
+      },
+      "checks": [
+        {
+          "en": "Both lines ask for the same action.",
+          "it": "Le due frasi chiedono la stessa azione."
+        },
+        {
+          "en": "I changed the verb form to change the tone.",
+          "it": "Ho cambiato la forma verbale per cambiare tono."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p17",
+      "sourceId": "src-054fae6a9c99",
+      "page": 17,
+      "kind": "practice",
+      "focus": {
+        "en": "Offering advice to suit a situation",
+        "it": "Dare consigli adatti a una situazione"
+      },
+      "unitIds": [
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Suggest a practical way for someone to organise a small collection, using the conditional.",
+        "it": "Suggerisci a qualcuno un modo pratico per organizzare una piccola collezione usando il condizionale."
+      },
+      "model": {
+        "en": "You could write the date under each photo.",
+        "it": "Potresti scrivere la data sotto ogni foto."
+      },
+      "checks": [
+        {
+          "en": "My idea addresses the problem.",
+          "it": "La mia proposta risponde al problema."
+        },
+        {
+          "en": "I used a conditional form.",
+          "it": "Ho usato una forma del condizionale."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p18",
+      "sourceId": "src-054fae6a9c99",
+      "page": 18,
+      "kind": "practice",
+      "focus": {
+        "en": "Combining time references and verb forms",
+        "it": "Combinare riferimenti temporali e forme verbali"
+      },
+      "unitIds": [
+        "a2-past-narrative",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Write a short update for an invented club. Say what used to happen, what happened this week and what you would like to do next.",
+        "it": "Scrivi un aggiornamento per un’associazione immaginaria. Di’ che cosa succedeva prima, che cosa è successo questa settimana e che cosa vorresti fare dopo."
+      },
+      "model": {
+        "en": "We used to meet outdoors. On Monday we opened a room. Now we would like to paint it.",
+        "it": "Prima ci incontravamo all’aperto. Lunedì abbiamo aperto una sala. Ora vorremmo dipingerla."
+      },
+      "checks": [
+        {
+          "en": "Each verb has a clear time or purpose.",
+          "it": "Ogni verbo ha un riferimento temporale o uno scopo chiaro."
+        },
+        {
+          "en": "I connected the sentences into one update.",
+          "it": "Ho collegato le frasi in un unico aggiornamento."
+        }
+      ]
+    },
+    {
+      "id": "src-054fae6a9c99-p19",
+      "sourceId": "src-054fae6a9c99",
+      "page": 19,
+      "kind": "reference",
+      "focus": {
+        "en": "Reviewing strengths and one next step",
+        "it": "Riconoscere i progressi e scegliere una prossima tappa"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Select one point you can recall and one you would like to revisit.",
+        "it": "Scegli un punto che ricordi e uno che vorresti rivedere."
+      },
+      "model": {
+        "en": "I can ask a question. I still need to practise my reply.",
+        "it": "So fare una domanda. Devo ancora esercitarmi nella risposta."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p20",
+      "sourceId": "src-054fae6a9c99",
+      "page": 20,
+      "kind": "reference",
+      "focus": {
+        "en": "Independent end-of-term writing",
+        "it": "Produzione scritta individuale di fine trimestre"
+      },
+      "unitIds": [
+        "a2-imperfetto",
+        "past-avere",
+        "a2-conditional"
+      ],
+      "task": {
+        "en": "Keep your class response in your notebook. Use the portal’s separate examples to practise a structure you will need.",
+        "it": "Tieni la risposta per il corso nel tuo quaderno. Usa gli esempi separati del portale per esercitare una struttura che ti servirà."
+      },
+      "model": {
+        "en": "I choose the tense before adding my own details.",
+        "it": "Scelgo il tempo prima di aggiungere i miei dettagli."
+      },
+      "checks": []
+    },
+    {
+      "id": "src-054fae6a9c99-p21",
+      "sourceId": "src-054fae6a9c99",
+      "page": 21,
+      "kind": "reference",
+      "focus": {
+        "en": "Closing the term",
+        "it": "Chiusura del trimestre"
+      },
+      "unitIds": [],
+      "task": {
+        "en": "Choose a language skill from this term that you want to carry into the next one.",
+        "it": "Scegli un’abilità linguistica di questo trimestre che vuoi portare con te nel prossimo."
+      },
+      "model": {
+        "en": "I’ll keep telling short stories to remember the past tenses.",
+        "it": "Continuerò a raccontare storie brevi per ricordare i tempi del passato."
       },
       "checks": []
     }

@@ -7,7 +7,7 @@ import { saveWord, wordKey } from "./academy-engine";
 import { catalogueParams, replaceCatalogueParams } from "./navigation";
 import { planningSources } from "./planning-data";
 import { localPdfPageHref } from "./local-pdfs";
-import { sourcePageLabel } from "./source-references";
+import { sourcePageLabel, sourceTitle } from "./source-references";
 import type { Pair, Progress } from "./types";
 import "./vocab-collection.css";
 
@@ -49,11 +49,16 @@ export function WordSources({ item, t, text, go, pdfs, pdfPageOffsets }: Pick<Vo
     <p>{item.word.provenance === "course-list" ? t("From your course vocabulary collection.", "Dalla raccolta di vocaboli del tuo corso.") : item.word.provenance === "lesson" ? t("Class vocabulary with an original practice example.", "Lessico del corso con un esempio originale per la pratica.") : item.sourceRefs?.length ? t("Original practice connected to this lesson’s topic.", "Pratica originale collegata al tema della lezione.") : t("Everyday vocabulary for your Italian.", "Lessico quotidiano per il tuo italiano.")}</p>
     {item.sourceRefs?.map(ref => {
       const source = planningSources.find(source => source.id === ref.id);
+      const isSlide = source?.path.toLowerCase().endsWith(".pptx");
       return <div className="word-source-ref" key={ref.id}>
-        <span>{source?.title ?? ref.id}</span>
+        <span>{source ? text(sourceTitle(source)) : ref.id}</span>
         <small>{source ? text(sourcePageLabel(source)) : t("Source pages", "Pagine della fonte")}: {ref.pages.join(", ")}</small>
-        <div className="word-source-pages">{ref.pages.map(page => <button type="button" className="text-button" key={page} onClick={() => go(`companion/${ref.id}-p${page}`)}>{t(`Page ${page} notes`, `Note pagina ${page}`)} ↗</button>)}</div>
-        {pdfs?.[ref.id] ? <a href={localPdfPageHref(pdfs[ref.id], ref.pages[0], pdfPageOffsets?.[ref.id])} target="_blank" rel="noreferrer">{t("Open my PDF here", "Apri qui il mio PDF")} ↗</a> : <button type="button" className="text-button" onClick={() => go("materials")}>{t("Connect my class PDF", "Collega il mio PDF del corso")} →</button>}
+        <div className="word-source-pages">{ref.pages.map(page => (
+          <button type="button" className="text-button" key={page} onClick={() => go(`companion/${ref.id}-p${page}`)}>
+            {isSlide ? t(`Slide ${page} notes`, `Note diapositiva ${page}`) : t(`Page ${page} notes`, `Note pagina ${page}`)} ↗
+          </button>
+        ))}</div>
+        {!isSlide && (pdfs?.[ref.id] ? <a href={localPdfPageHref(pdfs[ref.id], ref.pages[0], pdfPageOffsets?.[ref.id])} target="_blank" rel="noreferrer">{t("Open my PDF here", "Apri qui il mio PDF")} ↗</a> : <button type="button" className="text-button" onClick={() => go("materials")}>{t("Connect my class PDF", "Collega il mio PDF del corso")} →</button>)}
       </div>;
     })}
     <div className="word-source-pages">
@@ -139,7 +144,7 @@ export function VocabularyExplorer(props: Props) {
   if (selectedType) activeFilters.push({ key: "partOfSpeech", label: text(selectedType.label) });
   if (filters.collection && filters.collection !== "all") activeFilters.push({ key: "collection", label: collectionNames[filters.collection] });
   if (filters.level !== "all") activeFilters.push({ key: "level", label: filters.level });
-  if (filters.source !== "all") activeFilters.push({ key: "source", label: selectedSource?.title ?? filters.source });
+  if (filters.source !== "all") activeFilters.push({ key: "source", label: selectedSource ? text(sourceTitle(selectedSource)) : filters.source });
   const filtered = Boolean(filters.query || filters.status !== "all" || activeFilters.length);
   return <section className="vocab-explorer word-collection" aria-labelledby="word-library-heading">
     <h2 id="word-library-heading"><VisuallyHidden>{reviewView ? t("Your words to review", "Le tue parole da ripassare") : t("Browse your words", "Esplora le tue parole")}</VisuallyHidden></h2>
@@ -164,7 +169,7 @@ export function VocabularyExplorer(props: Props) {
       <label className="collection-field">{t("Topic", "Tema")}<select className="collection-input" value={filters.bank} onChange={event => update({ bank: event.target.value })}><option value="all">{t("Every topic", "Tutti i temi")}</option>{vocabBanks.map(bank => <option key={bank.id} value={bank.id}>{text(bank.title)}</option>)}</select></label>
       <label className="collection-field">{t("Collection", "Raccolta")}<select className="collection-input" value={filters.collection ?? "all"} onChange={event => update({ collection: event.target.value })}><option value="all">{t("All", "Tutte")}</option>{Object.entries(collectionNames).map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
       <label className="collection-field">{t("Lesson level", "Livello delle lezioni")}<select className="collection-input" value={filters.level} onChange={event => update({ level: event.target.value })}><option value="all">{t("All levels", "Tutti i livelli")}</option><option value="A1">A1 · {t("Essentials", "Basi")}</option><option value="A2">A2 · {t("Build on it", "Un passo avanti")}</option></select></label>
-      <label className="collection-field">{t("Class material", "Materiale del corso")}<select className="collection-input" value={filters.source} onChange={event => update({ source: event.target.value })}><option value="all">{t("All materials", "Tutti i materiali")}</option>{availableSources.map(source => <option key={source.id} value={source.id}>{source.title}</option>)}</select></label>
+      <label className="collection-field">{t("Class material", "Materiale del corso")}<select className="collection-input" value={filters.source} onChange={event => update({ source: event.target.value })}><option value="all">{t("All materials", "Tutti i materiali")}</option>{availableSources.map(source => <option key={source.id} value={source.id}>{text(sourceTitle(source))}</option>)}</select></label>
       <label className="collection-field">{t("Sort words", "Ordina le parole")}<select className="collection-input" value={sort} onChange={event => { setSort(event.target.value); setLimit(24); writeParams(filters, expanded, event.target.value); }}><option value="alphabetical">{t("Italian A–Z", "Italiano A–Z")}</option><option value="recent">{t("Recently practised", "Allenate di recente")}</option></select></label>
       <div className="collection-layout" role="group" aria-label={t("Word display", "Visualizzazione delle parole")}>
         {(["list", "grid"] as const).map(value => <button type="button" key={value} aria-pressed={layout === value} aria-label={value === "list" ? t("List view", "Elenco") : t("Card view", "Carte")} onClick={() => { setLayout(value); writeParams(filters, expanded, sort, value); }}>

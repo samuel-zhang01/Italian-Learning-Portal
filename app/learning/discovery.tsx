@@ -6,6 +6,7 @@ import { vocabBanks } from "./vocab-catalogue";
 import { buildDiscoveryIndex, discoveryKinds, searchDiscovery, type DiscoveryKind, type DiscoveryLevel } from "./discovery-index";
 import { catalogueParams, focusStudyHeading, replaceCatalogueParams } from "./navigation";
 import type { GrammarUnit, Mission, PageCompanion, Pair, Programme, Progress, Source, VocabularyBank } from "./types";
+import { sourcePageLabel, sourceTitle } from "./source-references";
 import "./academy.css";
 
 const sources = [...new Map([...(curriculum.sources as Source[]), ...(companion.sources as Source[])].map((source) => [source.id, source])).values()];
@@ -86,7 +87,19 @@ export function DiscoveryView({ p, t, text, go }: Props) {
             <h2><button onClick={() => go(entry.route)}>{text(entry.title)} <span aria-hidden="true">→</span></button></h2>
             <p>{text(entry.summary)}</p>
             {entry.pageKind && <p className="discovery-page-kind">{entry.pageKind === "reference" ? t("Reference & reflection · no practice credit", "Riferimento e riflessione · nessun credito di pratica") : entry.pageKind === "needs-review" ? t("Source check pending", "Verifica della fonte in attesa") : t("Original companion practice", "Pratica originale del compagno")}</p>}
-            {entry.sources.length > 0 && <ul className="discovery-source-refs" aria-label={t("Source references", "Riferimenti alle fonti")}>{entry.sources.slice(0, 2).map((ref) => <li key={ref.id}>{sourceById.get(ref.id)?.title}{ref.pages.length > 0 && <> · {t("physical pages", "pagine fisiche")} {ref.pages.slice(0, 3).join(", ")}{ref.pages.length > 3 ? "…" : ""}</>}</li>)}{entry.sources.length > 2 && <li>{t(`${entry.sources.length - 2} more sources in the material`, `Altre ${entry.sources.length - 2} fonti nel materiale`)}</li>}</ul>}
+            {entry.sources.length > 0 && (
+              <ul className="discovery-source-refs" aria-label={t("Source references", "Riferimenti alle fonti")}>
+                {entry.sources.slice(0, 2).map((ref) => {
+                  const source = sourceById.get(ref.id);
+                  if (!source) return null;
+                  return <li key={ref.id}>
+                    {text(sourceTitle(source))}
+                    {ref.pages.length > 0 && <> · {text(sourcePageLabel(source))} {ref.pages.slice(0, 3).join(", ")}{ref.pages.length > 3 ? "…" : ""}</>}
+                  </li>;
+                })}
+                {entry.sources.length > 2 && <li>{t(`${entry.sources.length - 2} more sources in the material`, `${entry.sources.length - 2} fonti nel materiale`)}</li>}
+              </ul>
+            )}
           </article>;
         })}
       </div>

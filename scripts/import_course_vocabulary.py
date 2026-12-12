@@ -45,6 +45,12 @@ def noun_key(value):
 
 def answers_for(italian):
     """Slash alternatives are complete targets, never dangling participles."""
+    # Preserve the displayed lesson spelling and its saved-word key, but accept
+    # either complete form of compact gender pairs such as "da piccolo/a".
+    compact_gender = re.fullmatch(r'(.+?)o/a', italian)
+    if compact_gender:
+        stem = compact_gender.group(1)
+        return [stem + 'o', stem + 'a']
     pieces = [part.strip() for part in italian.split('/') if part.strip()]
     if len(pieces) > 1 and pieces[0].startswith('sono '):
         pieces = [part if part.startswith('sono ') else 'sono ' + part for part in pieces]

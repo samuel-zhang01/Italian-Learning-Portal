@@ -4,11 +4,9 @@ The private study archive has bilingual companions beside its original files. Op
 `Organised/Companion_Index_EN-IT.html` to browse them and `Organised/vocab.csv` for
 the simple Italian, word type and English meaning list.
 
-The 12 November 2026 review covers 70 native files: 67 teaching/reference files
-and three administrative documents. There are 168 companions: 70 PDFs, 70 HTML
-guides, 13 presentations, 14 Word documents and one workbook. The teaching
-coverage includes 1,037 source pages/slides and 413 explained exercise items or
-groups. The vocabulary CSV has 2,900 unique word/meaning entries.
+The 12 December 2026 review covers 76 native files, including three administrative documents. The archive contains 182 companions: 76 PDFs, 76 HTML guides, 15 editable presentations, 14 Word documents and one workbook. The teaching guides cover 1,127 pages or slides and 469 exercise groups. The vocabulary CSV has 3,057 unique Italian word and English meaning pairs. All 2,900 previous entries retain their Word Quest mappings.
+
+The latest six Course 3 sources cover Weeks 6–9. The beginner Week 7 handout and the pre-intermediate conditional handout have separate guides. The latter keeps its original filename, `PDF.pdf`.
 
 Original files and their names are preserved so existing source references keep
 working. Every native PDF, presentation, Word document and workbook receives a
@@ -47,8 +45,7 @@ interleaved source text, output hashes and page bounds. It renders every native
 Office companion and produces contact sheets for every presentation slide.
 Visual inspection of those images remains a separate required step.
 
-All 13 final presentation decks passed schema, rendering, text-retention and
-visual checks, covering 2,851 slides. All 14 Word companions opened and rendered.
+The original 13 companion decks passed schema, rendering, text-retention and visual checks. The two Week 8–9 decks add 189 editable slides, bringing the combined total to 3,040. All 14 Word companions opened and rendered.
 Original checksums, workbook cells and embedded video bytes were preserved.
 The index and a representative HTML guide passed seven phone/desktop layout
 checks; all index links resolved. The retained evidence is

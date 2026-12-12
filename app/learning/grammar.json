@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-11-12",
+  "reviewedOn": "2026-12-12",
   "units": [
     {
       "id": "noun-gender",
@@ -23451,6 +23451,386 @@
               {
                 "en": "I checked the subject, verb form and pronouns; this is my self-assessment.",
                 "it": "Ho controllato soggetto, forma verbale e pronomi; questa è la mia autovalutazione."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "course3-weeks6-9",
+      "title": {
+        "en": "Course 3 · Weeks 6–9: memories, wishes and stories",
+        "it": "Corso 3 · Settimane 6–9: ricordi, desideri e racconti"
+      },
+      "summary": {
+        "en": "Start with past habits, then use the conditional to imagine choices and make requests. In Weeks 8 and 9, compare accounts and retell a story from a different point of view. Each study day pairs a short lesson with a grammar workshop and a new writing prompt.",
+        "it": "Parti dalle abitudini passate, poi usa il condizionale per immaginare scelte e fare richieste. Nelle settimane 8 e 9 confronta due racconti e cambia il punto di vista di una storia. Ogni giornata abbina una lezione breve, un laboratorio di grammatica e una nuova traccia di scrittura."
+      },
+      "optionalLesson": {
+        "missionId": "week7-count-back-to-the-hour",
+        "label": {
+          "en": "Optional beginner refresher · Telling the time",
+          "it": "Ripasso facoltativo per principianti · Dire l’ora"
+        }
+      },
+      "days": [
+        {
+          "title": {
+            "en": "Week 6 · A familiar voice",
+            "it": "Settimana 6 · Una voce familiare"
+          },
+          "unitIds": [
+            "a2-imperfetto"
+          ],
+          "missionIds": [
+            "week6-voices-at-the-table"
+          ],
+          "outcome": {
+            "en": "Tell someone what different people used to do around a table.",
+            "it": "Racconta che cosa facevano di solito persone diverse intorno a un tavolo."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Imagine two people who used to help in a small shop. Say what each did regularly.",
+              "it": "Immagina due persone che davano una mano in un negozio. Di’ che cosa faceva ciascuna di solito."
+            },
+            "model": {
+              "en": "My aunt used to weigh the apples while I counted the bags.",
+              "it": "Mia zia pesava le mele mentre io contavo i sacchetti."
+            },
+            "rubric": [
+              {
+                "en": "I described a routine in the imperfect.",
+                "it": "Ho descritto un’abitudine all’imperfetto."
+              },
+              {
+                "en": "I matched each verb ending to the person.",
+                "it": "Ho accordato ogni verbo con la persona."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 6 · At the same moment",
+            "it": "Settimana 6 · Nello stesso momento"
+          },
+          "unitIds": [
+            "a2-imperfetto"
+          ],
+          "missionIds": [
+            "week6-two-actions-at-once"
+          ],
+          "outcome": {
+            "en": "Use mentre to put two ongoing actions into a single memory.",
+            "it": "Usa mentre per unire due azioni in corso nello stesso ricordo."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Set the scene just before a performance. Describe two actions in progress.",
+              "it": "Descrivi la scena prima di uno spettacolo. Racconta due azioni in corso."
+            },
+            "model": {
+              "en": "While we were moving the benches, Paolo was checking the lights.",
+              "it": "Mentre spostavamo le panche, Paolo controllava le luci."
+            },
+            "rubric": [
+              {
+                "en": "Both actions were in progress at the same time.",
+                "it": "Le due azioni erano in corso nello stesso momento."
+              },
+              {
+                "en": "I used the imperfect for both verbs.",
+                "it": "Ho usato l’imperfetto per entrambi i verbi."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 6 · The day things changed",
+            "it": "Settimana 6 · Il giorno in cui è cambiato qualcosa"
+          },
+          "unitIds": [
+            "a2-imperfetto"
+          ],
+          "missionIds": [
+            "week6-usually-and-that-once"
+          ],
+          "outcome": {
+            "en": "Pair a repeated habit with one finished exception.",
+            "it": "Accosta un’abitudine a un episodio concluso che fa eccezione."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Invent a regular journey and one occasion when it went differently.",
+              "it": "Inventa un tragitto abituale e una volta in cui è andato diversamente."
+            },
+            "model": {
+              "en": "I used to take the ferry on Sundays. Once I went home by bus.",
+              "it": "La domenica prendevo il traghetto. Una volta sono tornata a casa in autobus."
+            },
+            "rubric": [
+              {
+                "en": "I gave the routine a past time frame.",
+                "it": "Ho collocato l’abitudine nel passato."
+              },
+              {
+                "en": "I used the passato prossimo for a completed exception.",
+                "it": "Ho usato il passato prossimo per un’eccezione conclusa."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 7 · An afternoon together",
+            "it": "Settimana 7 · Un pomeriggio insieme"
+          },
+          "unitIds": [
+            "a2-conditional"
+          ],
+          "missionIds": [
+            "week7-imagine-a-shared-afternoon"
+          ],
+          "outcome": {
+            "en": "Describe an imagined afternoon from two points of view using the present conditional.",
+            "it": "Descrivi un pomeriggio immaginario da due punti di vista usando il condizionale presente."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Plan an imaginary afternoon by the lake. Say what you would do and what your friends would do.",
+              "it": "Immagina un pomeriggio al lago. Di’ cosa faresti tu e cosa farebbero i tuoi amici."
+            },
+            "model": {
+              "en": "I would draw. My friends would rent a boat.",
+              "it": "Io disegnerei. I miei amici noleggerebbero una barca."
+            },
+            "rubric": [
+              {
+                "en": "I used a first-person conditional.",
+                "it": "Ho usato un condizionale alla prima persona."
+              },
+              {
+                "en": "The ending changes when the subject changes.",
+                "it": "La desinenza cambia quando cambia il soggetto."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 7 · Ask a colleague for help",
+            "it": "Settimana 7 · Chiedi aiuto a un collega"
+          },
+          "unitIds": [
+            "a2-conditional"
+          ],
+          "missionIds": [
+            "week7-soften-a-request"
+          ],
+          "outcome": {
+            "en": "Ask a friend or a group for help by changing the main verb to the conditional.",
+            "it": "Chiedi aiuto a un amico o a un gruppo mettendo al condizionale il verbo principale."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Give one direct instruction for setting up a room. Ask for the same action more gently using the conditional of that verb.",
+              "it": "Dai un’istruzione per preparare una stanza. Chiedi la stessa cosa in modo più cortese usando quel verbo al condizionale."
+            },
+            "model": {
+              "en": "Close the door. Would you close the door?",
+              "it": "Chiudi la porta. Chiuderesti la porta?"
+            },
+            "rubric": [
+              {
+                "en": "Both lines ask for the same action.",
+                "it": "Entrambe le frasi chiedono la stessa azione."
+              },
+              {
+                "en": "I changed the verb form to soften the request.",
+                "it": "Ho cambiato la forma verbale per rendere la richiesta più cortese."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 7 · Did you manage?",
+            "it": "Settimana 7 · Ce l’hai fatta?"
+          },
+          "unitIds": [
+            "a2-indefinites-farcela"
+          ],
+          "missionIds": [
+            "week7-report-managing"
+          ],
+          "outcome": {
+            "en": "Separate what you can manage now from a task you managed to finish.",
+            "it": "Distingui ciò che riesci a fare adesso da un’impresa che hai portato a termine."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Imagine trying to catch a bus as a group. Give the outcome using farcela in the passato prossimo.",
+              "it": "Immagina di provare a prendere un autobus con altre persone. Racconta il risultato usando farcela al passato prossimo."
+            },
+            "model": {
+              "en": "We ran to the stop. We managed to get on.",
+              "it": "Abbiamo corso fino alla fermata. Ce l’abbiamo fatta a salire."
+            },
+            "rubric": [
+              {
+                "en": "I named who was involved.",
+                "it": "Ho indicato chi partecipava."
+              },
+              {
+                "en": "I checked the pronouns, the form of avere and fatta.",
+                "it": "Ho controllato i pronomi, la forma di avere e fatta."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 8 · Find out who called",
+            "it": "Settimana 8 · Scopri chi ha chiamato"
+          },
+          "unitIds": [
+            "a2-indefinites-farcela"
+          ],
+          "missionIds": [
+            "week8-who-replied"
+          ],
+          "outcome": {
+            "en": "Ask whether someone answered, then report that nobody did.",
+            "it": "Chiedi se ha risposto qualcuno e riferisci che non ha risposto nessuno."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Ask about a message in a shared office and answer that nobody left one.",
+              "it": "Chiedi se qualcuno ha lasciato un messaggio in ufficio e rispondi che nessuno l’ha fatto."
+            },
+            "model": {
+              "en": "Did anyone leave a message? Nobody left anything.",
+              "it": "Qualcuno ha lasciato un messaggio? Nessuno ha lasciato niente."
+            },
+            "rubric": [
+              {
+                "en": "I used qualcuno in the question.",
+                "it": "Ho usato qualcuno nella domanda."
+              },
+              {
+                "en": "I checked the position of the negative words.",
+                "it": "Ho controllato la posizione delle parole negative."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 8 · Compare two accounts",
+            "it": "Settimana 8 · Confronta due racconti"
+          },
+          "unitIds": [
+            "a2-past-narrative"
+          ],
+          "missionIds": [
+            "week8-compare-accounts"
+          ],
+          "outcome": {
+            "en": "Ask what was happening at a given time and what happened next, then compare two accounts.",
+            "it": "Chiedi che cosa succedeva a una certa ora e che cosa è successo dopo, poi confronta due racconti."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Imagine two people by a station clock. Describe what they were doing and one sound they both heard.",
+              "it": "Immagina due persone vicino all’orologio di una stazione. Descrivi cosa facevano e un suono che hanno sentito entrambe."
+            },
+            "model": {
+              "en": "Ada was writing and Luca was reading. They both heard a whistle.",
+              "it": "Ada scriveva e Luca leggeva. Entrambi hanno sentito un fischio."
+            },
+            "rubric": [
+              {
+                "en": "The background actions use the imperfect.",
+                "it": "Le azioni di sfondo sono all’imperfetto."
+              },
+              {
+                "en": "I marked the shared event with the passato prossimo.",
+                "it": "Ho segnato l’evento comune con il passato prossimo."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 9 · Speak for two guests",
+            "it": "Settimana 9 · Riferisci i gusti di due ospiti"
+          },
+          "unitIds": [
+            "piacere"
+          ],
+          "missionIds": [
+            "week9-pass-on-preferences"
+          ],
+          "outcome": {
+            "en": "Tell a friend what another person likes without repeating that person’s name.",
+            "it": "Racconta a un amico che cosa piace a un’altra persona senza ripeterne il nome."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Help choose a picnic menu. Report one person’s favourite foods and another person’s favourite activity.",
+              "it": "Aiuta a scegliere il menù di un picnic. Riferisci i cibi preferiti di una persona e l’attività preferita di un’altra."
+            },
+            "model": {
+              "en": "Anna loves olives. She likes green olives. And Teo? He likes cooking outdoors.",
+              "it": "Anna adora le olive. Le piacciono quelle verdi. E Teo? Gli piace cucinare all’aperto."
+            },
+            "rubric": [
+              {
+                "en": "My pronouns refer to specific people.",
+                "it": "I miei pronomi si riferiscono a persone precise."
+              },
+              {
+                "en": "I matched piace or piacciono to what is liked.",
+                "it": "Ho accordato piace o piacciono con ciò che piace."
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Week 9 · Tell it again in the plural",
+            "it": "Settimana 9 · Racconta di nuovo al plurale"
+          },
+          "unitIds": [
+            "past-essere"
+          ],
+          "missionIds": [
+            "week9-change-the-narrator"
+          ],
+          "outcome": {
+            "en": "Retell the same completed actions with a plural subject. Change the form of the auxiliary and check participle agreement.",
+            "it": "Racconta di nuovo le stesse azioni con un soggetto plurale. Cambia la forma dell’ausiliare e controlla l’accordo del participio."
+          },
+          "practice": {
+            "prompt": {
+              "en": "Describe a morning for one person. Retell it for two friends, including a reflexive verb and an action with avere.",
+              "it": "Descrivi una mattina per una persona. Raccontala di nuovo per due amiche, con un verbo riflessivo e un’azione con avere."
+            },
+            "model": {
+              "en": "Eva got ready and bought a ticket. Eva and Sara got ready and bought two tickets.",
+              "it": "Eva si è preparata e ha comprato un biglietto. Eva e Sara si sono preparate e hanno comprato due biglietti."
+            },
+            "rubric": [
+              {
+                "en": "My auxiliary matches each verb and subject.",
+                "it": "Ho scelto l’ausiliare adatto a ciascun verbo e soggetto."
+              },
+              {
+                "en": "I checked participle agreement with essere.",
+                "it": "Ho controllato l’accordo del participio con essere."
               }
             ]
           }

@@ -7,6 +7,8 @@ export type Source = {
   id: string;
   path: string;
   title: string;
+  label?: Pair;
+  level?: "A1" | "A2";
   course: number;
   pages: number;
   sha256: string;
@@ -176,6 +178,7 @@ export type VocabularyBank = {
 };
 export type Enrichment = {
   missionId: string;
+  sessionLevel?: "A1" | "A2";
   bank: string;
   notes: Pair[];
   dialogue: Pair[];
@@ -224,6 +227,7 @@ export type GrammarUnit = {
 };
 export type Programme = {
   id: string;
+  optionalLesson?: { missionId: string; label: Pair };
   title: Pair;
   summary: Pair;
   days: {

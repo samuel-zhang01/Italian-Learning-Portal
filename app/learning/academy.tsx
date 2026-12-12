@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Text } from "@astryxdesign/core/Text";
 import grammarData from "./grammar.json";
-import { sourcePageLabel } from "./source-references";
+import { sourcePageLabel, sourceTitle } from "./source-references";
 import { PracticeNavigation } from "./practice-navigation";
 import companionData from "./companion.json";
 import { exercisePrompt, modelAnswerMismatch } from "./learning-utils";
@@ -1531,6 +1531,7 @@ export function ProgrammeView({ p, t, text, save, go, today }: Shared) {
     setViewedDay(index);
     requestAnimationFrame(() => document.getElementById("current-programme-day")?.focus());
   };
+  const optionalLesson = programme.optionalLesson;
   return (
     <div className="workspace academy programme-workspace">
       <div className="academy-intro">
@@ -1565,7 +1566,11 @@ export function ProgrammeView({ p, t, text, save, go, today }: Shared) {
           </p>
           <h2>{text(programme.title)}</h2>
           <p>{text(programme.summary)}</p>
-
+          {optionalLesson && (
+            <button className="text-button" onClick={() => go(`lesson/${optionalLesson.missionId}`)}>
+              {text(optionalLesson.label)} →
+            </button>
+          )}
         </div>
         <div>
           {selected ? (
@@ -1904,13 +1909,13 @@ export function CompanionView(props: Shared & { pageId?: string }) {
             {[...new Set(sources.map((source) => source.course))].map((course) => (
               <optgroup key={course} label={t(`Course ${course}`, `Corso ${course}`)}>
                 {sources.filter((source) => source.course === course).map((source) => (
-                  <option key={source.id} value={source.id}>{source.title}</option>
+                  <option key={source.id} value={source.id}>{text(sourceTitle(source))}</option>
                 ))}
               </optgroup>
             ))}
           </select>
           <Text className="companion-source-title" type="inherit" aria-hidden="true">
-            {selectedSource?.title}
+            {selectedSource && text(sourceTitle(selectedSource))}
           </Text>
         </label>
         <label className="field">
